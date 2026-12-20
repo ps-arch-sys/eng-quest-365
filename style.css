@@ -1603,3 +1603,55 @@ body {
   color: var(--muted);
   padding: 40px 16px;
 }
+
+/* --- Phase 2.3b: Cloud Sync View --- */
+.sync-status-card {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px 14px;
+  background: var(--surface-alt);
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.sync-form-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.sync-form-row .shop-input {
+  flex: 1;
+  min-width: 180px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+
+.sync-btn-group {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.sync-btn-group .btn {
+  flex: 1;
+  min-width: 140px;
+  font-size: 0.92rem;
+  padding: 10px 12px;
+}
+
+.sync-code-pill {
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 1rem;
+  font-weight: 800;
+  padding: 6px 12px;
+  border-radius: 10px;
+  background: var(--primary-soft);
+  color: var(--primary-dark);
+  letter-spacing: 0.6px;
+}
