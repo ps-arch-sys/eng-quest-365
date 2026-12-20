@@ -1,0 +1,17 @@
+{
+  "name": "EngQuest 365 — ฝึกฟัง พูด อ่าน",
+  "short_name": "EngQuest 365",
+  "description": "เกมฝึกภาษาอังกฤษ 3–5 นาทีต่อวัน ครบ Word Family ฟัง พูด และระบบทบทวน SRS",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f9f7",
+  "theme_color": "#10b981",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

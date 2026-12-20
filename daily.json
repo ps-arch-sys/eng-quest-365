@@ -1,0 +1,337 @@
+{
+  "updatedAt": "2026-12-20",
+  "updatedAtIso": "2026-12-20T16:00:02+07:00",
+  "generator": "rss-free",
+  "lessons": [
+    {
+      "id": "daily-2026-12-20-1",
+      "isDaily": true,
+      "source": "BBC World",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "publishedDate": "2026-12-20",
+      "level": "B1",
+      "topic": "Dozens injured as Israel anti-government protests turn violent",
+      "topicTh": "ผู้บาดเจ็บนับสิบคนจากการประท้วงต่อต้านรัฐบาลอิสราเอลที่กลายเป็นเหตุรุนแรง",
+      "root": "DOZENS",
+      "icon": "📰",
+      "rootMeaning": "ผู้บาดเจ็บนับสิบคนจากการประท้วงต่อต้านรัฐบาลอิสราเอลที่กลายเป็นเหตุรุนแรง",
+      "newsSummary": "Dozens injured as Israel anti-government protests turn violent. Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "newsSummaryTh": "ผู้บาดเจ็บนับสิบคนจากการประท้วงต่อต้านรัฐบาลอิสราเอลที่กลายเป็นเหตุรุนแรง — ประชาชนหลายพันคนออกมาเดินขบวนบนท้องถนนในเทลอาวีฟ หลังนายกรัฐมนตรีคนก่อนอย่างเบนจามิน เนทันยาฮู เรียกร้องให้ทำเช่นนั้น",
+      "rootTip": "ข่าวอัปเดตประจำวันจาก BBC World ฝึกอ่านสรุปข่าวสั้นๆ แล้วกดฟังศัพท์สำคัญด้านล่างครับ",
+      "family": [
+        {
+          "word": "dozens",
+          "pos": "n.",
+          "ipa": "/dozens/",
+          "thaiRead": "",
+          "meaning": "โหล",
+          "example": "Can I have a dozen eggs, please?",
+          "exampleTh": "ขอไข่หนึ่งโหลได้ไหมครับ/คะ?",
+          "tip": "คำนี้พบในข่าว BBC World วันนี้ แตะการ์ดเพื่อฟังเสียงเจ้าของภาษาแท้และออกเสียงตาม"
+        },
+        {
+          "word": "injured",
+          "pos": "v.",
+          "ipa": "/ˈɪndʒəd/",
+          "thaiRead": "",
+          "meaning": "บาดเจ็บ",
+          "example": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+          "exampleTh": "ประชาชนหลายพันคนออกมาเดินขบวนบนท้องถนนในเทลอาวีฟ หลังนายกรัฐมนตรีคนก่อนอย่างเบนจามิน เนทันยาฮู เรียกร้องให้ทำเช่นนั้น",
+          "tip": "คำนี้พบในข่าว BBC World วันนี้ แตะการ์ดเพื่อฟังเสียงเจ้าของภาษาแท้และออกเสียงตาม"
+        },
+        {
+          "word": "government",
+          "pos": "n.",
+          "ipa": "/ˈɡʌvə(n)mənt/",
+          "thaiRead": "",
+          "meaning": "รัฐบาล",
+          "example": "If the citizens must follow the law, then the government must follow the constitution.",
+          "exampleTh": "หากประชาชนต้องปฏิบัติตามกฎหมาย รัฐบาลก็ต้องปฏิบัติตามรัฐธรรมนูญ",
+          "tip": "คำนี้พบในข่าว BBC World วันนี้ แตะการ์ดเพื่อฟังเสียงเจ้าของภาษาแท้และออกเสียงตาม"
+        },
+        {
+          "word": "protests",
+          "pos": "n.",
+          "ipa": "/protests/",
+          "thaiRead": "",
+          "meaning": "การประท้วง",
+          "example": "They lodged a protest with the authorities.",
+          "exampleTh": "พวกเขาได้ยื่นเรื่องประท้วงต่อเจ้าหน้าที่รัฐ",
+          "tip": "คำนี้พบในข่าว BBC World วันนี้ แตะการ์ดเพื่อฟังเสียงเจ้าของภาษาแท้และออกเสียงตาม"
+        }
+      ],
+      "listenTasks": [
+        {
+          "sentence": "Dozens injured as Israel anti-government protests turn violent.",
+          "blankWord": "dozens",
+          "thai": "ผู้บาดเจ็บนับสิบรายจากการประท้วงต่อต้านรัฐบาลอิสราเอลที่กลายเป็นเหตุรุนแรง",
+          "options": [
+            "dozens",
+            "injured",
+            "government",
+            "protests"
+          ]
+        },
+        {
+          "sentence": "This report talks about injured in the news.",
+          "blankWord": "injured",
+          "thai": "รายงานนี้พูดถึงผู้บาดเจ็บในข่าว",
+          "options": [
+            "dozens",
+            "injured",
+            "government",
+            "protests"
+          ]
+        },
+        {
+          "sentence": "If the citizens must follow the law, then the government must follow the constitution.",
+          "blankWord": "government",
+          "thai": "หากประชาชนต้องปฏิบัติตามกฎหมาย รัฐบาลก็ต้องปฏิบัติตามรัฐธรรมนูญ",
+          "options": [
+            "dozens",
+            "injured",
+            "government",
+            "protests"
+          ]
+        }
+      ],
+      "speakTasks": [
+        {
+          "sentence": "Dozens injured as Israel anti-government protests turn violent.",
+          "thai": "ผู้บาดเจ็บหลายสิบคนจากการประท้วงต่อต้านรัฐบาลอิสราเอลที่กลายเป็นเหตุรุนแรง",
+          "pronounceTip": "กดฟังเสียงตัวอย่างช้าพิเศษ (0.7x) 1 รอบ แล้วเน้นออกเสียงท้ายคำให้ชัดก่อนพูดใส่ไมค์"
+        },
+        {
+          "sentence": "Thousands took to the streets in Tel Aviv following calls from the.",
+          "thai": "ผู้คนนับพันออกมาเดินขบวนบนท้องถนนในเทลอาวีฟ หลังจากการเรียกร้องจาก",
+          "pronounceTip": "กดฟังเสียงตัวอย่างช้าพิเศษ (0.7x) 1 รอบ แล้วเน้นออกเสียงท้ายคำให้ชัดก่อนพูดใส่ไมค์"
+        },
+        {
+          "sentence": "Can I have a dozen eggs, please?",
+          "thai": "ขอไข่หนึ่งโหลได้ไหมครับ/คะ?",
+          "pronounceTip": "กดฟังเสียงตัวอย่างช้าพิเศษ (0.7x) 1 รอบ แล้วเน้นออกเสียงท้ายคำให้ชัดก่อนพูดใส่ไมค์"
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-20-2",
+      "isDaily": true,
+      "source": "BBC Tech",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "publishedDate": "2026-12-20",
+      "level": "B1",
+      "topic": "I asked an AI bot to make my phone calls. Here's what happened",
+      "topicTh": "ผมขอให้บอท AI โทรศัพท์ให้ผม นี่คือสิ่งที่เกิดขึ้น",
+      "root": "ASKED",
+      "icon": "📰",
+      "rootMeaning": "ผมขอให้บอท AI โทรศัพท์ให้ผม นี่คือสิ่งที่เกิดขึ้น",
+      "newsSummary": "I asked an AI bot to make my phone calls. Here's what happened. AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "newsSummaryTh": "ผมขอให้บอท AI โทรศัพท์ให้ผม นี่คือสิ่งที่เกิดขึ้น — บอท AI กำลังโทรศัพท์แทนมนุษย์นับล้านครั้ง แต่ก็มีข้อควรระวังอยู่",
+      "rootTip": "ข่าวอัปเดตประจำวันจาก BBC Tech ฝึกอ่านสรุปข่าวสั้นๆ แล้วกดฟังศัพท์สำคัญด้านล่างครับ",
+      "family": [
+        {
+          "word": "asked",
+          "pos": "v.",
+          "ipa": "/ˈɑːskt/",
+          "thaiRead": "",
+          "meaning": "คำถาม",
+          "example": "I'm going to ask this lady for directions.",
+          "exampleTh": "ผมจะไปถามทางคุณผู้หญิงคนนี้",
+          "tip": "คำนี้พบในข่าว BBC Tech วันนี้ แตะการ์ดเพื่อฟังเสียงเจ้าของภาษาแท้และออกเสียงตาม"
+        },
+        {
+          "word": "phone",
+          "pos": "n.",
+          "ipa": "/fəʊ̯n/",
+          "thaiRead": "",
+          "meaning": "0616824558",
+          "example": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+          "exampleTh": "บอท AI กำลังโทรศัพท์แทนมนุษย์นับล้านครั้ง แต่ก็มีข้อควรระวังอยู่",
+          "tip": "คำนี้พบในข่าว BBC Tech วันนี้ แตะการ์ดเพื่อฟังเสียงเจ้าของภาษาแท้และออกเสียงตาม"
+        },
+        {
+          "word": "calls",
+          "pos": "n.",
+          "ipa": "/kɑlz/",
+          "thaiRead": "",
+          "meaning": "การโทร",
+          "example": "I received several calls today.",
+          "exampleTh": "วันนี้ฉันได้รับโทรศัพท์หลายสาย",
+          "tip": "คำนี้พบในข่าว BBC Tech วันนี้ แตะการ์ดเพื่อฟังเสียงเจ้าของภาษาแท้และออกเสียงตาม"
+        },
+        {
+          "word": "happened",
+          "pos": "v.",
+          "ipa": "/ˈhæpənd/",
+          "thaiRead": "",
+          "meaning": "เกิดขึ้น",
+          "example": "Let me tell you how it happened.",
+          "exampleTh": "ผมจะเล่าให้ฟังว่ามันเกิดขึ้นได้อย่างไร",
+          "tip": "คำนี้พบในข่าว BBC Tech วันนี้ แตะการ์ดเพื่อฟังเสียงเจ้าของภาษาแท้และออกเสียงตาม"
+        }
+      ],
+      "listenTasks": [
+        {
+          "sentence": "I asked an AI bot to make my phone calls.",
+          "blankWord": "asked",
+          "thai": "ผมขอให้บอท AI โทรศัพท์ให้ผม",
+          "options": [
+            "asked",
+            "phone",
+            "calls",
+            "happened"
+          ]
+        },
+        {
+          "sentence": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+          "blankWord": "phone",
+          "thai": "บอท AI กำลังโทรศัพท์แทนมนุษย์นับล้านครั้ง แต่ก็มีข้อควรระวังอยู่",
+          "options": [
+            "asked",
+            "phone",
+            "calls",
+            "happened"
+          ]
+        },
+        {
+          "sentence": "I received several calls today.",
+          "blankWord": "calls",
+          "thai": "วันนี้ฉันได้รับโทรศัพท์หลายสาย",
+          "options": [
+            "asked",
+            "phone",
+            "calls",
+            "happened"
+          ]
+        }
+      ],
+      "speakTasks": [
+        {
+          "sentence": "I asked an AI bot to make my phone calls. Here's what happened.",
+          "thai": "ผมขอให้บอท AI โทรศัพท์แทนผม นี่คือสิ่งที่เกิดขึ้น",
+          "pronounceTip": "กดฟังเสียงตัวอย่างช้าพิเศษ (0.7x) 1 รอบ แล้วเน้นออกเสียงท้ายคำให้ชัดก่อนพูดใส่ไมค์"
+        },
+        {
+          "sentence": "I asked an AI bot to make my phone calls.",
+          "thai": "ผมขอให้บอท AI โทรศัพท์ให้ผม",
+          "pronounceTip": "กดฟังเสียงตัวอย่างช้าพิเศษ (0.7x) 1 รอบ แล้วเน้นออกเสียงท้ายคำให้ชัดก่อนพูดใส่ไมค์"
+        },
+        {
+          "sentence": "AI bots are making phone calls on behalf of humans in their.",
+          "thai": "บอท AI กำลังโทรศัพท์แทนมนุษย์ใน",
+          "pronounceTip": "กดฟังเสียงตัวอย่างช้าพิเศษ (0.7x) 1 รอบ แล้วเน้นออกเสียงท้ายคำให้ชัดก่อนพูดใส่ไมค์"
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-20-3",
+      "isDaily": true,
+      "source": "NPR News",
+      "sourceUrl": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
+      "publishedDate": "2026-12-20",
+      "level": "B1",
+      "topic": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+      "topicTh": "สภาคองเกรสอนุมัติการปฏิรูปวงการกีฬาในมหาวิทยาลัยครั้งใหญ่ และส่งให้ทรัมป์พิจารณา",
+      "root": "CONGRESS",
+      "icon": "📰",
+      "rootMeaning": "สภาคองเกรสอนุมัติการปฏิรูปวงการกีฬาในมหาวิทยาลัยครั้งใหญ่ และส่งให้ทรัมป์พิจารณา",
+      "newsSummary": "Congress approves sweeping overhaul of college sports, sending it to Trump. The Senate has approved a sweeping overhaul of college sports, dramatically reshaping the playing field by establishing national rules governing athlete compensation and transfers with a landmark intervention for an industry that has struggled to regulate itself.",
+      "newsSummaryTh": "สภาคองเกรสอนุมัติการปฏิรูปวงการกีฬาในมหาวิทยาลัยครั้งใหญ่ และส่งให้ทรัมป์พิจารณา — วุฒิสภามีมติอนุมัติการปฏิรูปวงการกีฬามหาวิทยาลัยครั้งใหญ่ ซึ่งเป็นการปรับเปลี่ยนสนามแข่งขันอย่างมากด้วยการกำหนดกฎระเบียบระดับชาติที่ควบคุมการจ่ายค่าตอบแทนและการย้ายทีมของนักกีฬา ถือเป็นการแทรกแซงครั้งสำคัญสำหรับอุตสาหกรรมที่พยายามควบคุมดูแลตนเองมาโดยตลอด",
+      "rootTip": "ข่าวอัปเดตประจำวันจาก NPR News ฝึกอ่านสรุปข่าวสั้นๆ แล้วกดฟังศัพท์สำคัญด้านล่างครับ",
+      "family": [
+        {
+          "word": "congress",
+          "pos": "n.",
+          "ipa": "/ˈkɒŋˌɡɹɛs/",
+          "thaiRead": "",
+          "meaning": "การประชุมเป็นทางการ",
+          "example": "The National Congress of American Indians",
+          "exampleTh": "สภาคองเกรสแห่งชาติของชาวอเมริกันอินเดียน",
+          "tip": "คำนี้พบในข่าว NPR News วันนี้ แตะการ์ดเพื่อฟังเสียงเจ้าของภาษาแท้และออกเสียงตาม"
+        },
+        {
+          "word": "approves",
+          "pos": "v.",
+          "ipa": "/əˈpɹuːvz/",
+          "thaiRead": "",
+          "meaning": "อนุมัติ",
+          "example": "We approve the measure of the administration, for it is an excellent decision.",
+          "exampleTh": "เราเห็นด้วยกับมาตรการของฝ่ายบริหาร เพราะเป็นการตัดสินใจที่ยอดเยี่ยม",
+          "tip": "คำนี้พบในข่าว NPR News วันนี้ แตะการ์ดเพื่อฟังเสียงเจ้าของภาษาแท้และออกเสียงตาม"
+        },
+        {
+          "word": "sweeping",
+          "pos": "v.",
+          "ipa": "/ˈswiːpɪŋ/",
+          "thaiRead": "",
+          "meaning": "การกวาด",
+          "example": "to sweep a floor, the street, or a chimney",
+          "exampleTh": "กวาดพื้น ห้อง ถนน หรือปล่องไฟ",
+          "tip": "คำนี้พบในข่าว NPR News วันนี้ แตะการ์ดเพื่อฟังเสียงเจ้าของภาษาแท้และออกเสียงตาม"
+        },
+        {
+          "word": "overhaul",
+          "pos": "n.",
+          "ipa": "/ˈoʊvɚˌhɑl/",
+          "thaiRead": "",
+          "meaning": "ยกเครื่อง",
+          "example": "The engine required a complete overhaul to run properly.",
+          "exampleTh": "เครื่องยนต์ต้องได้รับการซ่อมแซมครั้งใหญ่เพื่อให้ทำงานได้อย่างถูกต้อง",
+          "tip": "คำนี้พบในข่าว NPR News วันนี้ แตะการ์ดเพื่อฟังเสียงเจ้าของภาษาแท้และออกเสียงตาม"
+        }
+      ],
+      "listenTasks": [
+        {
+          "sentence": "The National Congress of American Indians",
+          "blankWord": "congress",
+          "thai": "สภาคองเกรสแห่งชาติของชาวอเมริกันอินเดียน",
+          "options": [
+            "congress",
+            "approves",
+            "sweeping",
+            "overhaul"
+          ]
+        },
+        {
+          "sentence": "Congress approves sweeping overhaul of college sports, sending it to Trump.",
+          "blankWord": "approves",
+          "thai": "สภาคองเกรสอนุมัติการปฏิรูปวงการกีฬามหาวิทยาลัยครั้งใหญ่ และส่งร่างกฎหมายดังกล่าวให้ทรัมป์",
+          "options": [
+            "congress",
+            "approves",
+            "sweeping",
+            "overhaul"
+          ]
+        },
+        {
+          "sentence": "This report talks about sweeping in the news.",
+          "blankWord": "sweeping",
+          "thai": "รายงานฉบับนี้พูดถึงการกวาดล้างในข่าว",
+          "options": [
+            "congress",
+            "approves",
+            "sweeping",
+            "overhaul"
+          ]
+        }
+      ],
+      "speakTasks": [
+        {
+          "sentence": "Congress approves sweeping overhaul of college sports, sending it to Trump.",
+          "thai": "สภาคองเกรสอนุมัติการปฏิรูปวงการกีฬามหาวิทยาลัยครั้งใหญ่ และส่งร่างกฎหมายดังกล่าวให้ทรัมป์",
+          "pronounceTip": "กดฟังเสียงตัวอย่างช้าพิเศษ (0.7x) 1 รอบ แล้วเน้นออกเสียงท้ายคำให้ชัดก่อนพูดใส่ไมค์"
+        },
+        {
+          "sentence": "The National Congress of American Indians",
+          "thai": "สภาคองเกรสแห่งชาติของชาวอเมริกันอินเดียน",
+          "pronounceTip": "กดฟังเสียงตัวอย่างช้าพิเศษ (0.7x) 1 รอบ แล้วเน้นออกเสียงท้ายคำให้ชัดก่อนพูดใส่ไมค์"
+        },
+        {
+          "sentence": "We approve the measure of the administration, for it is an excellent decision.",
+          "thai": "เราเห็นชอบกับมาตรการของฝ่ายบริหาร เพราะนี่เป็นคำตัดสินที่ยอดเยี่ยม",
+          "pronounceTip": "กดฟังเสียงตัวอย่างช้าพิเศษ (0.7x) 1 รอบ แล้วเน้นออกเสียงท้ายคำให้ชัดก่อนพูดใส่ไมค์"
+        }
+      ]
+    }
+  ]
+}

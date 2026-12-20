@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#10b981" />
+  <title>EngQuest 365 — ฝึกฟัง พูด อ่าน</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand" id="btnHome" role="button" tabindex="0">
+      <span class="brand-icon">🌱</span>
+      <span class="brand-name">EngQuest 365</span>
+    </div>
+    <div class="controls">
+      <button id="btnInstall" class="pill-btn hidden" title="ติดตั้งเป็นแอปลงเครื่อง">📲 ติดตั้ง</button>
+      <button id="btnShop" class="pill-btn" title="เปิดร้านแลกแต้ม (Point Shop)">🛍️ 0</button>
+      <button id="btnFocus" class="pill-btn" title="เปิด/ตั้งค่าคลื่นเสียงช่วยโฟกัส">🎧 ปิด</button>
+      <button id="btnSpeed" class="pill-btn" title="กดเพื่อสลับความเร็วเสียงพูด">🔊 1.0x</button>
+    </div>
+  </header>
+
+  <div id="audioPanel" class="audio-panel hidden" role="dialog" aria-label="ตั้งค่าเสียงช่วยโฟกัสและความเร็วเสียง">
+    <div class="audio-panel-inner">
+      <div class="panel-head">
+        <strong>🎧 เสียงช่วยโฟกัส (ฟรีในเบราว์เซอร์)</strong>
+        <button id="btnCloseAudioPanel" class="panel-close" title="ปิดหน้าต่าง">✕</button>
+      </div>
+
+      <div class="sound-modes" id="soundModes">
+        <button type="button" class="mode-btn active" data-sound="off">🔇 ปิด</button>
+        <button type="button" class="mode-btn" data-sound="alpha">🧠 Alpha 10Hz</button>
+        <button type="button" class="mode-btn" data-sound="brown">🌊 Brown Noise</button>
+        <button type="button" class="mode-btn" data-sound="rain">🌧️ Soft Rain</button>
+      </div>
+
+      <div class="volume-row">
+        <label for="volumeSlider">ความดังเสียงคลอ:</label>
+        <input type="range" id="volumeSlider" min="5" max="100" value="30" />
+        <span id="volumeLabel">30%</span>
+      </div>
+      <div class="panel-note">💡 Alpha Wave 10Hz ได้ผลดีที่สุดเมื่อใส่หูฟัง (ระบบจะเงียบเสียงคลออัตโนมัติตอนกดไมค์)</div>
+
+      <div class="panel-divider"></div>
+
+      <div class="panel-subhead">🔊 ความเร็วเสียงอ่านภาษาอังกฤษ</div>
+      <div class="speed-pills" id="speedPills">
+        <button type="button" class="speed-pill" data-rate="0.75">0.75x (ช้ามาก)</button>
+        <button type="button" class="speed-pill" data-rate="0.9">0.9x (ช้า)</button>
+        <button type="button" class="speed-pill active" data-rate="1">1.0x (ปกติ)</button>
+        <button type="button" class="speed-pill" data-rate="1.15">1.15x (เร็ว)</button>
+      </div>
+    </div>
+  </div>
+
+  <main id="app" class="container">
+    <div class="loading-box">กำลังโหลดบทเรียน...</div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

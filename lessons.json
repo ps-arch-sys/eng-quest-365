@@ -1,0 +1,447 @@
+[
+  {
+    "id": "wf-01",
+    "level": "A2",
+    "topic": "Asking & Offering Help",
+    "topicTh": "การขอและให้ความช่วยเหลือ",
+    "root": "HELP",
+    "icon": "🤝",
+    "rootMeaning": "ช่วยเหลือ",
+    "rootTip": "จำสูตร Suffix ไว้ใช้กับคำอื่นได้ตลอด: เติม -ful = เต็มไปด้วย (ช่วยดี), เติม -less = ปราศจาก (ช่วยไม่ได้), เติม -er = คนทำสิ่งนั้น (ผู้ช่วย)",
+    "family": [
+      {
+        "word": "help",
+        "pos": "v.",
+        "ipa": "/help/",
+        "thaiRead": "*เฮ้ลพ*",
+        "meaning": "ช่วย",
+        "example": "Can you help me carry this box?",
+        "exampleTh": "คุณช่วยฉันยกกล่องนี้หน่อยได้ไหม",
+        "tip": "ออกเสียงตัว p เบาๆ ท้ายคำ (เฮ้ล-เพอะ) ไม่ต้องพูดว่า 'เฮ้ลป์' ดังเกินไป และหลัง help + คน + กริยาช่อง 1 ได้เลยไม่ต้องใส่ to"
+      },
+      {
+        "word": "helpful",
+        "pos": "adj.",
+        "ipa": "/ˈhelp.fəl/",
+        "thaiRead": "*เฮ้ลพ*-ฟุล",
+        "meaning": "ที่เป็นประโยชน์ / ชอบช่วยเหลือ",
+        "example": "The staff here are very helpful.",
+        "exampleTh": "พนักงานที่นี่ช่วยเหลือดีมาก",
+        "tip": "ใช้ชมได้ทั้ง 'คน' (พนักงานใจดีช่วยเก่ง) และ 'สิ่งของ/คำแนะนำ' (That tip is very helpful = ทริคนั้นมีประโยชน์มาก)"
+      },
+      {
+        "word": "helpless",
+        "pos": "adj.",
+        "ipa": "/ˈhelp.ləs/",
+        "thaiRead": "*เฮ้ลพ*-เลิส",
+        "meaning": "หมดหนทาง / ช่วยตัวเองไม่ได้",
+        "example": "I felt helpless when my phone died.",
+        "exampleTh": "ฉันรู้สึกทำอะไรไม่ถูกเลยตอนแบตมือถือหมด",
+        "tip": "คำว่า -less แปลว่า 'ไม่มี' เหมือนกับคำว่า useless (ไร้ประโยชน์) หรือ careless (ไม่ระวัง)"
+      },
+      {
+        "word": "helper",
+        "pos": "n.",
+        "ipa": "/ˈhel.pər/",
+        "thaiRead": "*เฮ้ล*-เพอะ",
+        "meaning": "ผู้ช่วย",
+        "example": "We need one more helper for the event.",
+        "exampleTh": "เราต้องการผู้ช่วยเพิ่มอีก 1 คนสำหรับงานนี้",
+        "tip": "ลงเสียงหนักที่พยางค์แรก (เฮ้ล) ส่วนพยางค์หลังออกเสียงสั้นๆ เบาๆ ว่า 'เพอะ' ไม่ลากยาวเป็น 'เปอร์'"
+      }
+    ],
+    "listenTasks": [
+      {
+        "sentence": "The staff at this hotel are very helpful.",
+        "blankWord": "helpful",
+        "thai": "พนักงานที่โรงแรมนี้ช่วยเหลือดีมาก",
+        "options": ["help", "helpful", "helpless", "helper"]
+      },
+      {
+        "sentence": "Could you help me find the nearest station?",
+        "blankWord": "help",
+        "thai": "คุณช่วยฉันหาสถานีที่ใกล้ที่สุดได้ไหม",
+        "options": ["help", "helpful", "helpless", "helper"]
+      },
+      {
+        "sentence": "She is my main helper on busy weekends.",
+        "blankWord": "helper",
+        "thai": "เธอเป็นผู้ช่วยหลักของฉันในวันหยุดสุดสัปดาห์ที่ยุ่งๆ",
+        "options": ["help", "helpful", "helpless", "helper"]
+      }
+    ],
+    "speakTasks": [
+      {
+        "sentence": "Can you help me with this for a second?",
+        "thai": "ช่วยฉันดูอันนี้แป๊บหนึ่งได้ไหม",
+        "pronounceTip": "ระวังคำว่า with this (แลบลิ้นแตะฟันบนเบาๆ) และ second ให้ออกเสียง ด ท้ายคำเล็กน้อย (เซ็ค-เคินด)"
+      },
+      {
+        "sentence": "Thank you so much, that was really helpful.",
+        "thai": "ขอบคุณมากเลย นั่นช่วยได้เยอะมาก",
+        "pronounceTip": "เน้นเสียงช้างท้ายคำว่า much (มัช) และออกเสียง l ชัดๆ ในคำว่า really helpful"
+      },
+      {
+        "sentence": "Let me know if you need any help.",
+        "thai": "บอกฉันได้เลยนะถ้าต้องการความช่วยเหลือ",
+        "pronounceTip": "คนไทยมักลืมออกเสียง ด ใน need และ พ ใน help ลองพูดแยกคำช้าๆ ก่อนแล้วค่อยเชื่อมจังหวะครับ"
+      }
+    ]
+  },
+  {
+    "id": "wf-02",
+    "level": "A2",
+    "topic": "Making Choices",
+    "topicTh": "การตัดสินใจและวางแผน",
+    "root": "DECIDE",
+    "icon": "🧭",
+    "rootMeaning": "ตัดสินใจ",
+    "rootTip": "จำคู่กริยา-คำนามให้แม่น: decide (กริยา) เปลี่ยนท้ายเป็น -sion → decision (คำนาม) และเติม un- ข้างหน้าแปลว่า 'ยังไม่...'",
+    "family": [
+      {
+        "word": "decide",
+        "pos": "v.",
+        "ipa": "/dɪˈsaɪd/",
+        "thaiRead": "ดิ-*ไซด์*",
+        "meaning": "ตัดสินใจ",
+        "example": "I cannot decide what to eat tonight.",
+        "exampleTh": "ฉันตัดสินใจไม่ได้เลยว่าเย็นนี้จะกินอะไรดี",
+        "tip": "เน้นพยางค์หลังว่า 'ไซด์' (ไม่ใช่อ่านเท่ากันว่า ดี-ไซด์) และออกเสียง ด ท้ายคำด้วย"
+      },
+      {
+        "word": "decision",
+        "pos": "n.",
+        "ipa": "/dɪˈsɪʒ.ən/",
+        "thaiRead": "ดิ-*ซี้*-เจิน",
+        "meaning": "การตัดสินใจ",
+        "example": "Moving here was the right decision.",
+        "exampleTh": "การย้ายมาอยู่ที่นี่เป็นการตัดสินใจที่ถูกต้องแล้ว",
+        "tip": "เวลาใช้เป็นกริยาว่า 'ทำการตัดสินใจ' เจ้าของภาษาใช้ 'make a decision' (ไม่ใช้ do a decision นะครับ)"
+      },
+      {
+        "word": "decisive",
+        "pos": "adj.",
+        "ipa": "/dɪˈsaɪ.sɪv/",
+        "thaiRead": "ดิ-*ไซ้*-ซิฟว",
+        "meaning": "เด็ดขาด / ตัดสินใจไว",
+        "example": "A good leader needs to be decisive.",
+        "exampleTh": "ผู้นำที่ดีจำเป็นต้องเป็นคนตัดสินใจเด็ดขาด",
+        "tip": "คำที่ลงท้ายด้วย -ive มักเป็นคำคุณศัพท์ (adj.) เสมอ เช่น active, creative, decisive"
+      },
+      {
+        "word": "undecided",
+        "pos": "adj.",
+        "ipa": "/ˌʌn.dɪˈsaɪ.dɪd/",
+        "thaiRead": "อัน-ดิ-*ไซ้*-ดิด",
+        "meaning": "ยังลังเล / ยังไม่ตัดสินใจ",
+        "example": "I am still undecided about the trip.",
+        "exampleTh": "ฉันยังลังเลอยู่เลยเรื่องทริปนี้",
+        "tip": "ระวัง! ท้ายคำลงท้ายด้วย -ded ให้อ่านเพิ่มอีก 1 พยางค์เป็น '-ดิด' (อัน-ดิ-ไซ้-ดิด)"
+      }
+    ],
+    "listenTasks": [
+      {
+        "sentence": "We need to make a final decision today.",
+        "blankWord": "decision",
+        "thai": "เราต้องทำการตัดสินใจขั้นสุดท้ายวันนี้",
+        "options": ["decide", "decision", "decisive", "undecided"]
+      },
+      {
+        "sentence": "I am still undecided about which phone to buy.",
+        "blankWord": "undecided",
+        "thai": "ฉันยังลังเลอยู่เลยว่าจะซื้อมือถือรุ่นไหนดี",
+        "options": ["decide", "decision", "decisive", "undecided"]
+      },
+      {
+        "sentence": "Take your time before you decide.",
+        "blankWord": "decide",
+        "thai": "ค่อยๆ คิดไม่ต้องรีบก่อนจะตัดสินใจนะ",
+        "options": ["decide", "decision", "decisive", "undecided"]
+      }
+    ],
+    "speakTasks": [
+      {
+        "sentence": "I have not decided where to go yet.",
+        "thai": "ฉันยังไม่ได้ตัดสินใจเลยว่าจะไปที่ไหน",
+        "pronounceTip": "decided ออกเสียง 3 พยางค์ชัดๆ ว่า ดิ-ไซ้-ดิด และออกเสียง ท ท้ายคำว่า not / yet ให้ระบบจับง่ายขึ้น"
+      },
+      {
+        "sentence": "That was a really smart decision.",
+        "thai": "นั่นเป็นการตัดสินใจที่ฉลาดมากเลย",
+        "pronounceTip": "smart ออกเสียง ท ท้ายคำ (สมาร์ท) และ decision เน้นพยางค์กลาง (ดิ-ซี้-เจิน)"
+      },
+      {
+        "sentence": "Let us decide after lunch.",
+        "thai": "ไว้เราค่อยตัดสินใจหลังมื้อเที่ยงกันเถอะ",
+        "pronounceTip": "lunch ลงท้ายด้วย ch (ลันช์) อย่าเผลอออกเสียงเป็น ลันท์ นะครับ"
+      }
+    ]
+  },
+  {
+    "id": "wf-03",
+    "level": "A2",
+    "topic": "Daily Comfort",
+    "topicTh": "ความสบายใจและสภาพแวดล้อม",
+    "root": "COMFORT",
+    "icon": "🛋️",
+    "rootMeaning": "ความสบาย / ปลอบใจ",
+    "rootTip": "กับดักยอดฮิตของคนไทย! comfortable ไม่ได้อ่าน 4 พยางค์ว่า 'คอม-ฟอร์-เท-เบิล' แต่อ่านรวบแค่ 3 พยางค์ว่า 'คั้มฟ-เทอะ-เบิล'",
+    "family": [
+      {
+        "word": "comfort",
+        "pos": "n.",
+        "ipa": "/ˈkʌm.fət/",
+        "thaiRead": "*คั้ม*-เฟิร์ต",
+        "meaning": "ความสบายใจ",
+        "example": "Nothing beats the comfort of home.",
+        "exampleTh": "ไม่มีอะไรสู้ความสบายใจเวลาอยู่บ้านได้",
+        "tip": "พยางค์แรกอ่านสระ อะ (คั้ม) ไม่ใช่ คอม และใช้คำว่า 'comfort zone' ที่เราคุ้นเคยกันได้ดีเลย"
+      },
+      {
+        "word": "comfortable",
+        "pos": "adj.",
+        "ipa": "/ˈkʌm.fə.tə.bəl/",
+        "thaiRead": "*คั้มฟ*-เทอะ-เบิล",
+        "meaning": "สะดวกสบาย / สบายใจ",
+        "example": "These shoes are super comfortable.",
+        "exampleTh": "รองเท้าคู่นี้ใส่สบายสุดๆ",
+        "tip": "อ่านรวบสั้นๆ 3 พยางค์ว่า 'คั้มฟ-เทอะ-เบิล' จะฟังดูเป็นธรรมชาติแบบเจ้าของภาษาทันที และไมค์จะจับแม่นขึ้นมาก"
+      },
+      {
+        "word": "uncomfortable",
+        "pos": "adj.",
+        "ipa": "/ʌnˈkʌm.fə.tə.bəl/",
+        "thaiRead": "อัน-*คั้มฟ*-เทอะ-เบิล",
+        "meaning": "อึดอัด / ไม่สบายตัว",
+        "example": "This chair feels really uncomfortable.",
+        "exampleTh": "เก้าอี้ตัวนี้นั่งแล้วไม่สบายตัวเลย",
+        "tip": "เติม un- ข้างหน้าเป็นความหมายตรงข้าม ใช้ได้ทั้งไม่สบายตัว (เก้าอี้แข็ง) และอึดอัดใจ (สถานการณ์ตึงเครียด)"
+      },
+      {
+        "word": "comfortably",
+        "pos": "adv.",
+        "ipa": "/ˈkʌm.fə.tə.bli/",
+        "thaiRead": "*คั้มฟ*-เทอะ-บลี",
+        "meaning": "อย่างสะดวกสบาย",
+        "example": "Four people can sit comfortably in this car.",
+        "exampleTh": "รถคันนี้นั่งได้ 4 คนอย่างสบายๆ เลย",
+        "tip": "ลงท้าย -ly ใช้ขยายกริยา (เช่น sit comfortably = นั่งอย่างสบาย, sleep comfortably = หลับอย่างสบาย)"
+      }
+    ],
+    "listenTasks": [
+      {
+        "sentence": "Please make yourself comfortable while you wait.",
+        "blankWord": "comfortable",
+        "thai": "ทำตัวตามสบายได้เลยระหว่างรอครับ",
+        "options": ["comfort", "comfortable", "uncomfortable", "comfortably"]
+      },
+      {
+        "sentence": "The room was too hot and uncomfortable.",
+        "blankWord": "uncomfortable",
+        "thai": "ห้องมันร้อนเกินไปและอยู่ไม่สบายตัวเลย",
+        "options": ["comfort", "comfortable", "uncomfortable", "comfortably"]
+      },
+      {
+        "sentence": "I slept comfortably all night.",
+        "blankWord": "comfortably",
+        "thai": "ฉันหลับสบายตลอดทั้งคืนเลย",
+        "options": ["comfort", "comfortable", "uncomfortable", "comfortably"]
+      }
+    ],
+    "speakTasks": [
+      {
+        "sentence": "Please have a seat and make yourself comfortable.",
+        "thai": "เชิญนั่งและทำตัวตามสบายได้เลยครับ",
+        "pronounceTip": "ประโยคนี้เอาไว้รับแขก/ลูกค้าได้ดีมาก! ออกเสียง seat (ซีท) ให้สระอีชัดๆ และ comfortable รวบเป็น คั้มฟ-เทอะ-เบิล"
+      },
+      {
+        "sentence": "These sneakers are really comfortable for walking.",
+        "thai": "รองเท้าผ้าใบคู่นี้ใส่เดินสบายมากจริงๆ",
+        "pronounceTip": "อย่าลืมเสียง -s ท้ายคำว่า sneakers (สนีค-เคอร์ส) และ walking ออกเสียง อิ้ง ชัดๆ"
+      },
+      {
+        "sentence": "Tell me if anything feels uncomfortable.",
+        "thai": "บอกผมได้เลยนะถ้ารู้สึกไม่สบายตรงไหน",
+        "pronounceTip": "ออกเสียง -s ท้ายคำว่า feels (ฟีลส์) เบาๆ และ uncomfortable ให้ขึ้นเสียงสูงนิดหนึ่งตรงพยางค์ 'คั้มฟ'"
+      }
+    ]
+  },
+  {
+    "id": "wf-04",
+    "level": "B1",
+    "topic": "People & Technology",
+    "topicTh": "การเชื่อมต่อและการติดต่อสื่อสาร",
+    "root": "CONNECT",
+    "icon": "🔗",
+    "rootMeaning": "เชื่อมต่อ / ติดต่อ",
+    "rootTip": "เติม -tion = คำนาม (การเชื่อมต่อ), เติม -ed = สภาพที่เชื่อมกันอยู่, เติม dis- ข้างหน้า = ตรงข้าม/ตัดออก (เช่น disconnect, dislike)",
+    "family": [
+      {
+        "word": "connect",
+        "pos": "v.",
+        "ipa": "/kəˈnekt/",
+        "thaiRead": "คะ-*เน็คท*",
+        "meaning": "เชื่อมต่อ",
+        "example": "How do I connect to the Wi-Fi?",
+        "exampleTh": "ฉันจะเชื่อมต่อ Wi-Fi ได้ยังไง",
+        "tip": "พยางค์แรกอ่านสั้นๆ เบาๆ ว่า 'คะ' แล้วไปเน้นหนักที่ 'เน็คท' (อย่าออกเสียงเป็น คอน-เน็ค)"
+      },
+      {
+        "word": "connection",
+        "pos": "n.",
+        "ipa": "/kəˈnek.ʃən/",
+        "thaiRead": "คะ-*เน็ค*-เชิน",
+        "meaning": "การเชื่อมต่อ / ความสัมพันธ์",
+        "example": "The internet connection is slow today.",
+        "exampleTh": "สัญญาณอินเทอร์เน็ตวันนี้ช้ามาก",
+        "tip": "ใช้ได้ทั้งเรื่องเน็ต (internet connection) และเรื่องคน/เส้นสาย (good connections)"
+      },
+      {
+        "word": "connected",
+        "pos": "adj.",
+        "ipa": "/kəˈnek.tɪd/",
+        "thaiRead": "คะ-*เน็ค*-ทิด",
+        "meaning": "ที่เชื่อมต่อกันอยู่",
+        "example": "Social media keeps us connected.",
+        "exampleTh": "โซเชียลมีเดียช่วยให้เราติดต่อกันได้ตลอด",
+        "tip": "คำที่ลงท้ายด้วยเสียง -t แล้วเติม -ed ต้องอ่านเพิ่มเป็น '-ทิด' เสมอ เช่น connected, wanted, started"
+      },
+      {
+        "word": "disconnect",
+        "pos": "v.",
+        "ipa": "/ˌdɪs.kəˈnekt/",
+        "thaiRead": "ดิส-คะ-*เน็คท*",
+        "meaning": "ตัดการเชื่อมต่อ / พักจากออนไลน์",
+        "example": "I try to disconnect on Sundays.",
+        "exampleTh": "ฉันพยายามพักจากโลกออนไลน์ในวันอาทิตย์",
+        "tip": "นอกจากแปลว่าตัดสาย/ตัดเน็ตแล้ว ฝรั่งชอบใช้ในความหมายว่า 'พักสมองจากงานและมือถือ'"
+      }
+    ],
+    "listenTasks": [
+      {
+        "sentence": "My internet connection dropped during the call.",
+        "blankWord": "connection",
+        "thai": "สัญญาณเน็ตของฉันหลุดระหว่างคุยสาย",
+        "options": ["connect", "connection", "connected", "disconnect"]
+      },
+      {
+        "sentence": "It feels great to disconnect from work on vacation.",
+        "blankWord": "disconnect",
+        "thai": "มันรู้สึกดีมากที่ได้ตัดขาดจากงานตอนไปเที่ยว",
+        "options": ["connect", "connection", "connected", "disconnect"]
+      },
+      {
+        "sentence": "Let us connect again next week.",
+        "blankWord": "connect",
+        "thai": "ไว้เรามาคุยติดต่อกันอีกทีสัปดาห์หน้านะ",
+        "options": ["connect", "connection", "connected", "disconnect"]
+      }
+    ],
+    "speakTasks": [
+      {
+        "sentence": "Sorry, my internet connection is a bit weak.",
+        "thai": "ขอโทษครับ สัญญาณเน็ตของผมค่อนข้างอ่อนนิดหน่อย",
+        "pronounceTip": "a bit weak (อะ บิท วีค) ออกเสียง ท และ ค เบาๆ ท้ายคำ เพื่อไม่ให้ไมค์ฟังเพี้ยนเป็นคำอื่น"
+      },
+      {
+        "sentence": "Can you help me connect to the Wi-Fi?",
+        "thai": "ช่วยผมเชื่อมต่อ Wi-Fi หน่อยได้ไหมครับ",
+        "pronounceTip": "ออกเสียง Wi-Fi ว่า ไว-ไฟ ตามปกติได้เลย แต่เน้นเสียง คะ-เน็คท ให้ชัดครับ"
+      },
+      {
+        "sentence": "I like to stay connected with my old friends.",
+        "thai": "ฉันชอบติดต่อสื่อสารกับเพื่อนเก่าอยู่เสมอ",
+        "pronounceTip": "อย่าลืมเสียง -ทิด ใน connected และเสียง -s ท้ายคำว่า friends (เฟรนด์ส)"
+      }
+    ]
+  },
+  {
+    "id": "wf-05",
+    "level": "B1",
+    "topic": "Getting Ready",
+    "topicTh": "การเตรียมตัวและเตรียมพร้อม",
+    "root": "PREPARE",
+    "icon": "🎒",
+    "rootMeaning": "เตรียมการ / เตรียมตัว",
+    "rootTip": "สังเกตการย้ายเสียงเน้น! prepare เน้นพยางค์หลัง (พริ-แพร์) แต่พอเป็นคำนาม preparation จะย้ายไปเน้นที่ 'เร้' (เพร็พ-พะ-เร้-เชิน)",
+    "family": [
+      {
+        "word": "prepare",
+        "pos": "v.",
+        "ipa": "/prɪˈpeər/",
+        "thaiRead": "พริ-*แพร์*",
+        "meaning": "เตรียม / จัดเตรียม",
+        "example": "I prepare my breakfast the night before.",
+        "exampleTh": "ฉันเตรียมอาหารเช้าไว้ตั้งแต่คืนก่อนหน้า",
+        "tip": "พยางค์แรกอ่านเร็วๆ ว่า 'พริ' แล้วเน้นพยางค์หลัง 'แพร์' (เวลาพูดว่าเตรียมตัวสำหรับ... ให้ใช้ prepare for + สิ่งนั้น)"
+      },
+      {
+        "word": "preparation",
+        "pos": "n.",
+        "ipa": "/ˌprep.əˈreɪ.ʃən/",
+        "thaiRead": "เพร็พ-พะ-*เร้*-เชิน",
+        "meaning": "การเตรียมการ",
+        "example": "Good preparation saves a lot of time.",
+        "exampleTh": "การเตรียมตัวที่ดีช่วยประหยัดเวลาได้เยอะมาก",
+        "tip": "สังเกตคำลงท้าย -tion เกือบทุกคำในภาษาอังกฤษ จะลงเสียงหนักที่พยางค์ 'ก่อนหน้า -tion' เสมอ เช่น prepa-RA-tion"
+      },
+      {
+        "word": "prepared",
+        "pos": "adj.",
+        "ipa": "/prɪˈpeəd/",
+        "thaiRead": "พริ-*แพร์ด*",
+        "meaning": "พร้อมแล้ว / เตรียมตัวมาดี",
+        "example": "Always be prepared for sudden rain.",
+        "exampleTh": "เตรียมตัวให้พร้อมรับมือฝนตกกะทันหันไว้เสมอ",
+        "tip": "คำนี้มีแค่ 2 พยางค์ (พริ-แพร์ด) ไม่ต้องอ่านว่า พริ-แพ-เร็ด แค่เติมเสียง ด เบาๆ ท้ายคำพอครับ"
+      },
+      {
+        "word": "unprepared",
+        "pos": "adj.",
+        "ipa": "/ˌʌn.prɪˈpeəd/",
+        "thaiRead": "อัน-พริ-*แพร์ด*",
+        "meaning": "ไม่ได้เตรียมตัว",
+        "example": "I felt totally unprepared for the question.",
+        "exampleTh": "ฉันรู้สึกว่าไม่ได้เตรียมตัวรับคำถามนี้มาเลยสักนิด",
+        "tip": "จำคู่ตรงข้ามง่ายๆ: prepared (พร้อม) ↔ unprepared (ไม่พร้อม)"
+      }
+    ],
+    "listenTasks": [
+      {
+        "sentence": "Good preparation makes everything much easier.",
+        "blankWord": "preparation",
+        "thai": "การเตรียมตัวที่ดีทำให้ทุกอย่างง่ายขึ้นเยอะ",
+        "options": ["prepare", "preparation", "prepared", "unprepared"]
+      },
+      {
+        "sentence": "I always prepare my bag before going to bed.",
+        "blankWord": "prepare",
+        "thai": "ฉันเตรียมกระเป๋าไว้ก่อนเข้านอนเสมอ",
+        "options": ["prepare", "preparation", "prepared", "unprepared"]
+      },
+      {
+        "sentence": "She arrived completely prepared for the meeting.",
+        "blankWord": "prepared",
+        "thai": "เธอมาถึงพร้อมกับการเตรียมตัวสำหรับการประชุมแบบเต็มร้อย",
+        "options": ["prepare", "preparation", "prepared", "unprepared"]
+      }
+    ],
+    "speakTasks": [
+      {
+        "sentence": "I need ten minutes to prepare for the meeting.",
+        "thai": "ผมขอเวลา 10 นาทีเพื่อเตรียมตัวเข้าประชุมครับ",
+        "pronounceTip": "minutes ออกเสียง 2 พยางค์ว่า มี้-นิทส์ (มีเสียง s ด้วยเพราะ 10 นาที) และ meeting ออกเสียง มี้ท-ติ้ง"
+      },
+      {
+        "sentence": "Are you prepared for tomorrow morning?",
+        "thai": "คุณพร้อมสำหรับพรุ่งนี้เช้าหรือยัง",
+        "pronounceTip": "prepared อ่านแค่ 2 พยางค์ พริ-แพร์ด แล้วขึ้นเสียงสูงท้ายประโยค morning? เพราะเป็นประโยคคำถาม Yes/No"
+      },
+      {
+        "sentence": "Good preparation always builds confidence.",
+        "thai": "การเตรียมตัวที่ดีสร้างความมั่นใจได้เสมอ",
+        "pronounceTip": "เน้นพยางค์ 'เร้' ใน preparation และออกเสียง -s ท้ายคำว่า builds (บิลด์ส) รวมถึง confidence (ค้อน-ฟิ-เดินซ์)"
+      }
+    ]
+  }
+]
