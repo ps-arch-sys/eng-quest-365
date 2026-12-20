@@ -104,12 +104,29 @@ def translate_en_to_th(text):
     text = (text or "").strip()
     if not text:
         return ""
+    # ใช้ Google Translate ฟรีก่อน (แม่นและไม่มีคำแปลขยะ)
+    try:
+        q = urllib.parse.quote(text[:450])
+        url = f"https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=th&dt=t&q={q}"
+        data = json.loads(http_get_text(url, timeout=8))
+        parts = [seg[0] for seg in (data[0] or []) if seg and seg[0]]
+        out = "".join(parts).strip()
+        if out and out.lower() != text.lower() and not re.fullmatch(r"[\d\s\-+()]+", out):
+            return out
+    except Exception:
+        pass
+    # สำรอง: MyMemory พร้อมกรองข้อความที่เป็นตัวเลข/เบอร์โทรออก
     try:
         q = urllib.parse.quote(text[:450])
         url = f"https://api.mymemory.translated.net/get?q={q}&langpair=en|th"
         data = json.loads(http_get_text(url, timeout=8))
         out = (data.get("responseData") or {}).get("translatedText") or ""
-        if out and out.lower() != text.lower() and "MYMEMORY WARNING" not in out.upper():
+        if (
+            out
+            and out.lower() != text.lower()
+            and "MYMEMORY WARNING" not in out.upper()
+            and not re.fullmatch(r"[\d\s\-+()]+", out)
+        ):
             return out.strip()
     except Exception:
         pass
