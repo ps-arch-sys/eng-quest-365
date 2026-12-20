@@ -1,6 +1,9 @@
+const FIREBASE_DB_URL = "https://eng-quest-365-default-rtdb.asia-southeast1.firebasedatabase.app/";
+
 const appEl = document.getElementById("app");
 const btnHome = document.getElementById("btnHome");
 const btnInstall = document.getElementById("btnInstall");
+const btnSync = document.getElementById("btnSync");
 const btnShop = document.getElementById("btnShop");
 const btnSpeed = document.getElementById("btnSpeed");
 const btnFocus = document.getElementById("btnFocus");
@@ -12,6 +15,9 @@ const volumeLabel = document.getElementById("volumeLabel");
 const STORAGE_KEY = "engquest365_progress_v1";
 const SETTINGS_KEY = "engquest365_settings_v1";
 const SESSION_KEY = "engquest365_active_session_v1";
+const SESSION_META_KEY = "engquest365_session_meta_v1";
+const SYNC_CODE_KEY = "engquest365_sync_code_v1";
+
 const SPEED_OPTIONS = [0.75, 0.9, 1.0, 1.15];
 const FREEZE_COST = 50;
 const MAX_FREEZES = 5;
@@ -50,45 +56,41 @@ function formatThaiStress(str) {
   return escapeHtml(str).replace(/\*([^*]+)\*/g, "<strong>$1</strong>");
 }
 
-function loadProgress() {
-  try {
-    const raw = localStorage.getItem(STORAGE_KEY);
-    if (raw) {
-      const parsed = JSON.parse(raw);
-      return {
-        points: parsed.points || 0,
-        history: parsed.history || {},
-        completedLessons: parsed.completedLessons || {},
-        dailyLogs: parsed.dailyLogs || {},
-        streakFreezes: parsed.streakFreezes || 0,
-        frozenDates: Array.isArray(parsed.frozenDates) ? parsed.frozenDates : [],
-        unlockedThemes: Array.isArray(parsed.unlockedThemes) && parsed.unlockedThemes.length
-          ? parsed.unlockedThemes
-          : ["mint"],
-        activeTheme: parsed.activeTheme || "mint",
-        customRewards: Array.isArray(parsed.customRewards) ? parsed.customRewards : [...DEFAULT_REWARDS],
-        redeemHistory: Array.isArray(parsed.redeemHistory) ? parsed.redeemHistory : [],
-        srsItems: parsed.srsItems && typeof parsed.srsItems === "object" ? parsed.srsItems : {},
-      };
-    }
-  } catch (_) {}
+function normalizeProgress(parsed = {}) {
   return {
-    points: 0,
-    history: {},
-    completedLessons: {},
-    dailyLogs: {},
-    streakFreezes: 0,
-    frozenDates: [],
-    unlockedThemes: ["mint"],
-    activeTheme: "mint",
-    customRewards: [...DEFAULT_REWARDS],
-    redeemHistory: [],
-    srsItems: {},
+    points: parsed.points || 0,
+    history: parsed.history || {},
+    completedLessons: parsed.completedLessons || {},
+    dailyLogs: parsed.dailyLogs || {},
+    streakFreezes: parsed.streakFreezes || 0,
+    frozenDates: Array.isArray(parsed.frozenDates) ? parsed.frozenDates : [],
+    unlockedThemes: Array.isArray(parsed.unlockedThemes) && parsed.unlockedThemes.length
+      ? parsed.unlockedThemes
+      : ["mint"],
+    activeTheme: parsed.activeTheme || "mint",
+    customRewards: Array.isArray(parsed.customRewards) ? parsed.customRewards : [...DEFAULT_REWARDS],
+    redeemHistory: Array.isArray(parsed.redeemHistory) ? parsed.redeemHistory : [],
+    srsItems: parsed.srsItems && typeof parsed.srsItems === "object" ? parsed.srsItems : {},
+    updatedAt: typeof parsed.updatedAt === "number" ? parsed.updatedAt : 0,
   };
 }
 
-function saveProgress(data) {
+function loadProgress() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (raw) return normalizeProgress(JSON.parse(raw));
+  } catch (_) {}
+  return normalizeProgress();
+}
+
+function saveProgress(data, options = {}) {
+  if (!options.keepTimestamp) {
+    data.updatedAt = Date.now();
+  }
   localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+  if (!options.skipCloudPush) {
+    scheduleCloudPush();
+  }
 }
 
 function loadSettings() {
@@ -115,6 +117,18 @@ function saveSettings() {
   );
 }
 
+function loadSessionUpdatedAt() {
+  try {
+    return Number(localStorage.getItem(SESSION_META_KEY)) || 0;
+  } catch (_) {
+    return 0;
+  }
+}
+
+function setSessionUpdatedAt(ts) {
+  localStorage.setItem(SESSION_META_KEY, String(ts));
+}
+
 // --- Auto-Save & Resume Session ---
 function loadSavedSession() {
   try {
@@ -133,7 +147,8 @@ function findLessonById(id) {
   return getAllLessons().find((l) => l.id === id);
 }
 
-function saveCurrentSession() {
+function saveCurrentSession(options = {}) {
+  const nowTs = Date.now();
   if (state.stage === "family" || state.stage === "listen" || state.stage === "speak") {
     if (!state.lesson) return;
     const payload = {
@@ -153,10 +168,12 @@ function saveCurrentSession() {
       lastAccuracy: state.lastAccuracy,
       lastTranscript: state.lastTranscript,
       lastWordStatuses: state.lastWordStatuses,
-      savedAt: Date.now(),
+      savedAt: nowTs,
     };
     localStorage.setItem(SESSION_KEY, JSON.stringify(payload));
+    setSessionUpdatedAt(nowTs);
     state.savedSession = payload;
+    if (!options.skipCloudPush) scheduleCloudPush();
   } else if (state.stage === "srs" && state.srsQueue.length) {
     const payload = {
       kind: "srs",
@@ -167,16 +184,22 @@ function saveCurrentSession() {
       srsPassedCount: state.srsPassedCount,
       srsPointsEarned: state.srsPointsEarned,
       srsPromotedCount: state.srsPromotedCount,
-      savedAt: Date.now(),
+      savedAt: nowTs,
     };
     localStorage.setItem(SESSION_KEY, JSON.stringify(payload));
+    setSessionUpdatedAt(nowTs);
     state.savedSession = payload;
+    if (!options.skipCloudPush) scheduleCloudPush();
   }
 }
 
-function clearSavedSession() {
+function clearSavedSession(options = {}) {
   localStorage.removeItem(SESSION_KEY);
+  if (!options.keepTimestamp) {
+    setSessionUpdatedAt(Date.now());
+  }
   state.savedSession = null;
+  if (!options.skipCloudPush) scheduleCloudPush();
 }
 
 function resumeSavedSession() {
@@ -232,6 +255,290 @@ function goHomePreservingProgress() {
   render();
 }
 
+// --- Phase 2.3b: Firebase Realtime Database Cloud Sync ---
+let cloudPushTimer = null;
+
+function getCleanFirebaseUrl() {
+  const raw = String(FIREBASE_DB_URL || "").trim().replace(/\/+$/, "");
+  if (!raw || !raw.startsWith("https://") || raw.includes("PUT_YOUR_FIREBASE")) {
+    return "";
+  }
+  return raw;
+}
+
+function isFirebaseConfigured() {
+  return !!getCleanFirebaseUrl();
+}
+
+function loadSyncCode() {
+  try {
+    return (localStorage.getItem(SYNC_CODE_KEY) || "").trim();
+  } catch (_) {
+    return "";
+  }
+}
+
+function saveSyncCode(code) {
+  const clean = code.trim();
+  if (clean) localStorage.setItem(SYNC_CODE_KEY, clean);
+  else localStorage.removeItem(SYNC_CODE_KEY);
+  state.syncCode = clean;
+}
+
+function generateRandomSyncCode() {
+  const chars = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+  const part = (len) => {
+    let out = "";
+    for (let i = 0; i < len; i++) {
+      out += chars[Math.floor(Math.random() * chars.length)];
+    }
+    return out;
+  };
+  return `EQ-${part(4)}-${part(4)}`;
+}
+
+async function hashSyncCode(code) {
+  const normalized = code.trim().toLowerCase();
+  if (window.crypto && window.crypto.subtle && window.TextEncoder) {
+    const bytes = new TextEncoder().encode(`engquest365::${normalized}`);
+    const digest = await window.crypto.subtle.digest("SHA-256", bytes);
+    return Array.from(new Uint8Array(digest))
+      .map((b) => b.toString(16).padStart(2, "0"))
+      .join("");
+  }
+  let h1 = 0x811c9dc5;
+  let h2 = 0x9e3779b9;
+  for (let i = 0; i < normalized.length; i++) {
+    const c = normalized.charCodeAt(i);
+    h1 = Math.imul(h1 ^ c, 0x01000193);
+    h2 = Math.imul(h2 ^ c, 0x85ebca6b);
+  }
+  return `fb_${(h1 >>> 0).toString(16).padStart(8, "0")}${(h2 >>> 0).toString(16).padStart(8, "0")}`;
+}
+
+function isProgressEmpty(p) {
+  const days = Object.keys(p.history || {}).length;
+  const srs = Object.keys(p.srsItems || {}).length;
+  return (p.points || 0) === 0 && days === 0 && srs === 0 && (p.streakFreezes || 0) === 0;
+}
+
+function mergeProgressData(localRaw, remoteRaw) {
+  const local = normalizeProgress(localRaw);
+  const remote = normalizeProgress(remoteRaw);
+
+  if (isProgressEmpty(local) && !isProgressEmpty(remote)) {
+    return { merged: remote, needsPush: false };
+  }
+  if (!isProgressEmpty(local) && isProgressEmpty(remote)) {
+    return { merged: local, needsPush: true };
+  }
+
+  const remoteIsNewer = (remote.updatedAt || 0) >= (local.updatedAt || 0);
+  const primary = remoteIsNewer ? remote : local;
+
+  // รวมปฏิทิน (เก็บจำนวนด่านสูงสุดของแต่ละวัน)
+  const history = { ...remote.history };
+  Object.entries(local.history || {}).forEach(([k, v]) => {
+    history[k] = Math.max(history[k] || 0, v || 0);
+  });
+
+  // รวมบันทึกด่านรายวัน (กันรายการซ้ำ)
+  const dailyLogs = {};
+  const allLogDates = new Set([
+    ...Object.keys(remote.dailyLogs || {}),
+    ...Object.keys(local.dailyLogs || {}),
+  ]);
+  allLogDates.forEach((dateKey) => {
+    const seen = new Set();
+    const combined = [...(remote.dailyLogs?.[dateKey] || []), ...(local.dailyLogs?.[dateKey] || [])];
+    dailyLogs[dateKey] = combined.filter((item) => {
+      const sig = `${item.lessonId}|${item.time}|${item.points}`;
+      if (seen.has(sig)) return false;
+      seen.add(sig);
+      return true;
+    });
+  });
+
+  // รวมประวัติการผ่านด่าน
+  const completedLessons = { ...remote.completedLessons };
+  Object.entries(local.completedLessons || {}).forEach(([id, info]) => {
+    const prev = completedLessons[id] || { count: 0, bestSpeak: 0 };
+    completedLessons[id] = {
+      count: Math.max(prev.count || 0, info.count || 0),
+      bestSpeak: Math.max(prev.bestSpeak || 0, info.bestSpeak || 0),
+    };
+  });
+
+  // รวมวัน Freeze และธีมที่ปลดล็อก
+  const frozenDates = Array.from(new Set([...(remote.frozenDates || []), ...(local.frozenDates || [])]));
+  const unlockedThemes = Array.from(
+    new Set(["mint", ...(remote.unlockedThemes || []), ...(local.unlockedThemes || [])])
+  );
+
+  // รวมคลัง SRS (เลือกตัวที่ทบทวนล่าสุด)
+  const srsItems = { ...(remote.srsItems || {}) };
+  Object.entries(local.srsItems || {}).forEach(([k, item]) => {
+    const existing = srsItems[k];
+    if (!existing) {
+      srsItems[k] = item;
+    } else if ((item.lastReviewed || "") > (existing.lastReviewed || "")) {
+      srsItems[k] = item;
+    } else if (item.lastReviewed === existing.lastReviewed && (item.box || 1) > (existing.box || 1)) {
+      srsItems[k] = item;
+    }
+  });
+
+  const merged = normalizeProgress({
+    points: primary.points,
+    streakFreezes: primary.streakFreezes,
+    activeTheme: unlockedThemes.includes(primary.activeTheme) ? primary.activeTheme : "mint",
+    customRewards: primary.customRewards,
+    redeemHistory: primary.redeemHistory,
+    history,
+    dailyLogs,
+    completedLessons,
+    frozenDates,
+    unlockedThemes,
+    srsItems,
+    updatedAt: Math.max(local.updatedAt || 0, remote.updatedAt || 0),
+  });
+
+  const needsPush = JSON.stringify(merged) !== JSON.stringify(remote);
+  return { merged, needsPush };
+}
+
+function formatSyncTime(ts) {
+  if (!ts) return "";
+  const d = new Date(ts);
+  return `${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")}:${String(
+    d.getSeconds()
+  ).padStart(2, "0")} น.`;
+}
+
+async function pushToCloudNow() {
+  const baseUrl = getCleanFirebaseUrl();
+  if (!baseUrl || !state.syncCode) return false;
+
+  try {
+    state.syncStatus = "syncing";
+    syncTopbarUI();
+
+    const profileHash = await hashSyncCode(state.syncCode);
+    const url = `${baseUrl}/profiles/${profileHash}.json`;
+    const body = {
+      progress: state.progress,
+      savedSession: state.savedSession,
+      sessionUpdatedAt: loadSessionUpdatedAt(),
+      pushedAt: Date.now(),
+    };
+
+    const res = await fetch(url, {
+      method: "PUT",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(body),
+    });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+
+    state.syncStatus = "ok";
+    state.lastSyncAt = Date.now();
+    state.syncError = "";
+    syncTopbarUI();
+    if (state.stage === "sync") renderSync();
+    return true;
+  } catch (err) {
+    state.syncStatus = "err";
+    state.syncError = `ส่งข้อมูลขึ้นคลาวด์ไม่สำเร็จ (${err.message || "ตรวจสอบเน็ตหรือ Rules"})`;
+    syncTopbarUI();
+    if (state.stage === "sync") renderSync();
+    return false;
+  }
+}
+
+function scheduleCloudPush() {
+  if (!isFirebaseConfigured() || !state.syncCode) return;
+  if (cloudPushTimer) clearTimeout(cloudPushTimer);
+  cloudPushTimer = setTimeout(() => {
+    cloudPushTimer = null;
+    pushToCloudNow();
+  }, 600);
+}
+
+async function syncWithCloud(showNotice = false) {
+  const baseUrl = getCleanFirebaseUrl();
+  if (!baseUrl || !state.syncCode) return false;
+
+  try {
+    state.syncStatus = "syncing";
+    state.syncError = "";
+    syncTopbarUI();
+    if (state.stage === "sync") renderSync();
+
+    const profileHash = await hashSyncCode(state.syncCode);
+    const url = `${baseUrl}/profiles/${profileHash}.json`;
+    const res = await fetch(url, { cache: "no-store" });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const remoteDoc = await res.json();
+
+    let shouldPushBack = false;
+
+    if (!remoteDoc || !remoteDoc.progress) {
+      shouldPushBack = true;
+    } else {
+      const { merged, needsPush } = mergeProgressData(state.progress, remoteDoc.progress);
+      state.progress = merged;
+      applyTheme(state.progress.activeTheme);
+      saveProgress(state.progress, { skipCloudPush: true, keepTimestamp: true });
+
+      const remoteSessionTs = Number(remoteDoc.sessionUpdatedAt) || 0;
+      const localSessionTs = loadSessionUpdatedAt();
+      if (remoteSessionTs > localSessionTs) {
+        if (remoteDoc.savedSession) {
+          localStorage.setItem(SESSION_KEY, JSON.stringify(remoteDoc.savedSession));
+          state.savedSession = remoteDoc.savedSession;
+        } else {
+          localStorage.removeItem(SESSION_KEY);
+          state.savedSession = null;
+        }
+        setSessionUpdatedAt(remoteSessionTs);
+      } else if (localSessionTs > remoteSessionTs) {
+        shouldPushBack = true;
+      }
+
+      if (needsPush) shouldPushBack = true;
+    }
+
+    if (shouldPushBack) {
+      await pushToCloudNow();
+    } else {
+      state.syncStatus = "ok";
+      state.lastSyncAt = Date.now();
+      state.syncError = "";
+    }
+
+    if (showNotice) {
+      state.syncNotice = {
+        type: "ok",
+        text: `☁️ ซิงก์ข้อมูลล่าสุดเรียบร้อยแล้ว (${formatSyncTime(state.lastSyncAt)})`,
+      };
+    }
+
+    syncTopbarUI();
+    if (state.stage === "home" || state.stage === "shop" || state.stage === "sync") {
+      render();
+    }
+    return true;
+  } catch (err) {
+    state.syncStatus = "err";
+    state.syncError = `เชื่อมต่อ Firebase ไม่สำเร็จ (${err.message || "เช็กอินเทอร์เน็ตหรือ Rules"})`;
+    if (showNotice) {
+      state.syncNotice = { type: "err", text: state.syncError };
+    }
+    syncTopbarUI();
+    if (state.stage === "sync") renderSync();
+    return false;
+  }
+}
+
 function getLocalDateKey(date = new Date()) {
   const y = date.getFullYear();
   const m = String(date.getMonth() + 1).padStart(2, "0");
@@ -279,7 +586,7 @@ function applyTheme(themeId) {
   }
 }
 
-// --- Free Dictionary API + Free Thai Translation (MyMemory API) ---
+// --- Free Dictionary API + Free Thai Translation ---
 const dictCache = {};
 const translateCache = {};
 let currentNativeAudio = null;
@@ -295,7 +602,11 @@ async function translateEnToTh(text) {
     if (!res.ok) return "";
     const json = await res.json();
     const translated = json?.responseData?.translatedText || "";
-    if (translated && translated.toLowerCase() !== trimmed.toLowerCase()) {
+    if (
+      translated &&
+      translated.toLowerCase() !== trimmed.toLowerCase() &&
+      !/^[\d\s\-+()]+$/.test(translated.trim())
+    ) {
       translateCache[trimmed] = translated;
       return translated;
     }
@@ -578,11 +889,18 @@ const state = {
   progress: loadProgress(),
   savedSession: loadSavedSession(),
   lesson: null,
-  stage: "home",
+  stage: "home", // home | sync | shop | srs | srsSummary | family | listen | speak | summary
   speechRate: savedSettings.speechRate,
   focusVolume: savedSettings.focusVolume,
   focusMode: "off",
   preferredVoice: null,
+
+  // Cloud Sync state
+  syncCode: loadSyncCode(),
+  syncStatus: "idle", // idle | syncing | ok | err
+  lastSyncAt: 0,
+  syncError: "",
+  syncNotice: null,
 
   // Monthly calendar state
   calendarYear: initNow.getFullYear(),
@@ -766,6 +1084,19 @@ function applyAutoStreakFreeze() {
 
 // --- Sync Topbar & Audio Panel UI ---
 function syncTopbarUI() {
+  if (btnSync) {
+    if (!state.syncCode) {
+      btnSync.textContent = "☁️ ซิงก์";
+    } else if (state.syncStatus === "syncing") {
+      btnSync.textContent = "☁️ ...";
+    } else if (state.syncStatus === "err") {
+      btnSync.textContent = "☁️ !";
+    } else {
+      btnSync.textContent = "☁️ ✓";
+    }
+    btnSync.classList.toggle("active", state.stage === "sync" || (!!state.syncCode && state.syncStatus === "ok"));
+  }
+
   btnShop.textContent = `🛍️ ${state.progress.points}`;
   btnShop.classList.toggle("active", state.stage === "shop");
   btnSpeed.textContent = `🔊 ${state.speechRate}x`;
@@ -919,7 +1250,7 @@ function recordLessonCompletion(lesson, listenScore, listenTotal, avgSpeak) {
   state.calendarMonth = now.getMonth();
   state.selectedDateKey = todayKey;
 
-  clearSavedSession();
+  clearSavedSession({ skipCloudPush: true });
   saveProgress(state.progress);
   syncTopbarUI();
 }
@@ -952,7 +1283,7 @@ function initPWA() {
   }
 }
 
-// --- Init (Load lessons.json + daily.json) ---
+// --- Init (Load lessons.json + daily.json + Cloud Sync) ---
 async function init() {
   applyTheme(state.progress.activeTheme);
   applyAutoStreakFreeze();
@@ -979,17 +1310,34 @@ async function init() {
     }
 
     render();
+
+    if (isFirebaseConfigured() && state.syncCode) {
+      syncWithCloud(false);
+    }
   } catch (err) {
     appEl.innerHTML = `
       <div class="card">
         <h2>ไม่สามารถโหลดไฟล์ lessons.json ได้</h2>
         <p style="margin:10px 0;color:var(--muted);">
-          กรุณาเปิดเกมผ่านไฟล์ <code>start-game.bat</code> หรือเปิดผ่านลิงก์ Netlify ครับ
+          กรุณารีเฟรชหน้าเว็บหรือตรวจสอบการเชื่อมต่ออินเทอร์เน็ตครับ
         </p>
       </div>
     `;
   }
 }
+
+// Auto-sync เมื่อสลับกลับมาเปิดแอปหรือเมื่อเน็ตกลับมา
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "visible" && isFirebaseConfigured() && state.syncCode) {
+    syncWithCloud(false);
+  }
+});
+
+window.addEventListener("online", () => {
+  if (isFirebaseConfigured() && state.syncCode) {
+    syncWithCloud(false);
+  }
+});
 
 // --- Navigation & Stage Setup ---
 function openShop() {
@@ -997,6 +1345,14 @@ function openShop() {
   stopAudioAndMic();
   state.stage = "shop";
   state.shopNotice = null;
+  render();
+}
+
+function openSync() {
+  saveCurrentSession();
+  stopAudioAndMic();
+  state.stage = "sync";
+  state.syncNotice = null;
   render();
 }
 
@@ -1300,7 +1656,7 @@ function buildDailySectionHtml(pausedLessonId) {
         <div class="section-title">📰 ด่านข่าวอัปเดตประจำวัน (Daily News)</div>
       </div>
       <div class="empty-day-note">
-        ยังไม่มีไฟล์ <code>daily.json</code> — ลองรันคำสั่ง <code>python scripts/update_daily.py</code> ในเครื่องเพื่อดึงข่าววันนี้ได้เลยครับ
+        กำลังรอข้อมูลข่าวประจำวันจาก <code>daily.json</code>
       </div>
     `;
   }
@@ -1344,6 +1700,7 @@ function buildDailySectionHtml(pausedLessonId) {
 function render() {
   syncTopbarUI();
   if (state.stage === "home") renderHome();
+  else if (state.stage === "sync") renderSync();
   else if (state.stage === "shop") renderShop();
   else if (state.stage === "srs") renderSRS();
   else if (state.stage === "srsSummary") renderSRSSummary();
@@ -1351,6 +1708,146 @@ function render() {
   else if (state.stage === "listen") renderListen();
   else if (state.stage === "speak") renderSpeak();
   else if (state.stage === "summary") renderSummary();
+}
+
+// --- Phase 2.3b: Cloud Sync View ---
+function renderSync() {
+  const configured = isFirebaseConfigured();
+  const connected = configured && !!state.syncCode;
+
+  let statusBadge = `<span class="badge">ยังไม่เชื่อมต่อ</span>`;
+  let statusSub = "ตั้งรหัสซิงก์เดียวกันบนคอม Windows และมือถือ Android เพื่อเชื่อมข้อมูลเป็นก้อนเดียวกัน";
+
+  if (!configured) {
+    statusBadge = `<span class="badge warn-tag">ยังไม่ใส่ลิงก์ Firebase</span>`;
+    statusSub = "กรุณานำลิงก์ Firebase Realtime Database ไปวางในบรรทัดที่ 1 ของไฟล์ app.js ก่อนครับ";
+  } else if (connected) {
+    if (state.syncStatus === "syncing") {
+      statusBadge = `<span class="badge warn-tag">⏳ กำลังซิงก์...</span>`;
+      statusSub = "กำลังดึงและรวมข้อมูลล่าสุดกับ Firebase";
+    } else if (state.syncStatus === "err") {
+      statusBadge = `<span class="badge" style="background:var(--danger-soft);color:var(--danger-text);">⚠️ ซิงก์ไม่สำเร็จ</span>`;
+      statusSub = state.syncError || "ตรวจสอบอินเทอร์เน็ตหรือ Rules ใน Firebase";
+    } else {
+      statusBadge = `<span class="badge done-tag">✅ เชื่อมต่อแล้ว</span>`;
+      statusSub = state.lastSyncAt
+        ? `ซิงก์ล่าสุดเมื่อ ${formatSyncTime(state.lastSyncAt)} (ระบบจะซิงก์ให้อัตโนมัติทุกครั้งที่เล่น)`
+        : "พร้อมซิงก์ข้อมูลข้ามเครื่องอัตโนมัติ";
+    }
+  }
+
+  const noticeHtml = state.syncNotice
+    ? `<div class="feedback ${state.syncNotice.type}">${escapeHtml(state.syncNotice.text)}</div>`
+    : "";
+
+  appEl.innerHTML = `
+    <div class="shop-header">
+      <button type="button" class="pill-btn" id="btnBackFromSync">← กลับหน้าหลัก</button>
+      ${statusBadge}
+    </div>
+
+    ${noticeHtml}
+
+    <section class="shop-section">
+      <h3>☁️ ซิงก์ข้อมูลข้ามเครื่อง (Windows ↔ Android)</h3>
+      <p class="shop-desc">ข้อมูลที่ซิงก์ให้ครบ: แต้มสะสม, ปฏิทินรายเดือน, Streak, Streak Freeze, ธีมสี, รางวัลที่ตั้งไว้, คลังทบทวน SRS และด่านที่เล่นค้างไว้</p>
+
+      <div class="sync-status-card">
+        <div>
+          <div class="log-name">${connected ? "สถานะการซิงก์: เปิดใช้งานอยู่" : "สถานะการซิงก์: ยังไม่ได้เชื่อมต่อ"}</div>
+          <div class="log-meta">${escapeHtml(statusSub)}</div>
+        </div>
+        ${connected ? `<span class="sync-code-pill">${escapeHtml(state.syncCode)}</span>` : ""}
+      </div>
+
+      ${
+        !configured
+          ? `<div class="feedback err">ยังไม่ได้ใส่ค่า <code>FIREBASE_DB_URL</code> ในบรรทัดที่ 1 ของไฟล์ <code>app.js</code> บน GitHub</div>`
+          : !connected
+            ? `
+              <form id="syncConnectForm">
+                <div class="sync-form-row">
+                  <input type="text" id="syncCodeInput" class="shop-input" placeholder="ตั้งรหัสซิงก์ส่วนตัว (อย่างน้อย 6 ตัว เช่น EQ-XXXX-XXXX)" minlength="6" maxlength="40" required />
+                  <button type="button" class="btn-buy secondary" id="btnGenSyncCode">🎲 สุ่มรหัส</button>
+                </div>
+                <button type="submit" class="btn btn-primary">🔗 เชื่อมต่อและซิงก์เดี๋ยวนี้</button>
+              </form>
+              <p class="shop-desc" style="margin-top:10px;margin-bottom:0;">
+                💡 <strong>วิธีเชื่อม 2 เครื่อง:</strong> กดสุ่มรหัสหรือตั้งรหัสเองในเครื่องแรกแล้วกดเชื่อมต่อ จากนั้นนำ<strong>รหัสเดียวกันเป๊ะ</strong>มากรอกในอีกเครื่อง ระบบจะดึงแต้มและปฏิทินมาชนกันให้อัตโนมัติครับ
+              </p>
+            `
+            : `
+              <div class="sync-btn-group">
+                <button type="button" class="btn btn-primary" id="btnSyncNow" ${state.syncStatus === "syncing" ? "disabled" : ""}>🔄 ซิงก์เดี๋ยวนี้</button>
+                <button type="button" class="btn btn-outline" id="btnCopySyncCode">📋 คัดลอกรหัสซิงก์</button>
+              </div>
+              <button type="button" class="link-btn" id="btnDisconnectSync" style="margin-top:14px;margin-bottom:0;">
+                🔌 ตัดการเชื่อมต่อเครื่องนี้ (ข้อมูลในเครื่องไม่หาย)
+              </button>
+            `
+      }
+    </section>
+  `;
+
+  document.getElementById("btnBackFromSync").onclick = () => {
+    state.stage = "home";
+    render();
+  };
+
+  const btnGen = document.getElementById("btnGenSyncCode");
+  if (btnGen) {
+    btnGen.onclick = () => {
+      const inp = document.getElementById("syncCodeInput");
+      if (inp) inp.value = generateRandomSyncCode();
+    };
+  }
+
+  const form = document.getElementById("syncConnectForm");
+  if (form) {
+    form.onsubmit = async (e) => {
+      e.preventDefault();
+      const inp = document.getElementById("syncCodeInput");
+      const code = (inp ? inp.value : "").trim();
+      if (code.length < 6) {
+        state.syncNotice = { type: "err", text: "กรุณาตั้งรหัสซิงก์อย่างน้อย 6 ตัวอักษรเพื่อความปลอดภัยครับ" };
+        renderSync();
+        return;
+      }
+      saveSyncCode(code);
+      state.syncNotice = null;
+      await syncWithCloud(true);
+    };
+  }
+
+  const btnNow = document.getElementById("btnSyncNow");
+  if (btnNow) {
+    btnNow.onclick = () => syncWithCloud(true);
+  }
+
+  const btnCopy = document.getElementById("btnCopySyncCode");
+  if (btnCopy) {
+    btnCopy.onclick = async () => {
+      try {
+        await navigator.clipboard.writeText(state.syncCode);
+        state.syncNotice = { type: "ok", text: `คัดลอกรหัส "${state.syncCode}" แล้ว นำไปวางในอีกเครื่องได้เลยครับ` };
+      } catch (_) {
+        state.syncNotice = { type: "info", text: `รหัสซิงก์ของคุณคือ: ${state.syncCode}` };
+      }
+      renderSync();
+    };
+  }
+
+  const btnDisc = document.getElementById("btnDisconnectSync");
+  if (btnDisc) {
+    btnDisc.onclick = () => {
+      saveSyncCode("");
+      state.syncStatus = "idle";
+      state.lastSyncAt = 0;
+      state.syncError = "";
+      state.syncNotice = { type: "info", text: "ตัดการเชื่อมต่อคลาวด์แล้ว (ข้อมูลเดิมยังอยู่ในเครื่องนี้ครบ)" };
+      renderSync();
+    };
+  }
 }
 
 function renderHome() {
@@ -2651,6 +3148,17 @@ btnHome.onclick = () => {
     render();
   }
 };
+
+if (btnSync) {
+  btnSync.onclick = () => {
+    if (state.stage === "sync") {
+      state.stage = "home";
+      render();
+    } else {
+      openSync();
+    }
+  };
+}
 
 btnShop.onclick = () => {
   if (state.stage === "shop") {
