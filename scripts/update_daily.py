@@ -263,38 +263,49 @@ Rules:
 - "listenTasks" MUST have exactly 3 items, each "blankWord" MUST appear verbatim in "sentence" and be included in the 4 "options".
 - "speakTasks" MUST have exactly 3 short, easy-to-speak sentences.
 """
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={urllib.parse.quote(api_key)}"
+    models_to_try = ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-3.6-flash"]
     payload = json.dumps(
         {
             "contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {
-                "temperature": 0.4,
                 "responseMimeType": "application/json",
             },
         }
     ).encode("utf-8")
 
-    req = urllib.request.Request(
-        url,
-        data=payload,
-        headers={"Content-Type": "application/json"},
-        method="POST",
-    )
-    with urllib.request.urlopen(req, timeout=25, context=SSL_CTX) as resp:
-        data = json.loads(resp.read().decode("utf-8"))
+    last_err = None
+    for model_name in models_to_try:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={urllib.parse.quote(api_key)}"
+        req = urllib.request.Request(
+            url,
+            data=payload,
+            headers={"Content-Type": "application/json"},
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=60, context=SSL_CTX) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+            raw_text = data["candidates"][0]["content"]["parts"][0]["text"].strip()
+            raw_text = re.sub(r"^```(?:json)?\s*|\s*```$", "", raw_text, flags=re.IGNORECASE)
+            lesson = json.loads(raw_text)
+            if (
+                isinstance(lesson.get("family"), list)
+                and len(lesson["family"]) >= 3
+                and isinstance(lesson.get("listenTasks"), list)
+                and len(lesson["listenTasks"]) >= 2
+                and isinstance(lesson.get("speakTasks"), list)
+                and len(lesson["speakTasks"]) >= 2
+            ):
+                return lesson
+            last_err = ValueError(f"{model_name}: JSON schema incomplete")
+        except urllib.error.HTTPError as e:
+            body = e.read().decode("utf-8", errors="ignore")[:200]
+            last_err = RuntimeError(f"{model_name} HTTP {e.code}: {body}")
+        except Exception as e:
+            last_err = RuntimeError(f"{model_name}: {e}")
 
-    raw_text = data["candidates"][0]["content"]["parts"][0]["text"].strip()
-    lesson = json.loads(raw_text)
-    if (
-        isinstance(lesson.get("family"), list)
-        and len(lesson["family"]) >= 3
-        and isinstance(lesson.get("listenTasks"), list)
-        and len(lesson["listenTasks"]) >= 2
-        and isinstance(lesson.get("speakTasks"), list)
-        and len(lesson["speakTasks"]) >= 2
-    ):
-        return lesson
-    raise ValueError("Gemini JSON schema incomplete")
+    raise last_err or ValueError("All Gemini models failed")
+
 
 
 def build_lesson_free_fallback(article, date_str, idx):
