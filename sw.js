@@ -1,4 +1,4 @@
-const CACHE_NAME = "engquest365-cache-v4";
+const CACHE_NAME = "engquest365-cache-v5";
 const ASSETS = [
   "./",
   "./index.html",
