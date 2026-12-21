@@ -1,12 +1,12 @@
 import { SPEED_OPTIONS } from "./config.js";
 import {
-  dom, state, applyTheme, applyAutoStreakFreeze, syncTopbarUI, saveSettings,
-  focusAudio, goHomePreservingProgress, shareAppWithFriends, isFirebaseConfigured,
-  syncWithCloud, registerViews, navigate, render
+  DATA_CACHE_KEY, dom, state, sfx, applyTheme, applyAutoStreakFreeze, syncTopbarUI,
+  saveSettings, focusAudio, goHomePreservingProgress, shareAppWithFriends,
+  isFirebaseConfigured, syncWithCloud, registerViews, navigate, render
 } from "./core.js";
 import { renderHome } from "./mode-home.js";
 import { STARTER_FOUNDATIONS, renderFoundationHub, renderFoundationPlay } from "./mode-foundation.js";
-import { STARTER_VOCAB_SETS, renderVocabHub, renderVocabStudy, renderVocabGame } from "./mode-vocab.js";
+import { STARTER_VOCAB_SETS, renderVocabHub, renderVocabStudy, renderVocabGame, renderVocabBlitz } from "./mode-vocab.js";
 import { renderArenaHub, renderLessonFamily, renderLessonListen, renderLessonSpeak, renderSummary } from "./mode-arena.js";
 import { renderSRS, renderShop, renderSync } from "./mode-extras.js";
 
@@ -17,6 +17,7 @@ registerViews({
   vocabHub: renderVocabHub,
   vocabStudy: renderVocabStudy,
   vocabGame: renderVocabGame,
+  vocabBlitz: renderVocabBlitz,
   arenaHub: renderArenaHub,
   family: renderLessonFamily,
   listen: renderLessonListen,
@@ -29,9 +30,24 @@ registerViews({
 
 function mergeUniqueById(baseList, extraList) {
   const map = new Map();
-  baseList.forEach((x) => map.set(x.id, x));
-  extraList.forEach((x) => map.set(x.id, x));
+  (baseList || []).forEach((x) => { if (x?.id) map.set(x.id, x); });
+  (extraList || []).forEach((x) => { if (x?.id) map.set(x.id, x); });
   return Array.from(map.values());
+}
+
+// Inject SFX Toggle into Audio Panel (ไม่ต้องแก้ index.html)
+const panelInner = dom.audioPanel?.querySelector(".audio-panel-inner");
+if (panelInner && !document.getElementById("btnToggleSfx")) {
+  const row = document.createElement("div");
+  row.className = "sfx-toggle-row";
+  row.innerHTML = `<span class="panel-subhead" style="margin:0;">🔔 เสียงเอฟเฟกต์เกม (Combo/ชนะ)</span><button type="button" id="btnToggleSfx" class="pill-btn"></button>`;
+  panelInner.appendChild(row);
+  document.getElementById("btnToggleSfx").onclick = () => {
+    state.sfxEnabled = !state.sfxEnabled;
+    saveSettings();
+    syncTopbarUI();
+    if (state.sfxEnabled) sfx.correct(2);
+  };
 }
 
 // Topbar & Audio Panel Events
@@ -69,31 +85,65 @@ if (dom.btnInstall) dom.btnInstall.onclick = async () => { if (!deferredPrompt) 
 document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible" && isFirebaseConfigured() && state.syncCode) syncWithCloud(false); });
 window.addEventListener("online", () => { if (isFirebaseConfigured() && state.syncCode) syncWithCloud(false); });
 
-// Boot
+function applyDataSnapshot(snap) {
+  if (!snap) return;
+  if (Array.isArray(snap.lessons)) state.lessons = snap.lessons;
+  if (Array.isArray(snap.dailyLessons)) state.dailyLessons = snap.dailyLessons;
+  if (snap.dailyUpdatedAt) state.dailyUpdatedAt = snap.dailyUpdatedAt;
+  if (Array.isArray(snap.packLessons)) state.packLessons = snap.packLessons;
+  if (snap.packsUpdatedAt) state.packsUpdatedAt = snap.packsUpdatedAt;
+  state.foundations = mergeUniqueById(STARTER_FOUNDATIONS, snap.remoteFd || []);
+  state.vocabSets = mergeUniqueById(STARTER_VOCAB_SETS, snap.remoteVc || []);
+}
+
+// Instant Boot: โชว์ทันทีจากแคช/ชุดตั้งต้น แล้วค่อยดึงข้อมูลล่าสุดมาอัปเดตเงียบๆ
 async function init() {
   applyTheme(state.progress.activeTheme);
   applyAutoStreakFreeze();
   syncTopbarUI();
-  const t = Date.now();
+
+  // 1) โหลดจากแคชทันที (0ms ไม่ค้างหน้าโหลด)
+  state.foundations = [...STARTER_FOUNDATIONS];
+  state.vocabSets = [...STARTER_VOCAB_SETS];
   try {
-    const [coreRes, dailyRes, packsRes, fdRes, vcRes] = await Promise.all([
-      fetch("./lessons.json"),
-      fetch(`./daily.json?t=${t}`).catch(() => null),
-      fetch(`./packs.json?t=${t}`).catch(() => null),
-      fetch(`./foundations.json?t=${t}`).catch(() => null),
-      fetch(`./core_vocab.json?t=${t}`).catch(() => null),
-    ]);
-    state.lessons = coreRes.ok ? await coreRes.json() : [];
-    if (dailyRes?.ok) { const d = await dailyRes.json().catch(() => null); if (d?.lessons) { state.dailyLessons = d.lessons; state.dailyUpdatedAt = d.updatedAt || ""; } }
-    if (packsRes?.ok) { const p = await packsRes.json().catch(() => null); if (p?.lessons) { state.packLessons = p.lessons; state.packsUpdatedAt = p.updatedAt || ""; } }
-    const remoteFd = fdRes?.ok ? (await fdRes.json().catch(() => null))?.lessons || [] : [];
-    const remoteVc = vcRes?.ok ? (await vcRes.json().catch(() => null))?.sets || [] : [];
-    state.foundations = mergeUniqueById(STARTER_FOUNDATIONS, remoteFd);
-    state.vocabSets = mergeUniqueById(STARTER_VOCAB_SETS, remoteVc);
+    const cached = JSON.parse(localStorage.getItem(DATA_CACHE_KEY) || "null");
+    if (cached) applyDataSnapshot(cached);
+  } catch (_) {}
+  render();
+
+  // 2) แอบซิงก์ข้อมูลล่าสุดด้านหลัง
+  if (isFirebaseConfigured() && state.syncCode) syncWithCloud(false);
+
+  const t = Date.now();
+  const safeJson = async (url) => {
+    try { const r = await fetch(url); return r.ok ? await r.json() : null; }
+    catch (_) { return null; }
+  };
+
+  const [coreData, dailyData, packsData, fdData, vcData] = await Promise.all([
+    safeJson("./lessons.json"),
+    safeJson(`./daily.json?t=${t}`),
+    safeJson(`./packs.json?t=${t}`),
+    safeJson(`./foundations.json?t=${t}`),
+    safeJson(`./core_vocab.json?t=${t}`),
+  ]);
+
+  const snap = {
+    lessons: Array.isArray(coreData) ? coreData : state.lessons,
+    dailyLessons: Array.isArray(dailyData?.lessons) ? dailyData.lessons : state.dailyLessons,
+    dailyUpdatedAt: dailyData?.updatedAt || state.dailyUpdatedAt,
+    packLessons: Array.isArray(packsData?.lessons) ? packsData.lessons : state.packLessons,
+    packsUpdatedAt: packsData?.updatedAt || state.packsUpdatedAt,
+    remoteFd: Array.isArray(fdData?.lessons) ? fdData.lessons : [],
+    remoteVc: Array.isArray(vcData?.sets) ? vcData.sets : [],
+  };
+
+  applyDataSnapshot(snap);
+  try { localStorage.setItem(DATA_CACHE_KEY, JSON.stringify(snap)); } catch (_) {}
+
+  // อัปเดตหน้าจอเฉพาะเมื่ออยู่ที่หน้าศูนย์รวม (ไม่ขัดจังหวะตอนกำลังเล่นด่าน)
+  if (["home", "vocabHub", "foundationHub", "arenaHub"].includes(state.stage)) {
     render();
-    if (isFirebaseConfigured() && state.syncCode) syncWithCloud(false);
-  } catch (err) {
-    dom.appEl.innerHTML = `<div class="card"><h2>โหลดบทเรียนไม่สำเร็จ</h2><p style="color:var(--muted);margin-top:8px;">กรุณารีเฟรชหน้าเว็บอีกครั้งครับ</p></div>`;
   }
 }
 
