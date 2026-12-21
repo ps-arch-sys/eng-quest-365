@@ -1,0 +1,463 @@
+{
+  "updatedAt": "2026-12-21",
+  "updatedAtIso": "2026-12-21T10:40:10+07:00",
+  "totalCount": 4,
+  "lessons": [
+    {
+      "id": "life-2026-12-21-1",
+      "category": "life",
+      "categoryLabel": "ชีวิตประจำวัน & งาน",
+      "isDaily": false,
+      "source": "Real-Life & Work",
+      "addedDate": "2026-12-21",
+      "level": "A2-B1",
+      "topic": "Introducing Yourself and Your Job",
+      "topicTh": "แนะนำตัวและบอกงานที่ทำแบบเป็นธรรมชาติ",
+      "root": "I WORK AS",
+      "icon": "💬",
+      "imageQuery": "office desk meeting",
+      "rootMeaning": "ฉันทำงานเป็น...",
+      "newsSummary": "Hi, I'm Alex. I work as a project manager at a tech company. Nice to meet you all!",
+      "newsSummaryTh": "สวัสดีครับ ผมอเล็กซ์ ผมทำงานเป็นผู้จัดการโครงการที่บริษัทเทคโนโลยี ยินดีที่ได้รู้จักทุกคนครับ (ใช้แนะนำตัวในที่ทำงานหรือการประชุมใหม่ๆ)",
+      "rootTip": "เวลาแนะนำตัว ไม่ต้องท่องเป็นประโยคยาวๆ ให้พูดชื่อ แล้วตามด้วย 'I work as a...' เพื่อบอกตำแหน่ง จะฟังดูเป็นธรรมชาติและโปรโมชั่นตัวเองได้ดี",
+      "family": [
+        {
+          "word": "I work as",
+          "pos": "phrase",
+          "ipa": "/aɪ wɜːrk æz/",
+          "thaiRead": "ไอ *เวิร์ค* แอส",
+          "meaning": "ฉันทำงานเป็นตำแหน่ง...",
+          "example": "I work as a graphic designer for a local agency.",
+          "exampleTh": "ฉันทำงานเป็นนักออกแบบกราฟิกให้กับบริษัทเอเจนซี่ท้องถิ่น",
+          "tip": "เชื่อมเสียง k ใน work กับ as เป็น 'เวิร์ค-แคส' จะลื่นไหลมาก"
+        },
+        {
+          "word": "I'm in charge of",
+          "pos": "phrase",
+          "ipa": "/aɪm ɪn tʃɑːrdʒ ʌv/",
+          "thaiRead": "ไอม์ อิน *ชาร์จ* ออฟ",
+          "meaning": "ฉันรับผิดชอบดูแลเรื่อง...",
+          "example": "I'm in charge of handling customer service requests.",
+          "exampleTh": "ฉันรับผิดชอบดูแลการจัดการคำขอฝ่ายบริการลูกค้า",
+          "tip": "ใช้แทนคำว่า 'responsible for' ฟังดูเป็นเจ้าของภาษามากกว่า"
+        },
+        {
+          "word": "team up with",
+          "pos": "phrase",
+          "ipa": "/tiːm ʌp wɪð/",
+          "thaiRead": "*ทีม* อัพ วิธ",
+          "meaning": "ร่วมมือกับ, ทำงานร่วมกัน",
+          "example": "I usually team up with the sales department.",
+          "exampleTh": "ฉันมักจะทำงานร่วมกับแผนกขายอยู่บ่อยๆ",
+          "tip": "ออกเสียง v ใน with เบาๆ ไม่ต้องเน้นหนักเกินไป"
+        },
+        {
+          "word": "based in",
+          "pos": "phrase",
+          "ipa": "/beɪst ɪn/",
+          "thaiRead": "เบิ้สท์ อิน",
+          "meaning": "มีสำนักงานใหญ่อยู่ที่, ประจำอยู่ที่",
+          "example": "Our marketing team is based in Bangkok.",
+          "exampleTh": "ทีมการตลาดของเราประจำการอยู่ที่กรุงเทพฯ",
+          "tip": "นิยมใช้บอกโลเคชั่นของบริษัทหรือทีมที่เราทำงานอยู่"
+        }
+      ],
+      "listenTasks": [
+        {
+          "sentence": "Hi everyone, I work as a digital marketer here.",
+          "blankWord": "marketer",
+          "thai": "สวัสดีทุกคน ฉันทำงานเป็นนักการตลาดดิจิทัลอยู่ที่นี่",
+          "options": [
+            "marketer",
+            "manager",
+            "designer",
+            "developer"
+          ]
+        },
+        {
+          "sentence": "Right now, I am in charge of social media campaigns.",
+          "blankWord": "charge",
+          "thai": "ตอนนี้ฉันรับผิดชอบแคมเปญโซเชียลมีเดียอยู่",
+          "options": [
+            "charge",
+            "front",
+            "middle",
+            "space"
+          ]
+        },
+        {
+          "sentence": "Our main office is based in downtown Bangkok.",
+          "blankWord": "based",
+          "thai": "สำนักงานใหญ่ของเราตั้งอยู่ในใจกลางกรุงเทพฯ",
+          "options": [
+            "based",
+            "placed",
+            "located",
+            "seated"
+          ]
+        }
+      ],
+      "speakTasks": [
+        {
+          "sentence": "Hi, I work as a project coordinator.",
+          "thai": "สวัสดีครับ/ค่ะ ฉันทำงานเป็นผู้ประสานงานโครงการ",
+          "pronounceTip": "เน้นเสียงที่คำว่า coordinator (โค-ออร์-ดิ-เน-เทอร์) และทอดเสียงต่ำลงตอนท้ายประโยค"
+        },
+        {
+          "sentence": "I'm in charge of daily operations.",
+          "thai": "ฉันรับผิดชอบการดำเนินงานประจำวัน",
+          "pronounceTip": "เชื่อมเสียง 'in charge of' ให้ติดกันเป็น 'อิน-ชาร์จ-อฟ'"
+        },
+        {
+          "sentence": "Nice to meet you all today.",
+          "thai": "ยินดีที่ได้รู้จักทุกคนในวันนี้นะครับ/ค่ะ",
+          "pronounceTip": "ออกเสียง you all เป็นเสียงเชื่อม 'ยูล' ให้ฟังดูเป็นกันเอง"
+        }
+      ],
+      "imageUrl": "https://api.openverse.org/v1/images/4d449fe3-ecdf-414e-84a9-099fb39f434c/thumb/",
+      "imageCredit": "Photo: Phillie Casablanca (BY)"
+    },
+    {
+      "id": "life-2026-12-21-2",
+      "category": "life",
+      "categoryLabel": "ชีวิตประจำวัน & งาน",
+      "isDaily": false,
+      "source": "Real-Life & Work",
+      "addedDate": "2026-12-21",
+      "level": "A2-B1",
+      "topic": "Sharing Updates in Team Meetings",
+      "topicTh": "การอัปเดตงานและเสนอไอเดียในที่ประชุมสั้นๆ",
+      "root": "QUICK UPDATES & IDEAS",
+      "icon": "💬",
+      "imageQuery": "office team meeting room",
+      "rootMeaning": "การอัปเดตงานด่วนและแชร์ไอเดีย",
+      "newsSummary": "A: Quick update from my side, I finished the report. B: That's great! How about we add some charts?",
+      "newsSummaryTh": "เอ: ขออัปเดตสั้นๆ ฝั่งฉันนะ ฉันทำรายงานเสร็จแล้ว บี: เยี่ยมเลย! เราลองเพิ่มกราฟเข้าไปด้วยดีไหม?",
+      "rootTip": "เวลาประชุมสั้นๆ ให้ขึ้นต้นด้วยวลีสั้นๆ เช่น Quick update แล้วค่อยเข้าเรื่อง จะช่วยให้คนฟังโฟกัสได้ง่ายขึ้น",
+      "family": [
+        {
+          "word": "Quick update",
+          "pos": "phrase",
+          "ipa": "/kwɪk ˈʌp.deɪt/",
+          "thaiRead": "ควิก *อัป*-เดต",
+          "meaning": "การอัปเดตสั้นๆ",
+          "example": "Here is a quick update on my current project status.",
+          "exampleTh": "นี่คือการอัปเดตสั้นๆ เกี่ยวกับสถานะโปรเจกต์ปัจจุบันของฉัน",
+          "tip": "เน้นเสียงหนักที่คำว่า Quick และอัปเดตเสียงท้ายด้วยตัว T"
+        },
+        {
+          "word": "On track",
+          "pos": "phrase",
+          "ipa": "/ɒn træk/",
+          "thaiRead": "ออน *แทร็ค*",
+          "meaning": "เป็นไปตามแผน กำหนดเวลา",
+          "example": "Everything is on track for our launch next week.",
+          "exampleTh": "ทุกอย่างเป็นไปตามแผนสำหรับการเปิดตัวสัปดาห์หน้า",
+          "tip": "ออกเสียงเชื่อมคำว่า On และ track ติดกันเล็กน้อย"
+        },
+        {
+          "word": "To add to that",
+          "pos": "phrase",
+          "ipa": "/tuː æd tuː ðæt/",
+          "thaiRead": "ทู *แอ็ด* ทู *แซ็ท*",
+          "meaning": "ขอเสริมจากเรื่องที่พูดมา",
+          "example": "To add to that, we should also check the budget.",
+          "exampleTh": "ขอเสริมจากเรื่องนั้น เราควรตรวจสอบงบประมาณด้วยเช่นกัน",
+          "tip": "ใช้พูดเมื่อต้องการออกความเห็นต่อจากเพื่อนร่วมงานแบบสุภาพ"
+        },
+        {
+          "word": "How about",
+          "pos": "phrase",
+          "ipa": "/haʊ əˈbaʊt/",
+          "thaiRead": "ฮาว อะ-*เบ้าท์*",
+          "meaning": "แล้ว...ล่ะ / เสนอแนะว่า...",
+          "example": "How about we schedule a quick call tomorrow?",
+          "exampleTh": "ถ้าเรานัดคุยสั้นๆ กันพรุ่งนี้ล่ะ เป็นยังไงบ้าง?",
+          "tip": "เสียง how และ about เชื่อมเสียงกันเป็น ฮาว-อะเบ้าท์"
+        }
+      ],
+      "listenTasks": [
+        {
+          "sentence": "Here is a quick update on my weekly progress.",
+          "blankWord": "update",
+          "thai": "นี่คือการอัปเดตสั้นๆ เกี่ยวกับความคืบหน้าประจำสัปดาห์ของฉัน",
+          "options": [
+            "update",
+            "report",
+            "project",
+            "meeting"
+          ]
+        },
+        {
+          "sentence": "Don't worry, the marketing plan is on track.",
+          "blankWord": "track",
+          "thai": "ไม่ต้องห่วง แผนการตลาดเป็นไปตามกำหนดการ",
+          "options": [
+            "track",
+            "time",
+            "plan",
+            "ready"
+          ]
+        },
+        {
+          "sentence": "How about we try a different approach today?",
+          "blankWord": "about",
+          "thai": "ถ้าวันนี้เราลองใช้วิธีการอื่นดูล่ะ?",
+          "options": [
+            "about",
+            "if",
+            "think",
+            "like"
+          ]
+        }
+      ],
+      "speakTasks": [
+        {
+          "sentence": "Quick update, my part is completely finished now.",
+          "thai": "ขออัปเดตสั้นๆ ตอนนี้ส่วนของฉันเสร็จเรียบร้อยแล้ว",
+          "pronounceTip": "เว้นจังหวะหายใจสั้นๆ หลังคำว่า Quick update เพื่อให้คนฟังตั้งตัวทัน"
+        },
+        {
+          "sentence": "Everything looks on track for the presentation.",
+          "thai": "ทุกอย่างเป็นไปตามแผนสำหรับการนำเสนอแล้ว",
+          "pronounceTip": "เน้นเสียงหนักที่คำว่า track และออกเสียงตัว t ชัดเจน"
+        },
+        {
+          "sentence": "How about we move this topic to next week?",
+          "thai": "ถ้าเราเลื่อนหัวข้อนี้ไปคุยกันสัปดาห์หน้าล่ะ?",
+          "pronounceTip": "ออกเสียงเชื่อม How about เป็นเสียงลมยาวๆ แบบเป็นกันเอง"
+        }
+      ],
+      "imageUrl": "https://api.openverse.org/v1/images/f1184964-b773-43f2-bf93-5aab95618074/thumb/",
+      "imageCredit": "Photo: Nimbuzz (BY)"
+    },
+    {
+      "id": "media-2026-12-21-1",
+      "category": "media",
+      "categoryLabel": "หนัง & เพลง",
+      "isDaily": false,
+      "source": "Movies & Songs",
+      "addedDate": "2026-12-21",
+      "level": "A2-B1",
+      "topic": "Sarcastic Sitcom Comebacks and Quips",
+      "topicTh": "ประโยคจิกกัดและมุกตลกสุดฮิตจากซิทคอม",
+      "root": "SERIOUSLY?",
+      "icon": "🎬",
+      "imageQuery": "friends sitting on sofa laughing, comedy tv studio, popcorn and drinks",
+      "rootMeaning": "จริงดิ? / พูดเป็นเล่นน่า!",
+      "newsSummary": "Ross: I got a permanent couch on the street! Chandler: Seriously? That sounds like a terrible idea.",
+      "newsSummaryTh": "รอสส์พูดว่าเขาได้โซฟาถาวรริมถนน แชนดลีย์เลยตอบว่า 'จริงดิ? ฟังดูเป็นความคิดที่แย่มากๆ เลยนะ' เหมาะกับเวลาเพื่อนพูดอะไรแปลกๆ แล้วเราอยากแซวขำๆ",
+      "rootTip": "คำว่า Seriously ในซิทคอมฝรั่งมักใช้เสียงสูงตอนท้ายเพื่อแสดงความประหลาดใจแกมหมั่นไส้นิดๆ",
+      "family": [
+        {
+          "word": "my bad",
+          "pos": "phrase",
+          "ipa": "/maɪ bæd/",
+          "thaiRead": "มาศ-*แบ็ด*",
+          "meaning": "ฉันผิดเอง / ฉันพลาดไป",
+          "example": "Oh, my bad, I didn't see your coffee cup there.",
+          "exampleTh": "โอ้ โทษที ฉันไม่เห็นแก้วกาแฟของคุณตรงนั้น",
+          "tip": "ใช้พูดขอโทษแบบเบาๆ กับเพื่อนฝูงหรือคนสนิท ไม่ทางการ"
+        },
+        {
+          "word": "it is what it is",
+          "pos": "phrase",
+          "ipa": "/ɪt ɪz wɒt ɪt ɪz/",
+          "thaiRead": "อิท-อิบส์-*ว็อท*-อิท-อิบส์",
+          "meaning": "มันก็เป็นอย่างนั้นแหละ (ทำอะไรไม่ได้)",
+          "example": "We lost the game, but hey, it is what it is.",
+          "exampleTh": "พวกเราแพ้เกมนั้น แต่ก็นะ มันก็เป็นแบบนั้นแหละ",
+          "tip": "สำนวนสุดฮิตเวลาเจอเรื่องซวยๆ แล้วต้องทำใจยอมรับความจริง"
+        },
+        {
+          "word": "get a life",
+          "pos": "phrase",
+          "ipa": "/ɡɛt ə laɪf/",
+          "thaiRead": "เกด-อะ-*ไลฟ์*",
+          "meaning": "ไปหาอะไรทำที่มีสาระเถอะ / เลิกยุ่งเรื่องชาวบ้านได้แล้ว",
+          "example": "Stop gossiping about him and just get a life.",
+          "exampleTh": "หยุดนินทาเขาแล้วไปใช้ชีวิตของตัวเองเถอะ",
+          "tip": "ใช้พูดตอบโต้คนที่ชอบจุ้นจ้านเรื่องของเราแบบขำๆ หรือหมั่นไส้"
+        },
+        {
+          "word": "not my circus",
+          "pos": "phrase",
+          "ipa": "/nɒt maɪ ˈsɜːkəs/",
+          "thaiRead": "น็อต-มาศ-*เซอ-คัส*",
+          "meaning": "ไม่ใช่เรื่องของฉัน (ไม่อยากยุ่ง)",
+          "example": "They are arguing again, but not my circus, not my monkeys.",
+          "exampleTh": "พวกเขากำลังเถียงกันอีกแล้ว แต่ไม่ใช่เรื่องของฉัน ฉันไม่เกี่ยว",
+          "tip": "ย่อมาจากสำนวนเต็ม 'Not my circus, not my monkeys' แปลว่าธุระไม่ใช่"
+        }
+      ],
+      "listenTasks": [
+        {
+          "sentence": "Oops, my bad, I completely forgot about our meeting today.",
+          "blankWord": "my bad",
+          "thai": "อุ๊ย ฉันผิดเอง ฉันลืมการประชุมของเราวันนี้ไปสนิทเลย",
+          "options": [
+            "my bad",
+            "get a life",
+            "it is what it is",
+            "seriously"
+          ]
+        },
+        {
+          "sentence": "Traffic is terrible this morning, but hey, it is what it is.",
+          "blankWord": "it is what it is",
+          "thai": "รถติดมากเลยเช้านี้ แต่นะ มันก็ช่วยไม่ได้ล่ะนะ",
+          "options": [
+            "it is what it is",
+            "my bad",
+            "not my circus",
+            "seriously"
+          ]
+        },
+        {
+          "sentence": "Stop worrying about other people and just get a life.",
+          "blankWord": "get a life",
+          "thai": "เลิกกังวลเรื่องคนอื่นแล้วไปใช้ชีวิตของเธอซะเถอะ",
+          "options": [
+            "get a life",
+            "my bad",
+            "it is what it is",
+            "seriously"
+          ]
+        }
+      ],
+      "speakTasks": [
+        {
+          "sentence": "Oh, my bad, I will fix it right now.",
+          "thai": "โอ้ ฉันผิดเอง เดี๋ยวฉันแก้ให้เดี๋ยวนี้เลย",
+          "pronounceTip": "เชื่อมเสียง 'my' กับ 'bad' รวบเป็น มาศแบ็ด แบบเร็วๆ"
+        },
+        {
+          "sentence": "It is what it is, let's move on.",
+          "thai": "มันก็เป็นแบบนั้นแหละ ไปต่อกันเถอะ",
+          "pronounceTip": "ออกเสียง 'it is' ควบกล้ำติดกันเป็น อิ-ทิส สไตล์ฝรั่ง"
+        },
+        {
+          "sentence": "Seriously? I can't believe you did that!",
+          "thai": "จริงดิ? ฉันไม่อยากจะเชื่อเลยว่าเธอทำแบบนั้น!",
+          "pronounceTip": "เน้นเสียงสูงที่คำว่า Seriously เพื่อแสดงอารมณ์ตกใจ"
+        }
+      ],
+      "imageUrl": "https://api.openverse.org/v1/images/e87323af-4360-419c-ac2e-feb7a5430475/thumb/",
+      "imageCredit": "Photo: Infrogmation (BY)"
+    },
+    {
+      "id": "media-2026-12-21-2",
+      "category": "media",
+      "categoryLabel": "หนัง & เพลง",
+      "isDaily": false,
+      "source": "Movies & Songs",
+      "addedDate": "2026-12-21",
+      "level": "A2-B1",
+      "topic": "Smart Work Team Idioms",
+      "topicTh": "สำนวนการทำงานและทีมเวิร์กสุดฉลาดจากซีรีส์ธุรกิจ",
+      "root": "TEAMWORK IDIOMS",
+      "icon": "🎬",
+      "imageQuery": "modern office whiteboard brainstorming startup team",
+      "rootMeaning": "สำนวนและประโยคยอดฮิตสำหรับการทำงานเป็นทีมในออฟฟิศ",
+      "newsSummary": "Alex: Let's touch base tomorrow morning to map out our new project. Sam: Sounds good! I will bring some fresh ideas to the table.",
+      "newsSummaryTh": "อเล็กซ์: พรุ่งนี้เช้าเรามาคุยอัปเดตสั้นๆ เพื่อวางแผนโปรเจกต์ใหม่กันเถอะ แซม: ฟังดูเข้าท่า! เดี๋ยวฉันจะเอาไอเดียใหม่ๆ มาเสนอในที่ประชุม (ฟีลซีรีส์แนว Startup หรือซิลิคอนวัลเลย์ เวลาประชุมระดมสมอง)",
+      "rootTip": "คำว่า 'bring to the table' และ 'touch base' เป็นสำนวนที่ใช้บ่อยมากๆ ในการทำงานกับชาวต่างชาติ ช่วยให้เราดูเป็นมืออาชีพและพูดภาษาอังกฤษได้ไหลลื่นขึ้น",
+      "family": [
+        {
+          "word": "touch base",
+          "pos": "phrase",
+          "ipa": "/tʌtʃ beɪs/",
+          "thaiRead": "ทัช-*เบส*",
+          "meaning": "พูดคุยสั้นๆ เพื่ออัปเดตงาน",
+          "example": "Let us touch base after the client meeting tomorrow.",
+          "exampleTh": "เดี๋ยวเราค่อยคุยอัปเดตกันหลังประชุมกับลูกค้าพรุ่งนี้",
+          "tip": "ยืมมาจากเบสบอล หมายถึงการแตะฐานเพื่อเช็กความปลอดภัย"
+        },
+        {
+          "word": "bring to the table",
+          "pos": "phrase",
+          "ipa": "/brɪŋ tuː ðə ˈteɪbl/",
+          "thaiRead": "บริง ทู เดอะ-*เทเบิล*",
+          "meaning": "เสนอไอเดียหรือประโยชน์ที่มีค่าให้กับทีม",
+          "example": "What skills do you bring to the table for this project?",
+          "exampleTh": "คุณมีทักษะอะไรที่จะมาช่วยโปรเจกต์นี้บ้าง",
+          "tip": "นึกถึงการยกของดีๆ มาวางบนโต๊ะประชุมเพื่อให้ทุกคนเห็น"
+        },
+        {
+          "word": "on the same page",
+          "pos": "phrase",
+          "ipa": "/ɒn ðə seɪm peɪdʒ/",
+          "thaiRead": "ออน เดอะ *เซม* *เพจ*",
+          "meaning": "เข้าใจตรงกัน คิดไปในทิศทางเดียวกัน",
+          "example": "I just want to make sure we are on the same page.",
+          "exampleTh": "ฉันแค่อยากให้แน่ใจว่าพวกเราเข้าใจตรงกัน",
+          "tip": "เหมือนการเปิดหนังสือหน้าเดียวกันเพื่ออ่านเนื้อหาพร้อมกัน"
+        },
+        {
+          "word": "ball is in your court",
+          "pos": "phrase",
+          "ipa": "/bɔːl ɪz ɪn jɔː kɔːt/",
+          "thaiRead": "บอล อิส อิน ยัวร์-*คอร์ท*",
+          "meaning": "ตาคุณเป็นคนตัดสินใจหรือลงมือทำต่อแล้ว",
+          "example": "I sent the proposal, now the ball is in your court.",
+          "exampleTh": "ฉันส่งข้อเสนอไปแล้ว ตอนนี้ตาคุณตัดสินใจต่อแล้วนะ",
+          "tip": "มาจากกีฬาเทนนิส เมื่อลูกมาฝั่งเรา เราต้องเป็นคนตีโต้กลับ"
+        }
+      ],
+      "listenTasks": [
+        {
+          "sentence": "Let us touch base tomorrow afternoon to discuss the budget.",
+          "blankWord": "touch base",
+          "thai": "พรุ่งนี้บ่ายเรามาคุยอัปเดตเรื่องงบประมาณกันเถอะ",
+          "options": [
+            "touch base",
+            "take a break",
+            "turn around",
+            "talk back"
+          ]
+        },
+        {
+          "sentence": "She always brings great ideas to the table during meetings.",
+          "blankWord": "table",
+          "thai": "เธอนำไอเดียเจ๋งๆ มาเสนอในที่ประชุมเสมอ",
+          "options": [
+            "table",
+            "kitchen",
+            "office",
+            "window"
+          ]
+        },
+        {
+          "sentence": "We need to make sure everyone is on the same page.",
+          "blankWord": "page",
+          "thai": "เราต้องมั่นใจว่าทุกคนเข้าใจตรงกัน",
+          "options": [
+            "page",
+            "room",
+            "team",
+            "floor"
+          ]
+        }
+      ],
+      "speakTasks": [
+        {
+          "sentence": "Let us touch base later this afternoon.",
+          "thai": "เดี๋ยวช่วงบ่ายนี้เราค่อยคุยอัปเดตกันนะ",
+          "pronounceTip": "เชื่อมเสียง 'touch' กับ 'base' แบบเร็วๆ และเน้นเสียงหนักที่คำว่า base"
+        },
+        {
+          "sentence": "Are we all on the same page now?",
+          "thai": "ตอนนี้พวกเราเข้าใจตรงกันหมดแล้วใช่ไหม",
+          "pronounceTip": "ออกเสียงเชื่อม 'all' กับ 'on' เป็น ออล-ลอน แล้วทิ้งเสียงสูงที่ท้ายประโยคเล็กน้อย"
+        },
+        {
+          "sentence": "Now the ball is in your court.",
+          "thai": "ตอนนี้ตาคุณเป็นคนตัดสินใจแล้วนะ",
+          "pronounceTip": "เน้นคำว่า 'court' ให้ชัดเจนเพื่อสื่อถึงความหมายว่าถึงตาคุณต้องรับผิดชอบต่อ"
+        }
+      ],
+      "imageUrl": "https://api.openverse.org/v1/images/60c31f44-fb29-4e91-bbf6-24bab26cd033/thumb/",
+      "imageCredit": "Photo: 紅色死神 (BY-NC-SA)"
+    }
+  ]
+}
