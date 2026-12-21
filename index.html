@@ -17,7 +17,7 @@
     </div>
     <div class="controls">
       <button id="btnInstall" class="pill-btn hidden" title="ติดตั้งเป็นแอปลงเครื่อง">📲 ติดตั้ง</button>
-      <button id="btnShare" class="pill-btn" title="แชร์ลิงก์เกมนี้ให้เพื่อนเล่นด้วย">📤 แชร์</button>
+      <button id="btnShare" class="pill-btn" title="แชร์ลิงก์เว็บให้เพื่อนเล่นด้วย">📤 แชร์</button>
       <button id="btnSync" class="pill-btn" title="ซิงก์ข้อมูลข้ามเครื่องผ่าน Firebase">☁️ ซิงก์</button>
       <button id="btnShop" class="pill-btn" title="เปิดร้านแลกแต้ม (Point Shop)">🛍️ 0</button>
       <button id="btnFocus" class="pill-btn" title="เปิด/ตั้งค่าคลื่นเสียงช่วยโฟกัส">🎧 ปิด</button>
@@ -31,23 +31,19 @@
         <strong>🎧 เสียงช่วยโฟกัส (ฟรีในเบราว์เซอร์)</strong>
         <button id="btnCloseAudioPanel" class="panel-close" title="ปิดหน้าต่าง">✕</button>
       </div>
-
       <div class="sound-modes" id="soundModes">
         <button type="button" class="mode-btn active" data-sound="off">🔇 ปิด</button>
         <button type="button" class="mode-btn" data-sound="alpha">🧠 Alpha 10Hz</button>
         <button type="button" class="mode-btn" data-sound="brown">🌊 Brown Noise</button>
         <button type="button" class="mode-btn" data-sound="rain">🌧️ Soft Rain</button>
       </div>
-
       <div class="volume-row">
         <label for="volumeSlider">ความดังเสียงคลอ:</label>
         <input type="range" id="volumeSlider" min="5" max="100" value="30" />
         <span id="volumeLabel">30%</span>
       </div>
       <div class="panel-note">💡 Alpha Wave 10Hz ได้ผลดีที่สุดเมื่อใส่หูฟัง (ระบบจะเงียบเสียงคลออัตโนมัติตอนกดไมค์)</div>
-
       <div class="panel-divider"></div>
-
       <div class="panel-subhead">🔊 ความเร็วเสียงอ่านภาษาอังกฤษ</div>
       <div class="speed-pills" id="speedPills">
         <button type="button" class="speed-pill" data-rate="0.75">0.75x (ช้ามาก)</button>
@@ -62,6 +58,6 @@
     <div class="loading-box">กำลังโหลดบทเรียน...</div>
   </main>
 
-  <script src="app.js"></script>
+  <script type="module" src="./js/main.js"></script>
 </body>
 </html>
