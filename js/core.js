@@ -3,6 +3,8 @@ import {
   SYNC_CODE_KEY, WELCOME_KEY, SPEED_OPTIONS, SRS_INTERVALS, DEFAULT_REWARDS, THAI_MONTHS
 } from "./config.js";
 
+export const DATA_CACHE_KEY = "engquest365_data_cache_v1";
+
 export const dom = {
   appEl: document.getElementById("app"),
   btnHome: document.getElementById("btnHome"),
@@ -140,12 +142,13 @@ export function normalizeProgress(p = {}) {
     customRewards: Array.isArray(p.customRewards) ? p.customRewards : [...DEFAULT_REWARDS],
     redeemHistory: Array.isArray(p.redeemHistory) ? p.redeemHistory : [],
     srsItems: p.srsItems && typeof p.srsItems === "object" ? p.srsItems : {},
-    // V2 New fields
     userLevel: ["A1", "A2", "B1"].includes(p.userLevel) ? p.userLevel : "A2",
     completedFoundations: p.completedFoundations && typeof p.completedFoundations === "object" ? p.completedFoundations : {},
     completedVocabSets: p.completedVocabSets && typeof p.completedVocabSets === "object" ? p.completedVocabSets : {},
     masteredWords: p.masteredWords && typeof p.masteredWords === "object" ? p.masteredWords : {},
     dailyMissions: p.dailyMissions && typeof p.dailyMissions === "object" ? p.dailyMissions : {},
+    blitzHighScore: Number(p.blitzHighScore) || 0,
+    blitzBestCorrect: Number(p.blitzBestCorrect) || 0,
     updatedAt: typeof p.updatedAt === "number" ? p.updatedAt : 0,
   };
 }
@@ -166,10 +169,11 @@ function loadSettings() {
       return {
         speechRate: SPEED_OPTIONS.includes(p.speechRate) ? p.speechRate : 1.0,
         focusVolume: typeof p.focusVolume === "number" ? p.focusVolume : 30,
+        sfxEnabled: p.sfxEnabled !== false,
       };
     }
   } catch (_) {}
-  return { speechRate: 1.0, focusVolume: 30 };
+  return { speechRate: 1.0, focusVolume: 30, sfxEnabled: true };
 }
 
 function loadSavedSession() {
@@ -189,7 +193,7 @@ export const state = {
   vocabSets: [],
 
   stage: "home",
-  calendarOpen: false, // พับปฏิทินไว้ก่อนตามต้องการ
+  calendarOpen: false,
   activeCategory: "all",
   welcomeDismissed: localStorage.getItem(WELCOME_KEY) === "1",
 
@@ -197,6 +201,7 @@ export const state = {
   savedSession: loadSavedSession(),
   speechRate: savedSettings.speechRate,
   focusVolume: savedSettings.focusVolume,
+  sfxEnabled: savedSettings.sfxEnabled,
   focusMode: "off",
   preferredVoice: null,
 
@@ -241,28 +246,92 @@ export const state = {
   srsPointsEarned: 0,
   srsPromotedCount: 0,
 
-  // Active Foundation & Vocab states (managed by their own modules)
+  // Active Modules
   foundation: null,
   vocab: null,
   vocabGame: null,
-
-  // Summary
+  vocabBlitz: null,
   summaryData: null,
 };
 
-// --- View Router ---
+// --- Zero-Latency Web Audio Game SFX Engine ---
+export const sfx = {
+  ctx: null,
+  ensure() {
+    if (!state.sfxEnabled) return null;
+    if (!this.ctx) {
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return null;
+      this.ctx = new AC();
+    }
+    if (this.ctx.state === "suspended") this.ctx.resume().catch(() => {});
+    return this.ctx;
+  },
+  tone(freq, startOffset, duration, type = "sine", vol = 0.12) {
+    const ctx = this.ensure();
+    if (!ctx) return;
+    try {
+      const now = ctx.currentTime + startOffset;
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = type;
+      osc.frequency.setValueAtTime(freq, now);
+      gain.gain.setValueAtTime(0.001, now);
+      gain.gain.linearRampToValueAtTime(vol, now + 0.012);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + duration);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(now);
+      osc.stop(now + duration + 0.02);
+    } catch (_) {}
+  },
+  correct(combo = 1) {
+    const scale = [523.25, 587.33, 659.25, 783.99, 880.0, 1046.5, 1174.66, 1318.51];
+    const base = scale[Math.min(Math.max(0, combo - 1), scale.length - 1)];
+    this.tone(base, 0, 0.11, "triangle", 0.13);
+    this.tone(base * 1.25, 0.06, 0.16, "sine", 0.11);
+  },
+  wrong() {
+    this.tone(190, 0, 0.09, "sawtooth", 0.055);
+    this.tone(145, 0.07, 0.13, "sawtooth", 0.05);
+  },
+  bonus() {
+    this.tone(783.99, 0, 0.08, "triangle", 0.13);
+    this.tone(1046.5, 0.07, 0.08, "triangle", 0.13);
+    this.tone(1318.51, 0.14, 0.22, "sine", 0.14);
+  },
+  tick() {
+    this.tone(880, 0, 0.035, "square", 0.035);
+  },
+  win() {
+    [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => this.tone(f, i * 0.08, 0.24, "triangle", 0.12));
+  },
+  pop() {
+    this.tone(640, 0, 0.045, "sine", 0.07);
+  },
+};
+
+// --- Cleanup Hooks & View Router ---
 const views = {};
-export function registerViews(map) {
-  Object.assign(views, map);
-}
+const cleanupHooks = [];
+export function registerViews(map) { Object.assign(views, map); }
+export function registerCleanup(fn) { cleanupHooks.push(fn); }
+function runCleanups() { cleanupHooks.forEach((fn) => { try { fn(); } catch (_) {} }); }
 
 export function render() {
   syncTopbarUI();
   const fn = views[state.stage] || views.home;
   if (fn) fn();
+  // Auto-preload audio for active lesson/vocab stages (eliminates tap lag)
+  if (state.stage === "family" && state.lesson?.family) {
+    preloadWordsAudio(state.lesson.family.map((f) => f.word));
+  } else if (state.stage === "vocabStudy" && state.vocab?.set?.words) {
+    preloadWordsAudio(state.vocab.set.words.map((w) => w.word));
+  }
 }
 
 export function navigate(stage) {
+  runCleanups();
   stopAudioAndMic();
   state.stage = stage;
   render();
@@ -295,6 +364,49 @@ export function getAllVocabWords() {
   return out;
 }
 
+// --- Badges & Shareable Stats ---
+export function getBadges() {
+  const p = state.progress;
+  const streak = calculateStreak(p.history, p.frozenDates);
+  const greenDays = Object.values(p.history).filter((c) => c > 0).length;
+  const activeWords = Object.values(p.masteredWords).filter((w) => (w.hits || 0) >= 1).length;
+  const fdDone = Object.keys(p.completedFoundations).length;
+  const totalSessions = Object.values(p.history).reduce((a, b) => a + b, 0);
+
+  return [
+    { id: "b1", icon: "🌱", label: "ก้าวแรก", desc: "ฝึกสำเร็จวันแรก", unlocked: greenDays >= 1 },
+    { id: "b2", icon: "🔥", label: "ไฟแรง 3 วัน", desc: "ฝึกครบ 3 วัน", unlocked: streak >= 3 || greenDays >= 3 },
+    { id: "b3", icon: "🏆", label: "วินัย 7 วัน", desc: "ฝึกครบ 7 วัน", unlocked: streak >= 7 || greenDays >= 7 },
+    { id: "b4", icon: "🧱", label: "นักวางฐาน", desc: "ผ่านปูพื้นฐาน 3 บท", unlocked: fdDone >= 3 },
+    { id: "b5", icon: "🗂️", label: "คลังศัพท์ 20+", desc: "Active Words ≥ 20 คำ", unlocked: activeWords >= 20 },
+    { id: "b6", icon: "⚡", label: "เจ้าความไว", desc: "Speed Blitz ≥ 120 แต้ม", unlocked: (p.blitzHighScore || 0) >= 120 },
+    { id: "b7", icon: "⭐", label: "สายฟิต 10 รอบ", desc: "ฝึกรวมครบ 10 รอบ", unlocked: totalSessions >= 10 },
+  ];
+}
+
+export async function shareStatsWithFriends() {
+  const url = window.location.origin + window.location.pathname;
+  const p = state.progress;
+  const streak = calculateStreak(p.history, p.frozenDates);
+  const greenDays = Object.values(p.history).filter((c) => c > 0).length;
+  const activeWords = Object.values(p.masteredWords).filter((w) => (w.hits || 0) >= 1).length;
+  const badges = getBadges().filter((b) => b.unlocked).length;
+  const text =
+    `🌱 สถิติฝึกภาษาอังกฤษ EngQuest 365 ของฉัน\n` +
+    `🔥 Streak: ${streak} วัน (สะสม ${greenDays} วัน)\n` +
+    `🗂️ Active Words: ${activeWords} คำ\n` +
+    `⚡ Speed Blitz สูงสุด: ${p.blitzHighScore || 0} คะแนน\n` +
+    `🏅 ปลดล็อกป้ายแล้ว: ${badges}/7\n` +
+    `มาลองฝึกฟรีวันละ 3–5 นาทีด้วยกัน: ${url}`;
+
+  if (navigator.share) {
+    try { await navigator.share({ title: "สถิติ EngQuest 365", text, url }); return; }
+    catch (e) { if (e?.name === "AbortError") return; }
+  }
+  try { await navigator.clipboard.writeText(text); showToast("📋 คัดลอกการ์ดสถิติแล้ว ส่งอวดเพื่อนได้เลย!"); }
+  catch (_) { showToast("คัดลอกไม่สำเร็จ ลองกดปุ่มแชร์ด้านบนครับ"); }
+}
+
 // --- Progress & Mission Helpers ---
 export function saveProgress(data = state.progress, options = {}) {
   if (!options.keepTimestamp) data.updatedAt = Date.now();
@@ -303,7 +415,10 @@ export function saveProgress(data = state.progress, options = {}) {
 }
 
 export function saveSettings() {
-  localStorage.setItem(SETTINGS_KEY, JSON.stringify({ speechRate: state.speechRate, focusVolume: state.focusVolume }));
+  localStorage.setItem(
+    SETTINGS_KEY,
+    JSON.stringify({ speechRate: state.speechRate, focusVolume: state.focusVolume, sfxEnabled: state.sfxEnabled })
+  );
 }
 
 export function markDailyMission(missionKey) {
@@ -339,15 +454,8 @@ export function recordActivityCompletion({
   if (!state.progress.dailyLogs[todayKey]) state.progress.dailyLogs[todayKey] = [];
   const timeStr = `${String(now.getHours()).padStart(2, "0")}:${String(now.getMinutes()).padStart(2, "0")}`;
   state.progress.dailyLogs[todayKey].push({
-    lessonId: id || "",
-    root,
-    rootMeaning: rootMeaning || "",
-    icon: icon || "📘",
-    time: timeStr,
-    listenScore: listenScore ?? 0,
-    listenTotal: listenTotal ?? 0,
-    avgSpeak: avgSpeak ?? 100,
-    points: earned,
+    lessonId: id || "", root, rootMeaning: rootMeaning || "", icon: icon || "📘",
+    time: timeStr, listenScore: listenScore ?? 0, listenTotal: listenTotal ?? 0, avgSpeak: avgSpeak ?? 100, points: earned,
   });
 
   state.calendarYear = now.getFullYear();
@@ -357,6 +465,7 @@ export function recordActivityCompletion({
   clearSavedSession({ skipCloudPush: true });
   saveProgress(state.progress);
   syncTopbarUI();
+  sfx.win();
   return earned;
 }
 
@@ -403,6 +512,7 @@ export function goHomePreservingProgress() {
 
 // --- SRS Helpers ---
 export function recordMistakeToSRS({ type, lessonId, root, idx, task }) {
+  sfx.wrong();
   const key = `${type}:${lessonId}:${idx}`;
   const todayKey = getLocalDateKey();
   const prev = state.progress.srsItems[key];
@@ -446,6 +556,7 @@ export function updateSRSResult(itemKey, passedCleanly) {
     if (newBox > oldBox) state.srsPromotedCount++;
     state.srsPointsEarned += 5;
     state.progress.points += 5;
+    sfx.correct(state.srsPassedCount);
   }
   saveProgress(state.progress);
   syncTopbarUI();
@@ -470,8 +581,9 @@ export function applyAutoStreakFreeze() {
   }
 }
 
-// --- Audio, Focus Engine, Dictionary & Mic ---
+// --- Audio, Focus Engine, Dictionary Preloader & Mic ---
 export const dictCache = {};
+const preloadedAudioUrls = new Set();
 const translateCache = {};
 let currentNativeAudio = null;
 let recognition = null;
@@ -582,11 +694,7 @@ export function stopAudioAndMic() {
 export function startMicRecognition({ onResult, onError, onEnd }) {
   const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
   if (!SR) return false;
-  if (state.isRecording) {
-    stopAudioAndMic();
-    if (onEnd) onEnd();
-    return true;
-  }
+  if (state.isRecording) { stopAudioAndMic(); if (onEnd) onEnd(); return true; }
   stopNativeAudioOnly();
   if ("speechSynthesis" in window) window.speechSynthesis.cancel();
   focusAudio.setMicMuted(true);
@@ -599,13 +707,11 @@ export function startMicRecognition({ onResult, onError, onEnd }) {
 
   recognition.onresult = (e) => {
     const transcript = e.results[0][0].transcript;
-    state.isRecording = false;
-    focusAudio.setMicMuted(false);
+    state.isRecording = false; focusAudio.setMicMuted(false);
     if (onResult) onResult(transcript);
   };
   recognition.onerror = (e) => {
-    state.isRecording = false;
-    focusAudio.setMicMuted(false);
+    state.isRecording = false; focusAudio.setMicMuted(false);
     if (onError) onError(e.error);
   };
   recognition.onend = () => {
@@ -631,13 +737,19 @@ async function translateEnToTh(text) {
   return "";
 }
 
-export async function fetchDictionaryInfo(word, includeThai = false) {
+export async function fetchDictionaryInfo(word, includeThai = false, timeoutMs = 4000) {
   const clean = (String(word || "").trim().split(/\s+/)[0] || "").toLowerCase().replace(/[^a-z'-]/g, "");
   if (!clean) return null;
   let info = dictCache[clean];
   if (!info) {
+    const ctrl = typeof AbortController !== "undefined" ? new AbortController() : null;
+    const timer = ctrl ? setTimeout(() => ctrl.abort(), timeoutMs) : null;
     try {
-      const res = await fetch(`https://api.dictionaryapi.dev/api/v2/entries/en/${encodeURIComponent(clean)}`);
+      const res = await fetch(
+        `https://api.dictionaryapi.dev/api/v2/entries/en/${encodeURIComponent(clean)}`,
+        ctrl ? { signal: ctrl.signal } : undefined
+      );
+      if (timer) clearTimeout(timer);
       if (!res.ok) { dictCache[clean] = { ok: false }; return dictCache[clean]; }
       const entry = (await res.json())?.[0];
       if (!entry) { dictCache[clean] = { ok: false }; return dictCache[clean]; }
@@ -653,7 +765,10 @@ export async function fetchDictionaryInfo(word, includeThai = false) {
       if (!extraDef) extraDef = entry.meanings?.[0]?.definitions?.[0]?.definition || "";
       info = { ok: true, word: entry.word || clean, phonetic: entry.phonetic || ph.find((p) => p.text)?.text || "", audioUrl: aObj?.audio || "", extraDef, extraDefTh: "", extraExample, extraExampleTh: "", translatedLoaded: false };
       dictCache[clean] = info;
-    } catch (_) { dictCache[clean] = { ok: false }; return dictCache[clean]; }
+    } catch (_) {
+      if (timer) clearTimeout(timer);
+      return null;
+    }
   }
   if (includeThai && info.ok && !info.translatedLoaded) {
     const [dTh, eTh] = await Promise.all([info.extraDef ? translateEnToTh(info.extraDef) : "", info.extraExample ? translateEnToTh(info.extraExample) : ""]);
@@ -662,11 +777,27 @@ export async function fetchDictionaryInfo(word, includeThai = false) {
   return info;
 }
 
+export function preloadWordsAudio(words = []) {
+  if (!navigator.onLine) return;
+  words.slice(0, 8).forEach((raw) => {
+    if (!raw || String(raw).trim().includes(" ")) return;
+    const clean = String(raw).trim().toLowerCase().replace(/[^a-z'-]/g, "");
+    if (!clean || dictCache[clean]) return;
+    fetchDictionaryInfo(clean, false, 3500).then((info) => {
+      if (info?.ok && info.audioUrl && !preloadedAudioUrls.has(info.audioUrl)) {
+        preloadedAudioUrls.add(info.audioUrl);
+        try { const a = new Audio(); a.preload = "auto"; a.src = info.audioUrl; } catch (_) {}
+      }
+    }).catch(() => {});
+  });
+}
+
 export async function playWordNativeThenExample(word, exampleText = "", onStatus = null) {
   stopNativeAudioOnly();
   if ("speechSynthesis" in window) window.speechSynthesis.cancel();
   if (!String(word || "").trim().includes(" ")) {
-    const info = await fetchDictionaryInfo(word, false);
+    // ตัดรอ 900ms ถ้าเน็ตช้าสลับเป็นเสียงในเครื่องทันที ไม่ค้างหน่วง
+    const info = await fetchDictionaryInfo(word, false, 900);
     if (info?.ok && info.audioUrl) {
       try {
         const audio = new Audio(info.audioUrl);
@@ -718,7 +849,7 @@ async function hashSyncCode(code) {
 
 function mergeProgressData(localRaw, remoteRaw) {
   const l = normalizeProgress(localRaw), r = normalizeProgress(remoteRaw);
-  const empty = (p) => p.points === 0 && !Object.keys(p.history).length && !Object.keys(p.srsItems).length && !Object.keys(p.masteredWords).length;
+  const empty = (p) => p.points === 0 && !Object.keys(p.history).length && !Object.keys(p.srsItems).length && !Object.keys(p.masteredWords).length && !p.blitzHighScore;
   if (empty(l) && !empty(r)) return { merged: r, needsPush: false };
   if (!empty(l) && empty(r)) return { merged: l, needsPush: true };
   const primary = r.updatedAt >= l.updatedAt ? r : l;
@@ -760,7 +891,10 @@ function mergeProgressData(localRaw, remoteRaw) {
     activeTheme: unlockedThemes.includes(primary.activeTheme) ? primary.activeTheme : "mint",
     customRewards: primary.customRewards, redeemHistory: primary.redeemHistory,
     history, dailyLogs, completedLessons, completedFoundations, completedVocabSets, masteredWords, dailyMissions,
-    frozenDates, unlockedThemes, srsItems, updatedAt: Math.max(l.updatedAt, r.updatedAt),
+    frozenDates, unlockedThemes, srsItems,
+    blitzHighScore: Math.max(l.blitzHighScore, r.blitzHighScore),
+    blitzBestCorrect: Math.max(l.blitzBestCorrect, r.blitzBestCorrect),
+    updatedAt: Math.max(l.updatedAt, r.updatedAt),
   });
   return { merged, needsPush: JSON.stringify(merged) !== JSON.stringify(r) };
 }
@@ -853,4 +987,9 @@ export function syncTopbarUI() {
   dom.volumeLabel.textContent = `${state.focusVolume}%`;
   document.querySelectorAll(".mode-btn").forEach((b) => b.classList.toggle("active", b.dataset.sound === state.focusMode));
   document.querySelectorAll(".speed-pill").forEach((b) => b.classList.toggle("active", Number(b.dataset.rate) === state.speechRate));
+  const btnSfx = document.getElementById("btnToggleSfx");
+  if (btnSfx) {
+    btnSfx.textContent = state.sfxEnabled ? "🔔 เปิดอยู่" : "🔕 ปิดอยู่";
+    btnSfx.classList.toggle("active", state.sfxEnabled);
+  }
 }
