@@ -3,32 +3,37 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#10b981" />
+  <meta name="theme-color" content="#f7f5f0" />
   <title>EngQuest 365 — ฝึกฟัง พูด อ่าน</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/svg+xml" href="./icon.svg" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header class="topbar">
-    <div class="brand" id="btnHome" role="button" tabindex="0">
-      <span class="brand-icon">🌱</span>
-      <span class="brand-name">EngQuest 365</span>
-    </div>
-    <div class="controls">
-      <button id="btnInstall" class="pill-btn hidden" title="ติดตั้งเป็นแอปลงเครื่อง">📲 ติดตั้ง</button>
-      <button id="btnShare" class="pill-btn" title="แชร์ลิงก์เว็บให้เพื่อนเล่นด้วย">📤 แชร์</button>
-      <button id="btnSync" class="pill-btn" title="ซิงก์ข้อมูลข้ามเครื่องผ่าน Firebase">☁️ ซิงก์</button>
-      <button id="btnShop" class="pill-btn" title="เปิดร้านแลกแต้ม (Point Shop)">🛍️ 0</button>
-      <button id="btnFocus" class="pill-btn" title="เปิด/ตั้งค่าคลื่นเสียงช่วยโฟกัส">🎧 ปิด</button>
-      <button id="btnSpeed" class="pill-btn" title="กดเพื่อสลับความเร็วเสียงพูด">🔊 1.0x</button>
+    <div class="topbar-inner">
+      <div class="brand" id="btnHome" role="button" tabindex="0">
+        <span class="brand-icon">🌱</span>
+        <span class="brand-name">EngQuest 365</span>
+      </div>
+      <div class="controls">
+        <button id="btnInstall" class="pill-btn hidden" title="ติดตั้งเป็นแอปลงเครื่อง">📲 ติดตั้ง</button>
+        <button id="btnShare" class="pill-btn" title="แชร์ลิงก์เว็บให้เพื่อนเล่นด้วย">📤 แชร์</button>
+        <button id="btnSync" class="pill-btn" title="ซิงก์ข้อมูลข้ามเครื่องผ่าน Firebase">☁️ ซิงก์</button>
+        <button id="btnShop" class="pill-btn" title="เปิดร้านแลกแต้ม (Point Shop)">🛍️ 0</button>
+        <button id="btnFocus" class="pill-btn" title="เปิด/ตั้งค่าคลื่นเสียงช่วยโฟกัส">🎧 ปิด</button>
+        <button id="btnSpeed" class="pill-btn" title="กดเพื่อสลับความเร็วเสียงพูด">🔊 1.0x</button>
+      </div>
     </div>
   </header>
 
   <div id="audioPanel" class="audio-panel hidden" role="dialog" aria-label="ตั้งค่าเสียงช่วยโฟกัสและความเร็วเสียง">
     <div class="audio-panel-inner">
       <div class="panel-head">
-        <strong>🎧 เสียงช่วยโฟกัส (ฟรีในเบราว์เซอร์)</strong>
+        <strong>🎧 เสียงช่วยโฟกัส & เอฟเฟกต์</strong>
         <button id="btnCloseAudioPanel" class="panel-close" title="ปิดหน้าต่าง">✕</button>
       </div>
       <div class="sound-modes" id="soundModes">
@@ -42,7 +47,7 @@
         <input type="range" id="volumeSlider" min="5" max="100" value="30" />
         <span id="volumeLabel">30%</span>
       </div>
-      <div class="panel-note">💡 Alpha Wave 10Hz ได้ผลดีที่สุดเมื่อใส่หูฟัง (ระบบจะเงียบเสียงคลออัตโนมัติตอนกดไมค์)</div>
+      <div class="panel-note">Alpha Wave 10Hz เหมาะกับการใส่หูฟัง (เงียบอัตโนมัติตอนกดไมค์)</div>
       <div class="panel-divider"></div>
       <div class="panel-subhead">🔊 ความเร็วเสียงอ่านภาษาอังกฤษ</div>
       <div class="speed-pills" id="speedPills">
