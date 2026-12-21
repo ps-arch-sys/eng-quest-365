@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-21",
-  "updatedAtIso": "2026-12-21T10:40:10+07:00",
+  "updatedAtIso": "2026-12-21T15:14:07+07:00",
   "generator": "rss-gemini",
   "lessons": [
     {
@@ -13,111 +13,111 @@
       "publishedDate": "2026-12-21",
       "addedDate": "2026-12-21",
       "level": "B1",
-      "topic": "Crimean Bridge rail traffic halted",
-      "topicTh": "ระงับการเดินรถไฟบนสะพานไครเมีย",
-      "root": "BRIDGE",
+      "topic": "Bridge Strikes Halt Rail Traffic",
+      "topicTh": "การโจมตีสะพานทำรถไฟหยุดวิ่ง",
+      "root": "SUSPEND",
       "icon": "📰",
-      "imageQuery": "bridge railway structure",
-      "rootMeaning": "สะพานเชื่อมทางคมนาคม",
-      "newsSummary": "Fresh strikes hit the Crimean Bridge in Ukraine. Rail traffic is currently suspended while officials check for damage.",
-      "newsSummaryTh": "เกิดการโจมตีระลอกใหม่ที่สะพานไครเมียในยูเครน ส่งผลให้การเดินรถไฟต้องถูกระงับชั่วคราวขณะเจ้าหน้าที่ตรวจสอบความเสียหาย",
-      "rootTip": "คำว่า bridge มักใช้พูดถึงสะพานข้ามแม่น้ำหรือทะเล ในข่าวนี้หมายถึงสะพานสำคัญทางยุทธศาสตร์",
+      "imageQuery": "bridge train railway",
+      "rootMeaning": "ระงับชั่วคราว",
+      "newsSummary": "Ukraine launched new strikes on the Crimean Bridge. Train services were suspended while officials inspect the damage.",
+      "newsSummaryTh": "ยูเครนเปิดฉากโจมตีสะพานไครเมียรอบใหม่ ส่งผลให้การให้บริการรถไฟถูกระงับชั่วคราวขณะเจ้าหน้าที่ตรวจสอบความเสียหาย",
+      "rootTip": "คำว่า suspend แปลว่า ระงับชั่วคราว มักใช้กับการหยุดบริการหรือระงับการเรียน",
       "family": [
         {
-          "word": "traffic",
-          "pos": "n.",
-          "ipa": "/ˈtræf.ɪk/",
-          "thaiRead": "แทรฟ-*ฟิค*",
-          "meaning": "การจราจร หรือการสัญจร",
-          "example": "Rail traffic across the bridge has been temporarily suspended.",
-          "exampleTh": "การเดินรถไฟข้ามสะพานถูกระงับไว้ชั่วคราว",
-          "tip": "ระวังออกเสียงตัว c ท้ายคำให้เบาเหมือนเสียง k"
+          "word": "suspend",
+          "pos": "v.",
+          "ipa": "/səˈspɛnd/",
+          "thaiRead": "ซัส-*เพนด์*",
+          "meaning": "ระงับชั่วคราว",
+          "example": "The company decided to suspend all train services today.",
+          "exampleTh": "บริษัทตัดสินใจระงับการให้บริการรถไฟทั้งหมดในวันนี้",
+          "tip": "ออกเสียง ซัส สั้นๆ แล้วเน้นเสียงหนักที่ เพนด์"
         },
         {
-          "word": "inspect",
-          "pos": "v.",
-          "ipa": "/ɪnˈspekt/",
-          "thaiRead": "อิน-*สเปค*",
-          "meaning": "ตรวจสอบ ตรวจตรา",
-          "example": "Officials need to inspect the bridge structure for damage.",
-          "exampleTh": "เจ้าหน้าที่จำเป็นต้องตรวจสอบโครงสร้างสะพานหาความเสียหาย",
-          "tip": "ขึ้นต้นด้วย in- และตามด้วย -spect แปลว่ามองดูข้างใน"
+          "word": "strike",
+          "pos": "n.",
+          "ipa": "/straɪk/",
+          "thaiRead": "*สไตรก์*",
+          "meaning": "การโจมตี",
+          "example": "The sudden strike caused damage to the main bridge.",
+          "exampleTh": "การโจมตีอย่างฉับพลันสร้างความเสียหายให้กับสะพานหลัก",
+          "tip": "อย่าลืมออกเสียง k ท้ายคำเบาๆ"
         },
         {
           "word": "damage",
           "pos": "n.",
           "ipa": "/ˈdæm.ɪdʒ/",
-          "thaiRead": "แดม-*มิจ*",
+          "thaiRead": "*แดม*-มิดจ์",
           "meaning": "ความเสียหาย",
-          "example": "They are checking the building for any serious damage.",
-          "exampleTh": "พวกเขากำลังตรวจสอบอาคารเพื่อหาความเสียหายที่รุนแรง",
-          "tip": "ลงท้ายด้วยเสียง -dʒ (จ) เหมือนคำว่า age"
+          "example": "Engineers are checking the structure for any heavy damage.",
+          "exampleTh": "วิศวกรกำลังตรวจสอบโครงสร้างเพื่อหาความเสียหายรุนแรง",
+          "tip": "พยางค์หลังออกเสียง มิดจ์ ไม่ใช่ เมจ"
         },
         {
-          "word": "structure",
-          "pos": "n.",
-          "ipa": "/ˈstrʌk.tʃər/",
-          "thaiRead": "สทรัค-*เชอร์*",
-          "meaning": "โครงสร้าง",
-          "example": "The strong structure can support heavy train loads.",
-          "exampleTh": "โครงสร้างที่แข็งแรงสามารถรองรับน้ำหนักรถไฟที่หนักได้",
-          "tip": "เน้นเสียงหนักที่พยางค์แรก (สทรัค)"
+          "word": "inspect",
+          "pos": "v.",
+          "ipa": "/ɪnˈspɛkt/",
+          "thaiRead": "อิน-*สเปคต์*",
+          "meaning": "ตรวจสอบ",
+          "example": "Officials will inspect the bridge before opening it again.",
+          "exampleTh": "เจ้าหน้าที่จะตรวจสอบสะพานก่อนเปิดใช้งานอีกครั้ง",
+          "tip": "เน้นเสียงหนักที่พยางค์หลัง สเปคต์"
         }
       ],
       "listenTasks": [
         {
-          "sentence": "Rail traffic across the bridge has been suspended today.",
-          "blankWord": "traffic",
-          "thai": "การจราจรทางรถไฟข้ามสะพานถูกระงับในวันนี้",
+          "sentence": "Officials will inspect the bridge to make sure it is safe.",
+          "blankWord": "inspect",
+          "thai": "เจ้าหน้าที่จะตรวจสอบสะพานเพื่อให้แน่ใจว่าปลอดภัย",
           "options": [
-            "traffic",
-            "bridge",
+            "strike",
+            "inspect",
             "damage",
-            "structure"
+            "suspend"
           ]
         },
         {
-          "sentence": "Officials need to inspect the bridge for any damage.",
-          "blankWord": "inspect",
-          "thai": "เจ้าหน้าที่ต้องตรวจสอบสะพานเพื่อหาความเสียหาย",
+          "sentence": "The government had to suspend all flights during the storm.",
+          "blankWord": "suspend",
+          "thai": "รัฐบาลต้องระงับเที่ยวบินทั้งหมดในระหว่างพายุ",
+          "options": [
+            "strike",
+            "damage",
+            "inspect",
+            "suspend"
+          ]
+        },
+        {
+          "sentence": "The heavy rain caused severe damage to the local roads.",
+          "blankWord": "damage",
+          "thai": "ฝนที่ตกหนักทำให้เกิดความเสียหายร้ายแรงต่อถนนในท้องถิ่น",
           "options": [
             "inspect",
-            "suspend",
             "strike",
-            "traffic"
-          ]
-        },
-        {
-          "sentence": "They are checking the structure after the fresh strikes.",
-          "blankWord": "structure",
-          "thai": "พวกเขากำลังตรวจสอบโครงสร้างหลังจากมีการโจมตีระลอกใหม่",
-          "options": [
-            "structure",
             "damage",
-            "traffic",
-            "bridge"
+            "suspend"
           ]
         }
       ],
       "speakTasks": [
         {
-          "sentence": "Rail traffic on the bridge is suspended.",
-          "thai": "การเดินรถไฟบนสะพานถูกระงับ",
-          "pronounceTip": "ออกเสียงคำว่า suspended ให้ชัดที่ตัว -ed ท้ายคำ"
+          "sentence": "Train services across the bridge were suspended today.",
+          "thai": "บริการรถไฟข้ามสะพานถูกระงับในวันนี้",
+          "pronounceTip": "เน้นเสียงหนักที่คำว่า bridge และ suspended"
         },
         {
-          "sentence": "Officials will inspect the bridge structure.",
-          "thai": "เจ้าหน้าที่2จะทำการตรวจสอบโครงสร้างสะพาน",
-          "pronounceTip": "เชื่อมเสียงตัว t จาก inspect ไปยังตัว the"
+          "sentence": "Officials are inspecting the structure for any damage.",
+          "thai": "เจ้าหน้าที่กำลังตรวจสอบโครงสร้างเพื่อหาความเสียหาย",
+          "pronounceTip": "อย่าลืมออกเสียง s ท้ายคำว่า officials ให้ชัดเจน"
         },
         {
-          "sentence": "Fresh strikes caused a lot of damage.",
-          "thai": "การโจมตีระลอกใหม่สร้างความเสียหายมาก",
-          "pronounceTip": "เน้นเสียงหนักที่คำว่า fresh และ strikes"
+          "sentence": "Ukraine launched fresh strikes on the main bridge.",
+          "thai": "ยูเครนเปิดฉากโจมตีรอบใหม่ที่สะพานหลัก",
+          "pronounceTip": "ออกเสียง sh ท้ายคำว่า fresh ให้เป็นลมพ่นออกเบาๆ"
         }
       ],
-      "imageUrl": "https://api.openverse.org/v1/images/8bbaf7e6-bb08-40b8-9498-ffeeb1329efe/thumb/",
-      "imageCredit": "Photo: AdeRussell (BY-NC-ND)"
+      "imageUrl": "https://api.openverse.org/v1/images/26b72f75-549c-45fd-992b-199e10a97060/thumb/",
+      "imageCredit": "Photo: Conal Gallagher (BY)"
     },
     {
       "id": "daily-2026-12-21-2",
@@ -130,110 +130,110 @@
       "addedDate": "2026-12-21",
       "level": "B1",
       "topic": "AI Makes Phone Calls",
-      "topicTh": "เอไทรโทรศัพท์แทนมนุษย์",
+      "topicTh": "เอไอรับหน้าที่โทรศัพท์แทนมนุษย์",
       "root": "CALL",
-      "icon": "📞",
-      "imageQuery": "smartphone artificial intelligence technology",
+      "icon": "📰",
+      "imageQuery": "smartphone artificial intelligence calling",
       "rootMeaning": "การโทรศัพท์",
-      "newsSummary": "AI bots are making millions of phone calls for humans today. However, experts are giving a serious warning about this new technology.",
-      "newsSummaryTh": "บอท AI กำลังโทรศัพท์แทนมนุษย์นับล้านครั้งในปัจจุบัน แต่ผู้เชี่ยวชาญกำลังเตือนภัยเกี่ยวกับเทคโนโลยีใหม่นี้",
-      "rootTip": "คำว่า call สามารถเป็นได้ทั้งคำนาม (การโทร) และคำกริยา (โทร)",
+      "newsSummary": "AI bots are now making millions of phone calls for humans. However, experts have shared an important warning about this new technology.",
+      "newsSummaryTh": "บอท AI กำลังโทรศัพท์แทนมนุษย์นับล้านครั้ง อย่างไรก็ตาม ผู้เชี่ยวชาญได้เตือนถึงเทคโนโลยีใหม่นี้ด้วย",
+      "rootTip": "คำว่า call นอกจากแปลว่าโทรแล้ว ยังใช้หมายถึงการเรียกได้อีกด้วย",
       "family": [
         {
           "word": "call",
           "pos": "v.",
           "ipa": "/kɔːl/",
           "thaiRead": "คอล",
-          "meaning": "โทรศัพท์",
-          "example": "I need to call my friend about the meeting.",
-          "exampleTh": "ฉันต้องโทรหาเพื่อนเรื่องการประชุม",
-          "tip": "ออกเสียง ล ลิง ปลายลิ้นแตะเพดานปาก"
+          "meaning": "โทรศัพท์, เรียก",
+          "example": "I will call my mother after finishing this work.",
+          "exampleTh": "ฉันจะโทรหาแม่หลังจากทำงานนี้เสร็จ",
+          "tip": "ออกเสียงเสียง l ตัวท้ายให้ชัด"
         },
         {
           "word": "bot",
           "pos": "n.",
           "ipa": "/bɒt/",
           "thaiRead": "บ็อท",
-          "meaning": "โปรแกรมอัตโนมัติหรือบอท",
-          "example": "This chatbot can answer your questions very quickly.",
-          "exampleTh": "แชทบอทนี้สามารถตอบคำถามของคุณได้อย่างรวดเร็ว",
-          "tip": "เสียงตัว t ท้ายคำให้ออกเสียงเบาๆ"
-        },
-        {
-          "word": "warning",
-          "pos": "n.",
-          "ipa": "/ˈwɔː.nɪŋ/",
-          "thaiRead": "วอ-นิ่ง",
-          "meaning": "คำเตือน",
-          "example": "The police gave a warning about online scams.",
-          "exampleTh": "ตำรวจให้คำเตือนเกี่ยวกับการหลอกลวงออนไลน์",
-          "tip": "เน้นเสียงหนักที่พยางค์แรก วอ"
+          "meaning": "หุ่นยนต์ซอฟต์แวร์",
+          "example": "This AI bot can answer your questions very fast.",
+          "exampleTh": "บอท AI ตัวนี้สามารถตอบคำถามคุณได้อย่างรวดเร็ว",
+          "tip": "ย่อมาจาก robot แต่ใช้เรียกโปรแกรมอัตโนมัติ"
         },
         {
           "word": "human",
           "pos": "n.",
-          "ipa": "/ˈhjuː.mən/",
-          "thaiRead": "ฮิว-มัน",
+          "ipa": "/ˈhjuːmən/",
+          "thaiRead": "ฮิ้ว-*เมิน*",
           "meaning": "มนุษย์",
-          "example": "AI cannot fully understand human emotions yet.",
-          "exampleTh": "AI ยังไม่สามารถเข้าใจอารมณ์ของมนุษย์ได้อย่างเต็มที่",
-          "tip": "ระวังการออกเสียงพยางค์หน้า ฮิว ให้ชัดเจน"
+          "example": "AI cannot completely replace human feelings and emotions.",
+          "exampleTh": "AI ไม่สามารถแทนที่ความรู้สึกและอารมณ์ของมนุษย์ได้ทั้งหมด",
+          "tip": "เน้นเสียงหนักที่พยางค์แรก"
+        },
+        {
+          "word": "warning",
+          "pos": "n.",
+          "ipa": "/ˈwɔːnɪŋ/",
+          "thaiRead": "วอร์-*นิ่ง*",
+          "meaning": "คำเตือน",
+          "example": "Please read this security warning before installing the app.",
+          "exampleTh": "โปรดอ่านคำเตือนด้านความปลอดภัยนี้ก่อนติดตั้งแอป",
+          "tip": "มาจากกริยา warn ที่แปลว่าเตือน"
         }
       ],
       "listenTasks": [
         {
-          "sentence": "AI bots make millions of phone calls for people.",
+          "sentence": "AI bots are making millions of phone calls today.",
           "blankWord": "calls",
-          "thai": "บอท AI โทรศัพท์แทนผู้คนนับล้านครั้ง",
+          "thai": "บอท AI กำลังโทรศัพท์นับล้านครั้งในวันนี้",
           "options": [
-            "calls",
             "bots",
-            "human",
-            "warning"
-          ]
-        },
-        {
-          "sentence": "Experts gave a serious warning about this new technology.",
-          "blankWord": "warning",
-          "thai": "ผู้เชี่ยวชาญให้คำเตือนที่จริงจังเกี่ยวกับเทคโนโลยีใหม่นี้",
-          "options": [
             "warning",
-            "call",
             "human",
-            "bot"
+            "calls"
           ]
         },
         {
-          "sentence": "Can an AI bot really speak like a human?",
+          "sentence": "This clever bot can talk like a real human.",
           "blankWord": "human",
-          "thai": "บอท AI สามารถพูดเหมือนมนุษย์ได้จริงๆ หรือ",
+          "thai": "บอทฉลาดตัวนี้สามารถพูดคุยเหมือนมนุษย์จริงๆ ได้",
           "options": [
-            "human",
-            "calls",
             "warning",
+            "human",
+            "call",
             "bot"
+          ]
+        },
+        {
+          "sentence": "Experts gave a serious warning about using this technology.",
+          "blankWord": "warning",
+          "thai": "ผู้เชี่ยวชาญให้คำเตือนที่จริงจังเกี่ยวกับการใช้เทคโนโลยีนี้",
+          "options": [
+            "bot",
+            "warning",
+            "human",
+            "calls"
           ]
         }
       ],
       "speakTasks": [
         {
-          "sentence": "AI bots are making phone calls for humans.",
-          "thai": "บอท AI กำลังโทรศัพท์แทนมนุษย์",
-          "pronounceTip": "เชื่อมเสียงคำว่า making กับ phone ให้ราบรื่น"
+          "sentence": "AI bots can make phone calls for us.",
+          "thai": "บอท AI สามารถโทรศัพท์แทนเราได้",
+          "pronounceTip": "ออกเสียงคำว่า phone และ calls ให้เชื่อมต่อกันเบาๆ"
         },
         {
-          "sentence": "Experts have a warning about this technology.",
-          "thai": "ผู้เชี่ยวชาญมีคำเตือนเกี่ยวกับเทคโนโลยีนี้",
-          "pronounceTip": "ออกเสียงตัว g ท้ายคำว่า warning เบาๆ"
+          "sentence": "We must listen to the expert warning.",
+          "thai": "พวกเราต้องฟังคำเตือนจากผู้เชี่ยวชาญ",
+          "pronounceTip": "เน้นเสียงหนักที่คำว่า expert และ warning"
         },
         {
-          "sentence": "My phone can answer calls automatically now.",
-          "thai": "โทรศัพท์ของฉันสามารถรับสายอัตโนมัติได้แล้วตอนนี้",
-          "pronounceTip": "เน้นเสียงหนักที่คำว่า phone และ calls"
+          "sentence": "Technology is changing our daily lives fast.",
+          "thai": "เทคโนโลยีกำลังเปลี่ยนชีวิตประจำวันของเราอย่างรวดเร็ว",
+          "pronounceTip": "ออกเสียง s ท้ายคำว่า lives ให้ชัดเจน"
         }
       ],
-      "imageUrl": "https://api.openverse.org/v1/images/ebe51921-d9a6-4461-987c-ec85bc3ad81b/thumb/",
-      "imageCredit": "Photo: itsc2015 (BY-SA)"
+      "imageUrl": "",
+      "imageCredit": ""
     },
     {
       "id": "daily-2026-12-21-3",
@@ -241,115 +241,115 @@
       "categoryLabel": "ข่าวรายวัน",
       "isDaily": true,
       "source": "NPR News",
-      "sourceUrl": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
+      "sourceUrl": "https://www.npr.org/2026/12/21/847583087/frankie-valli-the-four-seasons-obituary",
       "publishedDate": "2026-12-21",
       "addedDate": "2026-12-21",
       "level": "B1",
-      "topic": "Actors and AI Fears",
-      "topicTh": "ดาราและเสียงสะท้อนความกลัว AI",
-      "root": "ARTIFICIAL",
+      "topic": "Famous Singer Passes Away",
+      "topicTh": "นักร้องชื่อดังระดับตำนานเสียชีวิต",
+      "root": "SINGER",
       "icon": "📰",
-      "imageQuery": "actor television studio technology",
-      "rootMeaning": "เกี่ยวกับปัญญาประดิษฐ์หรือ AI",
-      "newsSummary": "Actor Timothée Chalamet asked for AI rules on Saturday Night Live. A new poll shows most Americans also worry about AI risks.",
-      "newsSummaryTh": "นักแสดง ทิโมธี ชาลาเมต์ เรียกร้องให้มีกฎควบคุม AI ในรายการ SNL และโพลใหม่เผยว่าคนอเมริกันส่วนใหญ่ก็กังวลเรื่องความเสี่ยงของ AI เช่นกัน",
-      "rootTip": "คำว่า AI ย่อมาจาก Artificial Intelligence ซึ่งแปลว่าปัญญาประดิษฐ์",
+      "imageQuery": "microphone vintage music stage",
+      "rootMeaning": "นักร้อง",
+      "newsSummary": "Frankie Valli, the famous frontman of The Four Seasons, has died at 92. He recorded many hits and inspired a Broadway musical.",
+      "newsSummaryTh": "แฟรงกี้ วัลลี นักร้องนำชื่อดังแห่งวงเดอะ โฟร์ ซีซั่นส์ เสียชีวิตด้วยวัย 92 ปี เขาฝากผลงานเพลงฮิตไว้มากมายและเป็นแรงบันดาลใจให้ละครเพลงบรอดเวย์",
+      "rootTip": "จำคำว่า Singer (นักร้อง) ไว้ใช้พูดถึงศิลปินหรือคนร้องเพลงบ่อยๆ ในข่าวบันเทิง",
       "family": [
         {
-          "word": "poll",
+          "word": "singer",
           "pos": "n.",
-          "ipa": "/poʊl/",
-          "thaiRead": "โพล",
-          "meaning": "การสำรวจความคิดเห็น",
-          "example": "A new poll shows that many people worry about technology.",
-          "exampleTh": "ผลโพลใหม่แสดงให้เห็นว่าผู้คนจำนวนมากกังวลเรื่องเทคโนโลยี",
-          "tip": "ออกเสียง 'โพล์' เสียง l เบาๆ ที่ปลายลิ้น"
+          "ipa": "/ˈsɪŋər/",
+          "thaiRead": "*ซิง*-เก้อร์",
+          "meaning": "นักร้อง",
+          "example": "He was a very popular singer in the 1960s.",
+          "exampleTh": "เขาเป็นนักร้องที่ได้รับความนิยมมากในยุค 1960",
+          "tip": "มาจากกริยา sing ที่แปลว่าร้องเพลง เติม -er กลายเป็นผู้กระทำ"
         },
         {
-          "word": "actor",
+          "word": "hit",
           "pos": "n.",
-          "ipa": "/ˈæktər/",
-          "thaiRead": "แอค-*เทอร์*",
-          "meaning": "นักแสดงชาย",
-          "example": "The famous actor talked about AI on the TV show.",
-          "exampleTh": "นักแสดงชื่อดังพูดถึงเรื่อง AI ในรายการโทรทัศน์",
-          "tip": "เน้นเสียงหนักที่พยางค์แรก แอค-"
+          "ipa": "/hɪt/",
+          "thaiRead": "ฮิท",
+          "meaning": "เพลงฮิต, ความสำเร็จ",
+          "example": "The band recorded dozens of hits during their career.",
+          "exampleTh": "วงดนตรีนี้บันทึกเสียงเพลงฮิตมากมายตลอดเส้นทางอาชีพของพวกเขา",
+          "tip": "ในบริบทเพลงหมายถึงเพลงที่ดังมากๆ"
         },
         {
-          "word": "worry",
-          "pos": "v.",
-          "ipa": "/ˈwɜːri/",
-          "thaiRead": "เวิร-*รี่*",
-          "meaning": "กังวล",
-          "example": "Many citizens worry about the future of artificial intelligence.",
-          "exampleTh": "ประชาชนจำนวนมากกังวลเกี่ยวกับอนาคตของปัญญาประดิษฐ์",
-          "tip": "ระวังการออกเสียงตัว r ม้วนลิ้นเล็กน้อย"
+          "word": "group",
+          "pos": "n.",
+          "ipa": "/ɡruːp/",
+          "thaiRead": "กรุ๊ป",
+          "meaning": "กลุ่ม, วงดนตรี",
+          "example": "He was the leader of the famous music group.",
+          "exampleTh": "เขาเป็นหัวหน้าวงดนตรีชื่อดังกลุ่มนั้น",
+          "tip": "ใช้เรียกวงดนตรีหรือกลุ่มคนที่มีเป้าหมายเดียวกัน"
         },
         {
-          "word": "event",
+          "word": "musical",
           "pos": "n.",
-          "ipa": "/ɪˈvent/",
-          "thaiRead": "อิ-*เว้นท์*",
-          "meaning": "เหตุการณ์",
-          "example": "People are afraid of a dangerous event caused by robots.",
-          "exampleTh": "ผู้คนกลัวเหตุการณ์อันตรายที่เกิดจากหุ่นยนต์",
-          "tip": "เน้นเสียงหนักที่พยางค์หลัง เว้นท์"
+          "ipa": "/ˈmjuːzɪkl/",
+          "thaiRead": "*มิว*-ซิ-เกิล",
+          "meaning": "ละครเพลง",
+          "example": "His life story inspired a famous Broadway musical.",
+          "exampleTh": "เรื่องราวชีวิตของเขาเป็นแรงบันดาลใจให้ละครเพลงบรอดเวย์ชื่อดัง",
+          "tip": "ต่างจาก music ตรงที่ musical เป็นการแสดงละครที่มีการร้องเพลงประกอบ"
         }
       ],
       "listenTasks": [
         {
-          "sentence": "A new poll shows that people worry about AI.",
-          "blankWord": "poll",
-          "thai": "ผลโพลใหม่แสดงให้เห็นว่าผู้คนกังวลเรื่อง AI",
+          "sentence": "The famous singer recorded many hit songs in his life.",
+          "blankWord": "singer",
+          "thai": "นักร้องชื่อดังได้บันทึกเพลงฮิตไว้มากมายในชีวิตของเขา",
           "options": [
-            "poll",
-            "actor",
-            "event",
-            "worry"
+            "player",
+            "singer",
+            "writer",
+            "actor"
           ]
         },
         {
-          "sentence": "The famous actor talked about safety rules.",
-          "blankWord": "actor",
-          "thai": "นักแสดงชื่อดังพูดคุยเกี่ยวกับกฎความปลอดภัย",
+          "sentence": "They played their biggest hit song at the concert.",
+          "blankWord": "hit",
+          "thai": "พวกเขาเล่นเพลงฮิตที่สุดในคอนเสิร์ต",
           "options": [
-            "poll",
-            "actor",
-            "event",
-            "worry"
+            "hit",
+            "loud",
+            "bad",
+            "slow"
           ]
         },
         {
-          "sentence": "Citizens worry about new technology risks.",
-          "blankWord": "worry",
-          "thai": "ประชาชนกังวลเกี่ยวกับความเสี่ยงของเทคโนโลยีใหม่",
+          "sentence": "His life story inspired a popular Broadway musical.",
+          "blankWord": "musical",
+          "thai": "เรื่องราวชีวิตของเขาเป็นแรงบันดาลใจให้ละครเพลงบรอดเวย์ยอดนิยม",
           "options": [
-            "poll",
-            "actor",
-            "event",
-            "worry"
+            "musical",
+            "drama",
+            "novel",
+            "movie"
           ]
         }
       ],
       "speakTasks": [
         {
-          "sentence": "Many Americans worry about AI safety rules.",
-          "thai": "คนอเมริกันจำนวนมากกังวลเรื่องกฎความปลอดภัยของ AI",
-          "pronounceTip": "เน้นเสียงที่คำว่า worry และ safety ให้ชัดเจน"
+          "sentence": "Frankie Valli was a legendary singer and performer.",
+          "thai": "แฟรงกี้ วัลลี เป็นนักร้องและผู้แสดงระดับตำนาน",
+          "pronounceTip": "เน้นเสียงหนักที่คำว่า *เลเจนด์-เดอ-รี* (legendary) และคำว่า *ซิง-เก้อร์* (singer)"
         },
         {
-          "sentence": "The actor spoke on television.",
-          "thai": "นักแสดงคนนั้นพูดออกโทรทัศน์",
-          "pronounceTip": "ออกเสียงตัว t ท้ายคำ actor และ spoke ให้สนิท"
+          "sentence": "The band recorded many great hits in the sixties.",
+          "thai": "วงดนตรีนี้บันทึกเพลงฮิตยอดเยี่ยมไว้มากมายในยุค 60s",
+          "pronounceTip": "ออกเสียงพยัญชนะท้าย s ในคำว่า hits และ sixties ให้ชัดเจน"
         },
         {
-          "sentence": "A new poll shows big public fears.",
-          "thai": "โพลใหม่แสดงให้เห็นความกลัวครั้งใหญ่ของประชาชน",
-          "pronounceTip": "เชื่อมเสียงคำว่า new กับ poll เข้าด้วยกันเบาๆ"
+          "sentence": "His amazing music inspired people around the world.",
+          "thai": "ดนตรีอันยอดเยี่ยมของเขาสร้างแรงบันดาลใจให้ผู้คนทั่วโลก",
+          "pronounceTip": "เชื่อมเสียงคำว่า inspired เข้ากับ people เป็น in-spire-dpeople เล็กน้อย"
         }
       ],
-      "imageUrl": "https://api.openverse.org/v1/images/8c596117-fae8-40f0-88de-b08037eaa099/thumb/",
-      "imageCredit": "Photo: Martin_Heigan (BY-NC-ND)"
+      "imageUrl": "https://api.openverse.org/v1/images/4078f162-3e0b-406b-b618-221ef93ba511/thumb/",
+      "imageCredit": "Photo: lincolnblues (BY-NC-ND)"
     }
   ]
 }

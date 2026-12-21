@@ -1,0 +1,149 @@
+{
+  "updatedAt": "2026-12-21",
+  "updatedAtIso": "2026-12-21T15:14:07+07:00",
+  "totalCount": 2,
+  "lessons": [
+    {
+      "id": "fd-2026-12-21-1",
+      "step": 5,
+      "level": "A1",
+      "icon": "💬",
+      "addedDate": "2026-12-21",
+      "title": "POLITE REQUESTS (WOULD YOU LIKE)",
+      "titleTh": "ถามความต้องการและเสนอความช่วยเหลือแบบสุภาพ",
+      "formula": "Would you like + [noun/to do]?",
+      "wrongEx": "Do you want a coffee?",
+      "rightEx": "Would you like a coffee?",
+      "ruleTip": "คนไทยมักติดใช้ Do you want ซึ่งฟังดูห้วนและตรงเกินไป เปลี่ยนมาใช้ Would you like (วูด-จู-ไลค์) จะฟังดูสุภาพเป็นกันเองและเป็นธรรมชาติมากๆ ครับ",
+      "blindTasks": [
+        {
+          "sentence": "Would you like something to drink?",
+          "thai": "คุณอยากดื่มอะไรหน่อยไหม",
+          "options": [
+            "คุณต้องการกาแฟแก้วหนึ่งไหม",
+            "คุณช่วยเปิดแอร์หน่อยได้ไหม",
+            "คุณอยากดื่มอะไรหน่อยไหม",
+            "คุณอยากไปเที่ยวด้วยกันไหม"
+          ],
+          "note": "เสียง 'Would you' จะเชื่อมเสียงกันกลายเป็น 'วูด-จู' และ 'something to' ออกเสียงรวบเป็น 'ซัม-ทิง-ทุ' เพื่อความเร็ว"
+        },
+        {
+          "sentence": "Would you like to join us?",
+          "thai": "คุณอยากมาร่วมแจมกับพวกเราไหม",
+          "options": [
+            "คุณอยากมาร่วมแจมกับพวกเราไหม",
+            "คุณชอบอาหารไทยไหม",
+            "คุณอยากนั่งตรงนี้ไหม",
+            "คุณต้องการความช่วยเหลือไหม"
+          ],
+          "note": "คำว่า 'like to' มักออกเสียงเชื่อมกันเป็น 'ไลค-ทุ' โดยลดเสียงตัว t ตัวแรกให้สั้นลง"
+        },
+        {
+          "sentence": "Would you like a refill?",
+          "thai": "คุณต้องการเติมเพิ่มอีกไหม",
+          "options": [
+            "คุณต้องการสั่งอาหารเลยไหม",
+            "คุณต้องการเติมเพิ่มอีกไหม",
+            "คุณอยากรับเมนูเพิ่มไหม",
+            "คุณต้องการคิดเงินเลยไหม"
+          ],
+          "note": "สังเกตคำว่า 'like a' จะเชื่อมเสียงเป็น 'ไล-กะ' ทำให้พูดได้ลื่นและเป็นธรรมชาติมากขึ้น"
+        }
+      ],
+      "recallTasks": [
+        {
+          "thai": "คุณอยากได้กาแฟไหม",
+          "sentence": "Would you like a coffee?",
+          "structureHint": "Would you like + [___]",
+          "firstLetterHint": "W____ y____ l____ a c_____?",
+          "tip": "รวบเสียง Would และ you เป็น 'วูด-จู' แล้วต่อด้วย 'ไลค-กะ-คา-ฟี'"
+        },
+        {
+          "thai": "คุณอยากไปตอนนี้เลยไหม",
+          "sentence": "Would you like to go now?",
+          "structureHint": "Would you like to + [___]",
+          "firstLetterHint": "W____ y____ l____ t____ g___ n_____?",
+          "tip": "ออกเสียง like to ให้สั้นและเร็ว จะไม่เน้นเสียงหนักที่คำว่า to"
+        },
+        {
+          "thai": "คุณต้องการความช่วยเหลือไหม",
+          "sentence": "Would you like some help?",
+          "structureHint": "Would you like + [___]",
+          "firstLetterHint": "W____ y____ l____ s____ h_____?",
+          "tip": "ออกเสียง some เป็นสัญลักษณ์ของความสุภาพและเป็นกันเอง"
+        }
+      ]
+    },
+    {
+      "id": "fd-2026-12-21-2",
+      "step": 6,
+      "level": "A1",
+      "icon": "📍",
+      "addedDate": "2026-12-21",
+      "title": "THERE IS / THERE ARE",
+      "titleTh": "บอกสิ่งที่มีอยู่หรือตำแหน่งสถานที่ให้ถูก",
+      "formula": "มีหนึ่งใช้ There is / มีหลายใช้ There are",
+      "wrongEx": "Have a cat in the room.",
+      "rightEx": "There is a cat in the room.",
+      "ruleTip": "คนไทยชอบใช้ 'Have' ขึ้นต้นเมื่อแปลว่า 'มี' แต่ฝรั่งจะใช้ There is สำหรับของชิ้นเดียวและ There are สำหรับของหลายชิ้นนะจำไว้",
+      "blindTasks": [
+        {
+          "sentence": "There is a pen on the table.",
+          "thai": "มีปากกาหนึ่งด้ามอยู่บนโต๊ะ",
+          "options": [
+            "ปากกาอยู่ใต้โต๊ะ",
+            "มีปากกาหลายด้ามบนโต๊ะ",
+            "มีปากกาหนึ่งด้ามอยู่บนโต๊ะ",
+            "โต๊ะมีปากกาเยอะมาก"
+          ],
+          "note": "สังเกตเสียงเชื่อม 'There is a' ออกเสียงรวบเป็น 'แดร์-ซิ-ซะ' ให้ฟังลื่นไหลไม่ติดขัด"
+        },
+        {
+          "sentence": "There are three apples in the bag.",
+          "thai": "มีแอปเปิ้ลสามผลอยู่ในกระเป๋า",
+          "options": [
+            "มีแอปเปิ้ลสามผลอยู่ในกระเป๋า",
+            "มีแอปเปิ้ลลูกเดียวในกระเป๋า",
+            "กระเป๋าใส่แอปเปิ้ลไม่ได้",
+            "กินแอปเปิ้ลสามผลในกระเป๋า"
+          ],
+          "note": "ระวังการออกเสียง 'There are' มักจะลดเสียงเหลือแค่ 'แดร์-เออร์' หรือ 'แดรร์' เบาๆ"
+        },
+        {
+          "sentence": "There is a nice coffee shop here.",
+          "thai": "มีร้านกาแฟดีๆ อยู่ตรงนี้หนึ่งร้าน",
+          "options": [
+            "มีร้านกาแฟดีๆ อยู่ตรงนี้หนึ่งร้าน",
+            "ไม่มีร้านกาแฟตรงนี้",
+            "ร้านกาแฟนี้ปิดแล้ว",
+            "ไปกินกาแฟที่ร้านนั้นกัน"
+          ],
+          "note": "คำว่า 'shop here' เชื่อมเสียงตัว p กับ h รวบเข้าหากันเบาๆ ฟังให้ทันนะ"
+        }
+      ],
+      "recallTasks": [
+        {
+          "thai": "มีหมาหนึ่งตัวอยู่ในบ้าน",
+          "sentence": "There is a dog in the house.",
+          "structureHint": "There is + [___] + [สถานที่]",
+          "firstLetterHint": "T____ i_ a d___ i_ t___ h_____.",
+          "tip": "นึกถึงของชิ้นเดียวใช้ There is ทันที อย่าเผลอใช้ Have นะ"
+        },
+        {
+          "thai": "มีแมวสองตัวใต้โต๊ะ",
+          "sentence": "There are two cats under the table.",
+          "structureHint": "There are + [จำนวน+คำนามพหูพจน์] + [___]",
+          "firstLetterHint": "T____ a__ t___ c___ u____ t___ t____.",
+          "tip": "ของมีสองตัวขึ้นไปใช้ There are แล้วเติม s ที่คำนามด้วย"
+        },
+        {
+          "thai": "มีน้ำอยู่ในแก้วนี้",
+          "sentence": "There is water in this glass.",
+          "structureHint": "There is + [คำนามนับไม่ได้] + [___]",
+          "firstLetterHint": "T____ i_ w____ i_ t___ g_____.",
+          "tip": "น้ำนับไม่ได้ ถือว่าเป็นเอกพจน์ ใช้ There is เสมอ"
+        }
+      ]
+    }
+  ]
+}

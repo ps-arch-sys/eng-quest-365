@@ -1,0 +1,158 @@
+{
+  "updatedAt": "2026-12-21",
+  "updatedAtIso": "2026-12-21T15:14:07+07:00",
+  "totalSets": 2,
+  "totalWords": 10,
+  "sets": [
+    {
+      "id": "vc-2026-12-21-1",
+      "level": "A1",
+      "icon": "⏰",
+      "addedDate": "2026-12-21",
+      "title": "Time & Frequency",
+      "titleTh": "ศัพท์บอกเวลาและความถี่ที่ใช้ทุกวัน",
+      "words": [
+        {
+          "word": "always",
+          "pos": "adv.",
+          "ipa": "/ˈɔːl.weɪz/",
+          "thaiRead": "*ออล*-เวส์",
+          "meaning": "เสมอ",
+          "chunk": "always on time",
+          "chunkTh": "ตรงเวลาเสมอ",
+          "example": "I am always on time for work.",
+          "exampleTh": "ฉันมาทำงานตรงเวลาเสมอ",
+          "blankSent": "I am ____ on time for work.",
+          "tip": "จำง่ายๆ ว่าแปลว่า ตลอดเวลา หรือ เสมอ"
+        },
+        {
+          "word": "never",
+          "pos": "adv.",
+          "ipa": "/ˈnev.ər/",
+          "thaiRead": "*เน็ฟ*-เว่อร์",
+          "meaning": "ไม่เคย",
+          "chunk": "never late",
+          "chunkTh": "ไม่เคยสาย",
+          "example": "He is never late to the class.",
+          "exampleTh": "เขาไม่เคยมาเข้าเรียนสายเลย",
+          "blankSent": "He is ____ late to the class.",
+          "tip": "ตรงข้ามกับ always แปลว่าไม่เคยเลย"
+        },
+        {
+          "word": "today",
+          "pos": "n./adv.",
+          "ipa": "/təˈdeɪ/",
+          "thaiRead": "ทุ-*เดย์*",
+          "meaning": "วันนี้",
+          "chunk": "busy today",
+          "chunkTh": "ยุ่งมากวันนี้",
+          "example": "I have a lot of free time today.",
+          "exampleTh": "ฉันมีเวลาว่างเยอะมากวันนี้",
+          "blankSent": "I have a lot of free time ____.",
+          "tip": "ใช้พูดถึงวันปัจจุบันที่กำลังอยู่"
+        },
+        {
+          "word": "tomorrow",
+          "pos": "n./adv.",
+          "ipa": "/təˈmɒr.əʊ/",
+          "thaiRead": "ทุ-*มอ*-โร่ว",
+          "meaning": "พรุ่งนี้",
+          "chunk": "see you tomorrow",
+          "chunkTh": "เจอกันพรุ่งนี้",
+          "example": "We will meet again tomorrow morning.",
+          "exampleTh": "พวกเราจะพบกันใหม่อีกครั้งในวันพรุ่งนี้เช้า",
+          "blankSent": "We will meet again ____ morning.",
+          "tip": "หมายถึงวันถัดจากวันนี้"
+        },
+        {
+          "word": "yesterday",
+          "pos": "n./adv.",
+          "ipa": "/ˈjes.tə.deɪ/",
+          "thaiRead": "*เย็ส*-เทอร์-เดย์",
+          "meaning": "เมื่อวานนี้",
+          "chunk": "busy yesterday",
+          "chunkTh": "ยุ่งเมื่อวานนี้",
+          "example": "It rained a lot yesterday afternoon.",
+          "exampleTh": "ฝนตกหนักมากเมื่อวานนี้ตอนบ่าย",
+          "blankSent": "It rained a lot ____ afternoon.",
+          "tip": "ใช้เล่าเหตุการณ์ที่ผ่านพ้นไปแล้ว 1 วัน"
+        }
+      ]
+    },
+    {
+      "id": "vc-2026-12-21-2",
+      "level": "A1",
+      "icon": "😊",
+      "addedDate": "2026-12-21",
+      "title": "Feelings & Moods",
+      "titleTh": "ศัพท์บอกความรู้สึกและอารมณ์พื้นฐาน",
+      "words": [
+        {
+          "word": "happy",
+          "pos": "adj.",
+          "ipa": "/ˈhæpi/",
+          "thaiRead": "แฮ็บ-*พี*",
+          "meaning": "มีความสุข",
+          "chunk": "very happy today",
+          "chunkTh": "มีความสุขมากวันนี้",
+          "example": "I feel happy when I eat ice cream.",
+          "exampleTh": "ฉันรู้สึกมีความสุขเวลาที่กินไอศกรีม",
+          "blankSent": "I feel ____ when I eat ice cream.",
+          "tip": "นึกถึงเสียงหัวเราะ 'แฮปปี้' สื่อถึงความสุขใจสดใส"
+        },
+        {
+          "word": "sad",
+          "pos": "adj.",
+          "ipa": "/sæd/",
+          "thaiRead": "*แซด*",
+          "meaning": "เศร้า",
+          "chunk": "so sad now",
+          "chunkTh": "เศร้ามากตอนนี้",
+          "example": "She looks sad because it is raining.",
+          "exampleTh": "เธอดูเศร้าเพราะว่าฝนกำลังตก",
+          "blankSent": "She looks ____ because it is raining.",
+          "tip": "จำสั้นๆ ว่าอกหักน้ำตาตกในอารมณ์แบบ 'แซด'"
+        },
+        {
+          "word": "tired",
+          "pos": "adj.",
+          "ipa": "/ˈtaɪərd/",
+          "thaiRead": "ไท-*เอิร์ด*",
+          "meaning": "เหนื่อย",
+          "chunk": "feeling tired now",
+          "chunkTh": "รู้สึกเหนื่อยตอนนี้",
+          "example": "He is tired after a long walk.",
+          "exampleTh": "เขาเหนื่อยหลังจากเดินมาเป็นเวลานาน",
+          "blankSent": "He is ____ after a long walk.",
+          "tip": "ทำงานหนักจน 'ไทร์' (ยางรถยนต์) แบน แปลว่าเหนื่อย"
+        },
+        {
+          "word": "angry",
+          "pos": "adj.",
+          "ipa": "/ˈæŋɡri/",
+          "thaiRead": "แอง-*กรี*",
+          "meaning": "โกรธ",
+          "chunk": "get angry fast",
+          "chunkTh": "โกรธง่าย",
+          "example": "The boss is angry with the mistake.",
+          "exampleTh": "หัวหน้ากำลังโกรธกับความผิดพลาดนั้น",
+          "blankSent": "The boss is ____ with the mistake.",
+          "tip": "โมโหจนหน้าแดงก่ำคล้ายเสียง 'แองกรี'"
+        },
+        {
+          "word": "hungry",
+          "pos": "adj.",
+          "ipa": "/ˈhʌŋɡri/",
+          "thaiRead": "ฮัง-*กรี*",
+          "meaning": "หิว",
+          "chunk": "so hungry now",
+          "chunkTh": "หิวมากตอนนี้",
+          "example": "I am hungry and want some food.",
+          "exampleTh": "ฉันหิวและอยากทานอาหารสักหน่อย",
+          "blankSent": "I am ____ and want some food.",
+          "tip": "ท้องร้องจ๊อกๆ เพราะ 'ฮังกรี' (หิวข้าว)"
+        }
+      ]
+    }
+  ]
+}
