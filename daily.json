@@ -1,335 +1,335 @@
 {
-  "updatedAt": "2026-12-20",
-  "updatedAtIso": "2026-12-20T16:33:58+07:00",
+  "updatedAt": "2026-12-21",
+  "updatedAtIso": "2026-12-21T08:48:04+07:00",
   "generator": "rss-gemini",
   "lessons": [
     {
-      "id": "daily-2026-12-20-1",
+      "id": "daily-2026-12-21-1",
       "isDaily": true,
       "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "publishedDate": "2026-12-20",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "publishedDate": "2026-12-21",
       "level": "B1",
-      "topic": "Israel Political Protests",
-      "topicTh": "การประท้วงทางการเมืองในอิสราเอล",
+      "topic": "Mass Protest in Beirut",
+      "topicTh": "การประท้วงใหญ่ในกรุงเบรุต",
       "root": "PROTEST",
       "icon": "📰",
-      "rootMeaning": "การชุมนุมประท้วง",
-      "newsSummary": "Thousands of people took to the streets in Tel Aviv to protest. The former prime minister called on citizens to join the political demonstration.",
-      "newsSummaryTh": "ผู้คนหลายพันคนออกมาเดินขบวนบนท้องถนนในเทลอาวีฟเพื่อประท้วง อดีตนายกรัฐมนตรีได้เรียกร้องให้ประชาชนเข้าร่วมการชุมนุมทางการเมืองครั้งนี้",
-      "rootTip": "คำว่า Protest สามารถเป็นได้ทั้งคำนาม (การประท้วง) และคำกริยา (ประท้วง) โดยเปลี่ยนเสียงเน้นพยางค์",
+      "rootMeaning": "การประท้วง",
+      "newsSummary": "According to BBC World, tens of thousands of people gathered in central Beirut to hold a mass protest. The demonstration follows serious tension between the armed group and the Lebanese state. Security forces are monitoring the situation closely.",
+      "newsSummaryTh": "ตามรายงานของสำนักข่าวบีบีซี ประชาชนหลายหมื่นคนได้รวมตัวกันใจกลางกรุงเบรุตเพื่อจัดการประท้วงครั้งใหญ่ การชุมนุมนี้เกิดขึ้นท่ามกลางความตึงเครียดระหว่างกลุ่มติดอาวุธและรัฐบาลเลบานอน โดยมีเจ้าหน้าที่ความมั่นคงคอยเฝ้าระวังสถานการณ์อย่างใกล้ชิด",
+      "rootTip": "คำว่า protest ถ้าเป็นคำนามให้ออกเสียงเน้นพยางค์แรก (*โพร๊*เทสต์) แต่ถ้าเป็นคำกริยาให้เน้นพยางค์หลัง (โพร*เท้สต์*)",
       "family": [
         {
           "word": "protest",
           "pos": "n.",
           "ipa": "/ˈproʊ.test/",
-          "thaiRead": "โพร-*เทสท์*",
+          "thaiRead": "*โพร๊*เทสต์",
           "meaning": "การประท้วง",
-          "example": "Thousands of people joined the protest in the city center.",
-          "exampleTh": "ผู้คนนับพันเข้าร่วมการประท้วงใจกลางเมือง",
-          "tip": "เน้นเสียงหนักที่พยางค์แรก (PRO-) เสมอเมื่อเป็นคำนาม"
+          "example": "Many citizens joined the peaceful protest in the square.",
+          "exampleTh": "ประชาชนหลายคนเข้าร่วมการประท้วงอย่างสงบที่จัตุรัส",
+          "tip": "เมื่อเป็นคำนามให้ลงเสียงหนักที่พยางค์หน้า 'PRO-'"
         },
         {
-          "word": "government",
+          "word": "supporter",
           "pos": "n.",
-          "ipa": "/ˈɡʌv.ɚn.mənt/",
-          "thaiRead": "กัฟ-*เวิน*-เม้นท์",
-          "meaning": "รัฐบาล",
-          "example": "The government announced a new plan for the economy.",
-          "exampleTh": "รัฐบาลประกาศแผนงานใหม่สำหรับเศรษฐกิจ",
-          "tip": "ตัวอักษร 'n' หน้า 'ment' มักออกเสียงเบาๆ หรือละไว้ในฐานที่เข้าใจได้"
+          "ipa": "/səˈpɔːr.tər/",
+          "thaiRead": "เซอะ*พอร์*เทอะ",
+          "meaning": "ผู้สนับสนุน",
+          "example": "He is an active supporter of the local charity.",
+          "exampleTh": "เขาเป็นผู้สนับสนุนที่กระตือรือร้นขององค์กรการกุศลในท้องถิ่น",
+          "tip": "ลงท้ายด้วยปัจจัย -er มักหมายถึง 'บุคคลผู้ทำหน้าที่นั้น'"
         },
         {
-          "word": "surrender",
-          "pos": "v.",
-          "ipa": "/səˈren.dɚ/",
-          "thaiRead": "ซะ-*เร็น*-เดอร์",
-          "meaning": "ยอมจำนน, ยอมแพ้",
-          "example": "The leaders said they will not surrender to pressure.",
-          "exampleTh": "ผู้นำกล่าวว่าพวกเขาจะไม่ยอมจำนนต่อแรงกดดัน",
-          "tip": "ออกเสียงพยางค์กลาง (-ren-) ให้ชัดเจนและลากเสียงยาวเล็กน้อย"
+          "word": "crowd",
+          "pos": "n.",
+          "ipa": "/kraʊd/",
+          "thaiRead": "*คราวด์*",
+          "meaning": "ฝูงชน",
+          "example": "A large crowd waited outside the new shopping mall.",
+          "exampleTh": "ฝูงชนกลุ่มใหญ่รออยู่ด้านนอกห้างสรรพสินค้าแห่งใหม่",
+          "tip": "ออกเสียงสระ 'อาว' ควบกล้ำ ค-ร และมีเสียง /d/ สั้นๆ ท้ายคำ"
         },
         {
-          "word": "violent",
-          "pos": "adj.",
-          "ipa": "/ˈvaɪə.lənt/",
-          "thaiRead": "ไบ-*อะ*-เล้นท์",
-          "meaning": "รุนแรง",
-          "example": "The peaceful protest suddenly became violent last night.",
-          "exampleTh": "การประท้วงโดยสงบกลับกลายเป็นความรุนแรงขึ้นมาเมื่อคืนนี้",
-          "tip": "ระวังการออกเสียงตัว 'v' (ไว) อย่าเผลอออกเสียงเป็น 'w' (ไหว)"
+          "word": "tension",
+          "pos": "n.",
+          "ipa": "/ˈten.ʃən/",
+          "thaiRead": "*เท้น*เชิน",
+          "meaning": "ความตึงเครียด",
+          "example": "The recent meeting helped reduce tension between neighbors.",
+          "exampleTh": "การประชุมเมื่อเร็วๆ นี้ช่วยลดความตึงเครียดระหว่างเพื่อนบ้าน",
+          "tip": "พยางค์หลังลงท้ายด้วย -sion ให้ออกเสียง 'เชิน' แบบนุ่มนวล"
         }
       ],
       "listenTasks": [
         {
-          "sentence": "Thousands of people joined a big protest in the city.",
+          "sentence": "A large crowd gathered in the city center today.",
+          "blankWord": "crowd",
+          "thai": "ฝูงชนกลุ่มใหญ่รวมตัวกันที่ใจกลางเมืองในวันนี้",
+          "options": [
+            "crowd",
+            "ticket",
+            "station",
+            "building"
+          ]
+        },
+        {
+          "sentence": "Many citizens decided to join the public protest yesterday.",
           "blankWord": "protest",
-          "thai": "ผู้คนนับพันเข้าร่วมการประท้วงใหญ่ในเมือง",
+          "thai": "ประชาชนหลายคนตัดสินใจเข้าร่วมการประท้วงสาธารณะเมื่อวานนี้",
           "options": [
+            "holiday",
             "protest",
-            "government",
-            "surrender",
-            "violent"
+            "concert",
+            "market"
           ]
         },
         {
-          "sentence": "The local government refused to surrender to the demands.",
-          "blankWord": "government",
-          "thai": "รัฐบาลท้องถิ่นปฏิเสธที่จะยอมจำนนต่อข้อเรียกร้อง",
+          "sentence": "Each supporter carried a colorful flag during the march.",
+          "blankWord": "supporter",
+          "thai": "ผู้สนับสนุนแต่ละคนถือธงหลากสีสันระหว่างการเดินขบวน",
           "options": [
-            "protest",
-            "government",
-            "surrender",
-            "violent"
-          ]
-        },
-        {
-          "sentence": "The situation outside the building became very violent.",
-          "blankWord": "violent",
-          "thai": "สถานการณ์ภายนอกอาคารเริ่มมีความรุนแรงมาก",
-          "options": [
-            "protest",
-            "government",
-            "surrender",
-            "violent"
+            "visitor",
+            "supporter",
+            "driver",
+            "traveler"
           ]
         }
       ],
       "speakTasks": [
         {
-          "sentence": "Thousands of people joined the protest today.",
-          "thai": "ผู้คนหลายพันคนเข้าร่วมการประท้วงในวันนี้",
-          "pronounceTip": "เน้นเสียงที่คำว่า 'protest' ให้หนักแน่นชัดเจน"
+          "sentence": "Thousands of people gathered in the city center.",
+          "thai": "ผู้คนหลายพันคนมารวมตัวกันที่ใจกลางเมือง",
+          "pronounceTip": "แลบลิ้นแตะฟันหน้าสำหรับเสียง Th และอย่าลืมเสียง s ท้ายคำว่า Thousands"
         },
         {
-          "sentence": "The government will not surrender easily.",
-          "thai": "รัฐบาลจะไม่ยอมแพ้ง่ายๆ แน่นอน",
-          "pronounceTip": "เชื่อมเสียงคำว่า 'will not' เข้าด้วยกันสั้นๆ"
+          "sentence": "The security officers are monitoring the big protest.",
+          "thai": "เจ้าหน้าที่ความมั่นคงกำลังเฝ้าสังเกตการณ์การประท้วงใหญ่",
+          "pronounceTip": "เน้นเสียงหนักที่พยางค์แรกของคำว่า monitoring (ม้อ-นิ-เทอะ-ริง)"
         },
         {
-          "sentence": "Things became violent during the evening.",
-          "thai": "สถานการณ์กลายเป็นความรุนแรงในช่วงค่ำ",
-          "pronounceTip": "ออกเสียงตัว 'v' ในคำว่า 'violent' ให้ถูกต้อง"
+          "sentence": "Both sides hope to resolve the political tension.",
+          "thai": "ทั้งสองฝ่ายหวังที่จะคลี่คลายความตึงเครียดทางการเมือง",
+          "pronounceTip": "ออกเสียง resolve ด้วยเสียง z สั้นๆ ตรงกลาง (ริ-ซอลฟ์)"
         }
       ]
     },
     {
-      "id": "daily-2026-12-20-2",
+      "id": "daily-2026-12-21-2",
       "isDaily": true,
       "source": "BBC Tech",
       "sourceUrl": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-      "publishedDate": "2026-12-20",
+      "publishedDate": "2026-12-21",
       "level": "B1",
       "topic": "AI Making Phone Calls",
-      "topicTh": "เอไอช่วยโทรศัพท์แทนมนุษย์",
-      "root": "BOT",
+      "topicTh": "ปัญญา artificial intelligence โทรศัพท์แทนมนุษย์",
+      "root": "PHONE",
       "icon": "📰",
-      "rootMeaning": "โปรแกรมอัตโนมัติ",
-      "newsSummary": "AI bots are now making millions of phone calls for people. They can help book appointments, but experts warn about safety risks.",
-      "newsSummaryTh": "ตอนนี้บอตเอไอเปิดให้บริการทำการโทรศัพท์หลายล้านครั้งแทนผู้คน มันช่วยทำการนัดหมายได้ แต่ผู้เชี่ยวชาญเตือนถึงความเสี่ยงด้านความปลอดภัย",
-      "rootTip": "คำว่า bot ย่อมาจาก robot หมายถึงโปรแกรมที่ทำงานอัตโนมัติแทนคน",
+      "rootMeaning": "โทรศัพท์",
+      "newsSummary": "Millions of people now use AI bots to make phone calls for them. However, experts warn users to be careful about privacy and security risks.",
+      "newsSummaryTh": "ผู้คนหลายล้านคนใช้บอท AI โทรศัพท์แทนพวกเขาแล้ว แต่ผู้เชี่ยวชาญเตือนให้ระวังปัญหาความเป็นส่วนตัวและความปลอดภัย",
+      "rootTip": "คำว่า phone ในข่าวนี้หมายถึงการโทรศัพท์คุยธุระหรือสั่งงานแทนมนุษย์",
       "family": [
         {
-          "word": "assistant",
+          "word": "bot",
           "pos": "n.",
-          "ipa": "/əˈsɪstənt/",
-          "thaiRead": "อะ*ซิส*เทินท",
-          "meaning": "ผู้ช่วย",
-          "example": "My digital assistant can make doctor appointments for me.",
-          "exampleTh": "ผู้ช่วยดิจิทัลของฉันสามารถทำการนัดหมายแพทย์ให้ฉันได้",
-          "tip": "เน้นเสียงหนักที่พยางค์กลาง SIS (ซิส)"
+          "ipa": "/bɒt/",
+          "thaiRead": "*บ็อท*",
+          "meaning": "โปรแกรมคอมพิวเตอร์อัตโนมัติ",
+          "example": "This smart bot can help you answer many phone calls.",
+          "exampleTh": "บอทอัจฉริยะตัวนี้สามารถช่วยคุณรับโทรศัพท์ได้หลายสาย",
+          "tip": "ย่อมาจาก robot ออกเสียงตัว t ให้เบาๆ"
+        },
+        {
+          "word": "call",
+          "pos": "v.",
+          "ipa": "/kɔːl/",
+          "thaiRead": "*คอล*",
+          "meaning": "โทรศัพท์",
+          "example": "She wants to call her friend using the new app.",
+          "exampleTh": "เธอต้องการโทรหาเพื่อนโดยใช้แอปใหม่นี้",
+          "tip": "ออกเสียงอ้าปากกว้างเล็กน้อยในสระออร์"
         },
         {
           "word": "warning",
           "pos": "n.",
-          "ipa": "/ˈwɔːrnɪŋ/",
-          "thaiRead": "*วอร์*นิง",
+          "ipa": "/ˈwɔː.nɪŋ/",
+          "thaiRead": "*วอ-นิ่ง*",
           "meaning": "คำเตือน",
-          "example": "There is a clear warning about using unknown AI bots.",
-          "exampleTh": "มีคำเตือนที่ชัดเจนเกี่ยวกับการใช้บอตเอไอที่ไม่รู้จัก",
-          "tip": "ลากเสียง วอร์ ยาวๆ และเน้นพยางค์แรก"
+          "example": "Please read this important warning before using the service.",
+          "exampleTh": "โปรดอ่านคำเตือนสำคัญนี้ก่อนใช้บริการ",
+          "tip": "เน้นเสียงหนักที่พยางค์แรก วอ"
         },
         {
-          "word": "behalf",
+          "word": "human",
           "pos": "n.",
-          "ipa": "/bɪˈhæf/",
-          "thaiRead": "บิ*แฮฟ*",
-          "meaning": "ในนาม/แทน",
-          "example": "The bot made a phone call on my behalf.",
-          "exampleTh": "บอตได้ทำการโทรศัพท์แทนฉัน",
-          "tip": "มักใช้ในรูป on behalf of แปลว่า ในนามของ"
-        },
-        {
-          "word": "scam",
-          "pos": "n.",
-          "ipa": "/skæm/",
-          "thaiRead": "สแกม",
-          "meaning": "การหลอกลวง",
-          "example": "Be careful because some phone calls might be a scam.",
-          "exampleTh": "ระวังด้วยเพราะการโทรศัพท์บางสายอาจเป็นการหลอกลวง",
-          "tip": "ออกเสียง ส และ แกรม ควบกันเร็วๆ"
+          "ipa": "/ˈhjuː.mən/",
+          "thaiRead": "*ฮิว-เมิน*",
+          "meaning": "มนุษย์",
+          "example": "The AI bot talks like a real human on the phone.",
+          "exampleTh": "บอท AI พูดคุยเหมือนมนุษย์จริงๆ ทางโทรศัพท์",
+          "tip": "ออกเสียง h ให้มีลมออกเบาๆ เหมือนเสียงหอบ"
         }
       ],
       "listenTasks": [
         {
-          "sentence": "The new assistant can handle all your daily calls easily.",
-          "blankWord": "assistant",
-          "thai": "ผู้ช่วยคนใหม่สามารถจัดการการโทรประจำวันทั้งหมดของคุณได้อย่างง่ายดาย",
+          "sentence": "Millions of people now use a smart bot for calls.",
+          "blankWord": "bot",
+          "thai": "ผู้คนหลายล้านคนใช้บอทอัจฉริยะสำหรับการโทร",
           "options": [
-            "assistant",
-            "warning",
-            "behalf",
-            "scam"
+            "bot",
+            "call",
+            "human",
+            "warning"
           ]
         },
         {
-          "sentence": "Experts issued a warning about fake voice technology online.",
+          "sentence": "Experts give a clear warning about using AI tools.",
           "blankWord": "warning",
-          "thai": "ผู้เชี่ยวชาญออกคำเตือนเกี่ยวกับเทคโนโลยีเสียงปลอมบนโลกออนไลน์",
+          "thai": "ผู้เชี่ยวชาญให้คำเตือนที่ชัดเจนเกี่ยวกับการใช้เครื่องมือ AI",
           "options": [
-            "assistant",
-            "warning",
-            "behalf",
-            "scam"
+            "bot",
+            "call",
+            "human",
+            "warning"
           ]
         },
         {
-          "sentence": "Always verify the caller to avoid falling for a scam.",
-          "blankWord": "scam",
-          "thai": "ตรวจสอบผู้โทรเสมอเพื่อหลีกเลี่ยงการตกเป็นเหยื่อการหลอกลวง",
+          "sentence": "The AI can make a phone call for every human.",
+          "blankWord": "human",
+          "thai": "AI สามารถโทรศัพท์แทนมนุษย์ทุกคนได้",
           "options": [
-            "assistant",
-            "warning",
-            "behalf",
-            "scam"
+            "bot",
+            "call",
+            "human",
+            "warning"
           ]
         }
       ],
       "speakTasks": [
         {
-          "sentence": "AI bots can make phone calls for you.",
-          "thai": "บอตเอไอสามารถทำการโทรศัพท์แทนคุณได้",
-          "pronounceTip": "เน้นเสียงหนักที่คำว่า AI และ calls"
+          "sentence": "AI bots can make phone calls for humans.",
+          "thai": "บอท AI สามารถโทรศัพท์แทนมนุษย์ได้",
+          "pronounceTip": "เน้นเสียงคำว่า bots และ calls ให้ชัดเจน"
         },
         {
-          "sentence": "Always check who is calling your phone.",
-          "thai": "ตรวจสอบเสมอว่าใครกำลังโทรเข้าโทรศัพท์ของคุณ",
-          "pronounceTip": "ออกเสียง k ท้ายคำว่า check ให้ชัดเจน"
+          "sentence": "Experts give a warning about privacy risks.",
+          "thai": "ผู้เชี่ยวชาญให้คำเตือนเกี่ยวกับความเสี่ยงด้านความเป็นส่วนตัว",
+          "pronounceTip": "ออกเสียง warning ให้ชัดที่พยางค์แรก"
         },
         {
-          "sentence": "Be careful with automated voice messages.",
-          "thai": "ระมัดระวังข้อความเสียงอัตโนมัติ",
-          "pronounceTip": "คำว่า careful ออกเสียงเน้นพยางค์แรกว่า *แคร์*ฟุล"
+          "sentence": "This technology is changing our daily life.",
+          "thai": "เทคโนโลยีนี้กำลังเปลี่ยนชีวิตประจำวันของเรา",
+          "pronounceTip": "เชื่อมเสียง technology กับ is เข้าด้วยกัน"
         }
       ]
     },
     {
-      "id": "daily-2026-12-20-3",
+      "id": "daily-2026-12-21-3",
       "isDaily": true,
       "source": "NPR News",
-      "sourceUrl": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
-      "publishedDate": "2026-12-20",
+      "sourceUrl": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
+      "publishedDate": "2026-12-21",
       "level": "B1",
-      "topic": "US College Sports Overhaul",
-      "topicTh": "การยกเครื่องกฎกีฬามหาวิทยาลัยสหรัฐฯ",
-      "root": "OVERHAUL",
+      "topic": "Actors and AI Technology",
+      "topicTh": "นักแสดงและเทคโนโลยีปัญญาประดิษฐ์",
+      "root": "TECHNOLOGY",
       "icon": "📰",
-      "rootMeaning": "การยกเครื่อง / การปรับปรุงใหม่ทั้งหมด",
-      "newsSummary": "The US Senate approved new national rules for college sports. These rules will change how student athletes are paid and allowed to transfer. It is a major change for the college sports industry.",
-      "newsSummaryTh": "วุฒิสภาสหรัฐฯ อนุมัติกฎใหม่สำหรับการแข่งกีฬามหาวิทยาลัย กฎเหล่านี้จะเปลี่ยนแปลงเรื่องค่าตอบแทนและการย้ายทีมของนักกีฬา ซึ่งถือเป็นความเปลี่ยนแปลงครั้งใหญ่ของวงการ",
-      "rootTip": "คำว่า overhaul หมายถึงการรื้อระบบหรือปรับปรุงใหม่ทั้งหมด ต่างจาก change ทั่วไป",
+      "rootMeaning": "เทคโนโลยี",
+      "newsSummary": "Actor Timothée Chalamet asked for AI rules on a comedy show. A new poll shows that seventy percent of Americans worry AI could cause a big disaster.",
+      "newsSummaryTh": "นักแสดงทิโมธี ชาลาเมต์ เรียกร้องให้มีกฎควบคุม AI ในรายการตลก ผลโพลใหม่แสดงให้เห็นว่าร้อยละ 70 ของชาวอเมริกันกังวลว่า AI อาจทำให้เกิดหายนะครั้งใหญ่",
+      "rootTip": "คำว่า poll ในข่าวนี้แปลว่า ผลสำรวจความคิดเห็น ซึ่งมักใช้บ่อยในข่าวการเมืองและสังคม",
       "family": [
         {
-          "word": "overhaul",
+          "word": "poll",
           "pos": "n.",
-          "ipa": "/ˈoʊ.vɚ.hɑːl/",
-          "thaiRead": "*โอ*-เว่อร์-ฮอล",
-          "meaning": "การยกเครื่องใหม่",
-          "example": "The government plans a major overhaul of the school system.",
-          "exampleTh": "รัฐบาลวางแผนจะยกเครื่องระบบโรงเรียนครั้งใหญ่",
-          "tip": "เน้นเสียงหนักที่พยางค์แรก 'โอ'"
+          "ipa": "/poʊl/",
+          "thaiRead": "*โพล*",
+          "meaning": "ผลสำรวจความคิดเห็น",
+          "example": "The new poll shows most people worry about future technology.",
+          "exampleTh": "ผลสำรวจใหม่แสดงให้เห็นว่าคนส่วนใหญ่กังวลเกี่ยวกับเทคโนโลยีในอนาคต",
+          "tip": "ออกเสียงให้สั้นและกระชับ ไม่ลากเสียงยาว"
         },
         {
-          "word": "approve",
+          "word": "worry",
           "pos": "v.",
-          "ipa": "/əˈpruːv/",
-          "thaiRead": "แอ็พ-*พรูฟ*",
-          "meaning": "อนุมัติ / เห็นชอบ",
-          "example": "The manager will approve your vacation request tomorrow morning.",
-          "exampleTh": "ผู้จัดการจะอนุมัติคำขอลาพักร้อนของคุณในเช้าวันพรุ่งนี้",
-          "tip": "อย่าลืมออกเสียง /v/ ท้ายคำโดยใช้ฟันบนแตะริมฝีปากล่าง"
+          "ipa": "/ˈwʌri/",
+          "thaiRead": "*เวอ*-รี่",
+          "meaning": "กังวล",
+          "example": "Many people worry that robots will take their jobs away.",
+          "exampleTh": "หลายคนกังวลว่าหุ่นยนต์จะแย่งงานของพวกเขาไป",
+          "tip": "เน้นเสียงหนักที่พยางค์แรก วะ-รี่"
         },
         {
-          "word": "athlete",
+          "word": "actor",
           "pos": "n.",
-          "ipa": "/ˈæθ.liːt/",
-          "thaiRead": "*แอธ*-ลีท",
-          "meaning": "นักกีฬา",
-          "example": "Every athlete trained hard to win the championship title.",
-          "exampleTh": "นักกีฬาทุกคนซ้อมหนักเพื่อคว้าแชมป์",
-          "tip": "ออกเสียง th ด้วยการแลบปลายลิ้นออกมาเล็กน้อย"
+          "ipa": "/ˈæktər/",
+          "thaiRead": "*แอ็ค*-เทอร์",
+          "meaning": "นักแสดงชาย",
+          "example": "The famous actor talked about AI safety on television.",
+          "exampleTh": "นักแสดงชื่อดังพูดคุยเกี่ยวกับความปลอดภัยของ AI ทางโทรทัศน์",
+          "tip": "ระวังการออกเสียงตัว t ควบกับเสียง er ตอนท้าย"
         },
         {
-          "word": "regulate",
-          "pos": "v.",
-          "ipa": "/ˈreɡ.jə.leɪt/",
-          "thaiRead": "*เร็ก*-กิว-เลท",
-          "meaning": "ควบคุม / ออกกฎเกณฑ์",
-          "example": "New laws will regulate how companies store personal data.",
-          "exampleTh": "กฎหมายใหม่จะควบคุมวิธีที่บริษัทจัดเก็บข้อมูลส่วนบุคคล",
-          "tip": "เน้นเสียงหนักที่พยางค์แรก 'เร็ก'"
+          "word": "disaster",
+          "pos": "n.",
+          "ipa": "/dɪˈzæstər/",
+          "thaiRead": "ดิ-*แซส*-เทอร์",
+          "meaning": "หายนะ ภัยพิบัติ",
+          "example": "People fear that bad technology could cause a global disaster.",
+          "exampleTh": "ผู้คนกลัวว่าเทคโนโลยีที่แย่อาจทำให้เกิดหายนะระดับโลก",
+          "tip": "พยางค์กลาง -zas- ออกเสียงเหมือนคำว่า jazz แต่มีสระแอร์"
         }
       ],
       "listenTasks": [
         {
-          "sentence": "The government decided to overhaul the current education rules.",
-          "blankWord": "overhaul",
-          "thai": "รัฐบาลตัดสินใจที่จะยกเครื่องกฎระเบียบการศึกษาในปัจจุบัน",
+          "sentence": "A new poll shows that many people worry about artificial intelligence.",
+          "blankWord": "poll",
+          "thai": "ผลสำรวจใหม่แสดงให้เห็นว่าหลายคนกังวลเกี่ยวกับปัญญาประดิษฐ์",
           "options": [
-            "overhaul",
-            "approve",
-            "athlete",
-            "regulate"
+            "poll",
+            "worry",
+            "actor",
+            "disaster"
           ]
         },
         {
-          "sentence": "Congress needs to approve the new legal rules soon.",
-          "blankWord": "approve",
-          "thai": "สภาต้องอนุมัติกฎหมายใหม่ในเร็วๆ นี้",
+          "sentence": "The famous actor talked about safety rules on television.",
+          "blankWord": "actor",
+          "thai": "นักแสดงชื่อดังพูดคุยเกี่ยวกับกฎความปลอดภัยทางโทรทัศน์",
           "options": [
-            "overhaul",
-            "approve",
-            "athlete",
-            "regulate"
+            "poll",
+            "worry",
+            "actor",
+            "disaster"
           ]
         },
         {
-          "sentence": "Each young athlete wants to play in the big game.",
-          "blankWord": "athlete",
-          "thai": "นักกีฬาวัยรุ่นทุกคนต้องการลงเล่นในเกมใหญ่",
+          "sentence": "Many citizens worry that advanced technology could cause problems.",
+          "blankWord": "worry",
+          "thai": "ประชาชนจำนวนมากกังวลว่าเทคโนโลยีขั้นสูงอาจสร้างปัญหาได้",
           "options": [
-            "overhaul",
-            "approve",
-            "athlete",
-            "regulate"
+            "poll",
+            "worry",
+            "actor",
+            "disaster"
           ]
         }
       ],
       "speakTasks": [
         {
-          "sentence": "The Senate passed a new rule for sports.",
-          "thai": "วุฒิสภาได้ผ่านกฎใหม่สำหรับกีฬา",
-          "pronounceTip": "คำว่า passed ออกเสียง /t/ ท้ายคำให้ชัดเจน"
+          "sentence": "Many Americans worry about new technology.",
+          "thai": "ชาวอเมริกันจำนวนมากกังวลเกี่ยวกับเทคโนโลยีใหม่",
+          "pronounceTip": "เน้นเสียงที่คำว่า wor-ry และ tech-nol-o-gy ให้ชัดเจน"
         },
         {
-          "sentence": "Student athletes will get new national rules.",
-          "thai": "นักกีฬานักศึกษาจะได้รับกฎระดับชาติใหม่",
-          "pronounceTip": "คำว่า athletes มีเสียง /θ/ ให้แลบลิ้นออกมาแตะฟันหน้าเล็กน้อย"
+          "sentence": "The actor asked for AI rules.",
+          "thai": "นักแสดงขอให้มีกฎเกี่ยวกับ AI",
+          "pronounceTip": "เชื่อมเสียงคำว่า asked กับ for เป็น ask-for เบาๆ"
         },
         {
-          "sentence": "This change will reshape college sports completely.",
-          "thai": "ความเปลี่ยนแปลงนี้จะปรับเปลี่ยนกีฬามหาวิทยาลัยไปโดยสิ้นเชิง",
-          "pronounceTip": "คำว่า reshape เน้นเสียงหนักที่พยางค์หลัง และออกเสียง P ท้ายคำ"
+          "sentence": "A new poll shows public fear.",
+          "thai": "ผลสำรวจใหม่แสดงให้เห็นความกลัวของสาธารณชน",
+          "pronounceTip": "ออกเสียงตัว p ใน poll ให้มีลมพ่นออกมาเล็กน้อย"
         }
       ]
     }
