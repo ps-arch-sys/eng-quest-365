@@ -1,11 +1,11 @@
 import { LEVEL_PLANS, THAI_MONTHS, WELCOME_KEY } from "./config.js";
 import {
-  dom, state, escapeHtml, getLocalDateKey, formatThaiDate, calculateStreak,
+  dom, state, sfx, escapeHtml, getLocalDateKey, formatThaiDate, calculateStreak,
   getSRSStats, getAllArenaLessons, getAllVocabWords, findArenaLessonById,
-  saveProgress, clearSavedSession, navigate, render
+  getBadges, shareStatsWithFriends, saveProgress, clearSavedSession, navigate, render
 } from "./core.js";
 import { startNextFoundation } from "./mode-foundation.js";
-import { startNextVocabSet, startVocabGame } from "./mode-vocab.js";
+import { startNextVocabSet, startVocabGame, startVocabBlitz } from "./mode-vocab.js";
 import { startArenaLesson, startSurpriseArena } from "./mode-arena.js";
 import { startSRSSession, resumeSavedSession } from "./mode-extras.js";
 
@@ -45,6 +45,43 @@ function buildDayDetailHtml() {
   return `<div class="day-detail"><div class="day-detail-head"><span class="day-detail-title">📌 ${formatThaiDate(key)} ${isToday ? "(วันนี้)" : ""}</span><span class="badge">${totalCount > 0 ? `ฝึกแล้ว ${totalCount} รอบ` : "ยังไม่ฝึก"}</span></div>${body}</div>`;
 }
 
+function paintCalendarContainer() {
+  const wrap = document.getElementById("calContainer");
+  const toggleArrow = document.getElementById("calToggleArrow");
+  if (!wrap) return;
+  if (toggleArrow) toggleArrow.textContent = state.calendarOpen ? "ซ่อน ▲" : "ดูปฏิทิน ▼";
+  if (!state.calendarOpen) { wrap.innerHTML = ""; return; }
+
+  const monthLabel = `${THAI_MONTHS[state.calendarMonth]} ${state.calendarYear + 543}`;
+  wrap.innerHTML = `
+    <div class="calendar-box" style="margin-top:12px;">
+      <div class="cal-nav">
+        <div class="cal-nav-left">
+          <button type="button" class="cal-nav-btn" id="btnPrevMonth">‹</button>
+          <span class="cal-month-title">${monthLabel}</span>
+          <button type="button" class="cal-nav-btn" id="btnNextMonth">›</button>
+        </div>
+        <button type="button" class="cal-nav-btn" id="btnJumpToday">วันนี้</button>
+      </div>
+      <div class="cal-weekdays"><span>อา.</span><span>จ.</span><span>อ.</span><span>พ.</span><span>พฤ.</span><span>ศ.</span><span>ส.</span></div>
+      <div class="cal-grid">${buildCalendarHtml()}</div>
+      <div class="cal-legend">
+        <span class="legend-item"><span class="legend-dot"></span>ยังไม่ฝึก</span>
+        <span class="legend-item"><span class="legend-dot lvl-1"></span>1</span>
+        <span class="legend-item"><span class="legend-dot lvl-2"></span>2</span>
+        <span class="legend-item"><span class="legend-dot lvl-3"></span>3+</span>
+        <span class="legend-item"><span class="legend-dot frozen"></span>Freeze</span>
+      </div>
+      ${buildDayDetailHtml()}
+    </div>`;
+
+  document.getElementById("btnPrevMonth").onclick = () => { if (--state.calendarMonth < 0) { state.calendarMonth = 11; state.calendarYear--; } paintCalendarContainer(); };
+  document.getElementById("btnNextMonth").onclick = () => { if (++state.calendarMonth > 11) { state.calendarMonth = 0; state.calendarYear++; } paintCalendarContainer(); };
+  document.getElementById("btnJumpToday").onclick = () => { const n = new Date(); state.calendarYear = n.getFullYear(); state.calendarMonth = n.getMonth(); state.selectedDateKey = getLocalDateKey(n); paintCalendarContainer(); };
+  wrap.querySelectorAll(".cal-day").forEach((b) => { b.onclick = () => { state.selectedDateKey = b.dataset.date; paintCalendarContainer(); }; });
+  wrap.querySelectorAll("[data-replay-id]").forEach((b) => { b.onclick = () => startArenaLesson(b.dataset.replayId); });
+}
+
 function runMissionAction(action) {
   const lvl = state.progress.userLevel;
   if (action === "srs") return startSRSSession(true);
@@ -53,6 +90,7 @@ function runMissionAction(action) {
   if (action === "vocabGameEar") return startVocabGame("ear");
   if (action === "vocabGameRecall") return startVocabGame("recall");
   if (action === "vocabGameWeak") return startVocabGame("weak");
+  if (action === "vocabBlitz") return startVocabBlitz();
   if (action === "arenaLife") { state.activeCategory = "life"; return navigate("arenaHub"); }
   if (action === "arenaMediaOrDaily") { state.activeCategory = "daily"; return navigate("arenaHub"); }
   return navigate("arenaHub");
@@ -63,14 +101,12 @@ export function renderHome() {
   const todayKey = getLocalDateKey();
   const todayCount = state.progress.history[todayKey] || 0;
   const totalGreenDays = Object.values(state.progress.history).filter((c) => c > 0).length;
-  const monthLabel = `${THAI_MONTHS[state.calendarMonth]} ${state.calendarYear + 543}`;
 
   const lvl = state.progress.userLevel || "A2";
   const plan = LEVEL_PLANS[lvl] || LEVEL_PLANS.A2;
   const doneToday = state.progress.dailyMissions[todayKey] || {};
   const srs = getSRSStats();
 
-  // สร้างรายการภารกิจวันนี้ (ถ้ามี SRS ถึงกำหนด ให้ขึ้นเป็นข้อแรกอัตโนมัติ)
   const missions = [];
   if (srs.due.length > 0) {
     missions.push({ key: "srs", icon: "🧠", title: `ทบทวนคำติดขัดที่ถึงกำหนด (${srs.due.length} ข้อ)`, sub: "วอร์มสมอง 1 นาที ก่อนเรียนเรื่องใหม่ (+5 ⭐/ข้อ)", action: "srs", done: !!doneToday.srs });
@@ -81,6 +117,8 @@ export function renderHome() {
   const totalWords = getAllVocabWords().length;
   const activeWordCount = Object.values(state.progress.masteredWords).filter((w) => (w.hits || 0) >= 1).length;
   const doneFoundCount = Object.keys(state.progress.completedFoundations).length;
+  const badges = getBadges();
+  const unlockedBadges = badges.filter((b) => b.unlocked).length;
 
   const welcomeHtml = !state.welcomeDismissed && totalGreenDays === 0 ? `
     <section class="welcome-card">
@@ -133,30 +171,9 @@ export function renderHome() {
 
       <button type="button" class="cal-toggle-btn" id="btnToggleCalendar">
         <span>${todayCount > 0 ? `✅ วันนี้เช็กอินแล้ว (${todayCount} รอบ)` : "⏳ วันนี้ยังไม่ได้เช็กอิน"} • 📅 ปฏิทิน (${totalGreenDays} วัน)</span>
-        <span>${state.calendarOpen ? "ซ่อน ▲" : "ดูปฏิทิน ▼"}</span>
+        <span id="calToggleArrow">${state.calendarOpen ? "ซ่อน ▲" : "ดูปฏิทิน ▼"}</span>
       </button>
-
-      ${state.calendarOpen ? `
-        <div class="calendar-box" style="margin-top:12px;">
-          <div class="cal-nav">
-            <div class="cal-nav-left">
-              <button type="button" class="cal-nav-btn" id="btnPrevMonth">‹</button>
-              <span class="cal-month-title">${monthLabel}</span>
-              <button type="button" class="cal-nav-btn" id="btnNextMonth">›</button>
-            </div>
-            <button type="button" class="cal-nav-btn" id="btnJumpToday">วันนี้</button>
-          </div>
-          <div class="cal-weekdays"><span>อา.</span><span>จ.</span><span>อ.</span><span>พ.</span><span>พฤ.</span><span>ศ.</span><span>ส.</span></div>
-          <div class="cal-grid">${buildCalendarHtml()}</div>
-          <div class="cal-legend">
-            <span class="legend-item"><span class="legend-dot"></span>ยังไม่ฝึก</span>
-            <span class="legend-item"><span class="legend-dot lvl-1"></span>1</span>
-            <span class="legend-item"><span class="legend-dot lvl-2"></span>2</span>
-            <span class="legend-item"><span class="legend-dot lvl-3"></span>3+</span>
-            <span class="legend-item"><span class="legend-dot frozen"></span>Freeze</span>
-          </div>
-          ${buildDayDetailHtml()}
-        </div>` : ""}
+      <div id="calContainer"></div>
     </section>
 
     <section class="guide-card">
@@ -206,11 +223,11 @@ export function renderHome() {
           <div class="lesson-icon" style="background:var(--warning-soft);">🗂️</div>
           <div>
             <div class="badge-row">
-              <span class="badge warn-tag">ขั้นที่ 2 • คลังคำ & เกมทายศัพท์</span>
+              <span class="badge warn-tag">ขั้นที่ 2 • ศัพท์ + Speed Blitz 60 วิ</span>
               <span class="badge">คล่องแล้ว ${activeWordCount}/${totalWords} คำ</span>
             </div>
             <div class="lesson-title">ศัพท์จำเป็น & เกมทายคำ</div>
-            <div class="lesson-sub">จำยกก้อน + เกมทายจากเสียง + เกมเห็นไทยนึกอังกฤษ</div>
+            <div class="lesson-sub">จำยกก้อน + Speed Blitz 60 วิ + ทายเสียง + นึกอังกฤษ</div>
           </div>
         </div>
         <span>▶</span>
@@ -232,6 +249,16 @@ export function renderHome() {
       </div>
     </section>
 
+    <section class="badges-card">
+      <div class="badges-head">
+        <strong style="font-size:0.94rem;">🏅 ป้ายความสำเร็จ (${unlockedBadges}/${badges.length})</strong>
+        <button type="button" class="btn-mini" id="btnShareStats">📤 แชร์สถิติอวดเพื่อน</button>
+      </div>
+      <div class="badges-row">
+        ${badges.map((b) => `<span class="badge-chip ${b.unlocked ? "" : "locked"}" title="${escapeHtml(b.desc)}">${b.icon} ${escapeHtml(b.label)}</span>`).join("")}
+      </div>
+    </section>
+
     <section class="srs-card">
       <div class="srs-head">
         <span class="srs-title">🧠 คลังทบทวนคำติดขัด (Leitner SRS)</span>
@@ -248,6 +275,8 @@ export function renderHome() {
     <button class="surprise-btn" id="btnSurprise">🎲 Surprise Me — สุ่มด่านสนามฝึกจริงทันที</button>
   `;
 
+  paintCalendarContainer();
+
   const btnW = document.getElementById("btnDismissWelcome");
   if (btnW) btnW.onclick = () => { state.welcomeDismissed = true; localStorage.setItem(WELCOME_KEY, "1"); render(); };
   const btnRes = document.getElementById("btnResumeSession");
@@ -257,18 +286,11 @@ export function renderHome() {
 
   document.getElementById("statOpenShop").onclick = () => navigate("shop");
   document.getElementById("statOpenVocab").onclick = () => navigate("vocabHub");
-  document.getElementById("btnToggleCalendar").onclick = () => { state.calendarOpen = !state.calendarOpen; render(); };
-
-  if (state.calendarOpen) {
-    document.getElementById("btnPrevMonth").onclick = () => { if (--state.calendarMonth < 0) { state.calendarMonth = 11; state.calendarYear--; } render(); };
-    document.getElementById("btnNextMonth").onclick = () => { if (++state.calendarMonth > 11) { state.calendarMonth = 0; state.calendarYear++; } render(); };
-    document.getElementById("btnJumpToday").onclick = () => { const n = new Date(); state.calendarYear = n.getFullYear(); state.calendarMonth = n.getMonth(); state.selectedDateKey = getLocalDateKey(n); render(); };
-    document.querySelectorAll(".cal-day").forEach((b) => { b.onclick = () => { state.selectedDateKey = b.dataset.date; render(); }; });
-    document.querySelectorAll("[data-replay-id]").forEach((b) => { b.onclick = () => startArenaLesson(b.dataset.replayId); });
-  }
+  document.getElementById("btnToggleCalendar").onclick = () => { state.calendarOpen = !state.calendarOpen; sfx.pop(); paintCalendarContainer(); };
+  document.getElementById("btnShareStats").onclick = shareStatsWithFriends;
 
   document.querySelectorAll("[data-set-level]").forEach((b) => {
-    b.onclick = () => { state.progress.userLevel = b.dataset.setLevel; saveProgress(); render(); };
+    b.onclick = () => { state.progress.userLevel = b.dataset.setLevel; sfx.pop(); saveProgress(); render(); };
   });
   document.querySelectorAll("[data-mission-action]").forEach((el) => {
     el.onclick = () => runMissionAction(el.dataset.missionAction);
