@@ -1,7 +1,8 @@
 import {
-  dom, state, escapeHtml, formatThaiStress, shuffleArray, normalizeToken,
+  dom, state, sfx, escapeHtml, formatThaiStress, shuffleArray, normalizeToken,
   speakText, stopAudioAndMic, startMicRecognition, playWordNativeThenExample,
-  getAllVocabWords, recordActivityCompletion, saveProgress, navigate, render
+  preloadWordsAudio, registerCleanup, getAllVocabWords, recordActivityCompletion,
+  saveProgress, showToast, navigate, render
 } from "./core.js";
 
 export const STARTER_VOCAB_SETS = [
@@ -47,6 +48,13 @@ export const STARTER_VOCAB_SETS = [
   }
 ];
 
+// --- Timer Cleanup for Speed Blitz ---
+let blitzTimerId = null;
+function stopBlitzTimer() {
+  if (blitzTimerId) { clearInterval(blitzTimerId); blitzTimerId = null; }
+}
+registerCleanup(stopBlitzTimer);
+
 function recordWordOutcome(wordStr, hit) {
   const k = wordStr.toLowerCase();
   const prev = state.progress.masteredWords[k] || { hits: 0, misses: 0, lastSeen: "" };
@@ -62,7 +70,7 @@ export function startVocabSet(setId) {
   const set = state.vocabSets.find((s) => s.id === setId);
   if (!set) return;
   stopAudioAndMic();
-  state.vocab = { set, step: "cards", idx: 0, earScore: 0, pullScore: 0, answered: false, clean: true, options: [], showHint: false, lastFeedback: null, inputVal: "" };
+  state.vocab = { set, step: "cards", idx: 0, earScore: 0, pullScore: 0, answered: false, clean: true, options: [], showHint: false, lastFeedback: null };
   navigate("vocabStudy");
 }
 
@@ -79,6 +87,11 @@ function buildEarOptions(targetWord, allPool) {
   return shuffleArray([targetWord.meaning, ...others]);
 }
 
+function buildEngOptions(targetWord, allPool) {
+  const others = shuffleArray(allPool.filter((w) => w.word.toLowerCase() !== targetWord.word.toLowerCase())).slice(0, 3).map((w) => w.word);
+  return shuffleArray([targetWord.word, ...others]);
+}
+
 export function startVocabGame(mode = "ear") {
   const all = getAllVocabWords();
   if (all.length < 4) return navigate("vocabHub");
@@ -92,14 +105,216 @@ export function startVocabGame(mode = "ear") {
   }
   const queue = shuffleArray(pool).slice(0, Math.min(8, pool.length));
   stopAudioAndMic();
+  preloadWordsAudio(queue.map((w) => w.word));
   state.vocabGame = {
-    mode, // ear | recall | weak
-    queue, idx: 0, score: 0, combo: 0, maxCombo: 0,
+    mode, queue, idx: 0, score: 0, combo: 0, maxCombo: 0,
     answered: false, clean: true, showHint: false, feedback: null,
     options: buildEarOptions(queue[0], all),
   };
   navigate("vocabGame");
   if (mode === "ear" || mode === "weak") speakText(queue[0].word);
+}
+
+// --- NEW: Speed Blitz 60 Seconds ---
+function pickNextBlitzQuestion(b) {
+  const all = b.allWords;
+  let next = all[Math.floor(Math.random() * all.length)];
+  if (all.length > 2 && b.current && next.word === b.current.word) {
+    next = all[(all.indexOf(next) + 1) % all.length];
+  }
+  const dir = Math.random() < 0.55 ? "en2th" : "th2en";
+  b.current = next;
+  b.dir = dir;
+  b.options = dir === "en2th" ? buildEarOptions(next, all) : buildEngOptions(next, all);
+  b.answer = dir === "en2th" ? next.meaning : next.word;
+  b.locked = false;
+}
+
+export function startVocabBlitz() {
+  const all = getAllVocabWords();
+  if (all.length < 4) return navigate("vocabHub");
+  stopBlitzTimer();
+  stopAudioAndMic();
+  const b = {
+    allWords: all,
+    timeLeft: 60.0,
+    maxTime: 60.0,
+    score: 0,
+    correctCount: 0,
+    combo: 0,
+    maxCombo: 0,
+    lastTickSec: 11,
+    finished: false,
+    bonusText: "",
+    current: null,
+    dir: "en2th",
+    options: [],
+    answer: "",
+    locked: false,
+  };
+  pickNextBlitzQuestion(b);
+  state.vocabBlitz = b;
+  navigate("vocabBlitz");
+
+  let lastTs = performance.now();
+  blitzTimerId = setInterval(() => {
+    if (!state.vocabBlitz || state.stage !== "vocabBlitz" || state.vocabBlitz.finished) {
+      stopBlitzTimer();
+      return;
+    }
+    const now = performance.now();
+    const dt = (now - lastTs) / 1000;
+    lastTs = now;
+    b.timeLeft = Math.max(0, b.timeLeft - dt);
+
+    const ceilSec = Math.ceil(b.timeLeft);
+    if (ceilSec <= 10 && ceilSec > 0 && ceilSec < b.lastTickSec) {
+      b.lastTickSec = ceilSec;
+      sfx.tick();
+    }
+
+    // อัปเดตเฉพาะแถบเวลา (ไม่วาดหน้าใหม่ทั้งหน้า ลื่น 60fps)
+    const tEl = document.getElementById("blitzTimeText");
+    const barEl = document.getElementById("blitzBarFill");
+    if (tEl) {
+      tEl.textContent = `⏱️ ${b.timeLeft.toFixed(1)}s`;
+      tEl.classList.toggle("urgent", b.timeLeft <= 10);
+    }
+    if (barEl) {
+      barEl.style.width = `${Math.min(100, (b.timeLeft / b.maxTime) * 100)}%`;
+      barEl.classList.toggle("urgent", b.timeLeft <= 10);
+    }
+
+    if (b.timeLeft <= 0) {
+      finishVocabBlitz();
+    }
+  }, 100);
+}
+
+function finishVocabBlitz() {
+  stopBlitzTimer();
+  const b = state.vocabBlitz;
+  if (!b || b.finished) return;
+  b.finished = true;
+
+  const isNewRecord = b.score > (state.progress.blitzHighScore || 0);
+  if (isNewRecord) state.progress.blitzHighScore = b.score;
+  if (b.correctCount > (state.progress.blitzBestCorrect || 0)) {
+    state.progress.blitzBestCorrect = b.correctCount;
+  }
+
+  const basePts = 15 + Math.min(20, Math.floor(b.correctCount / 2));
+  const earned = recordActivityCompletion({
+    id: "game-blitz",
+    root: "⚡ Speed Blitz 60 วิ",
+    rootMeaning: `${b.score} คะแนน (${b.correctCount} คำ)`,
+    icon: "⚡",
+    listenScore: b.correctCount,
+    listenTotal: Math.max(1, b.correctCount),
+    avgSpeak: Math.min(100, b.correctCount * 8),
+    basePoints: basePts,
+    missionKey: "vocabGame",
+  });
+
+  state.summaryData = {
+    title: isNewRecord ? `🏆 สถิติใหม่ Speed Blitz: ${b.score} คะแนน!` : `⚡ จบรอบ Speed Blitz: ${b.score} คะแนน`,
+    earned,
+    stat2: `${b.correctCount} คำ`,
+    stat2Label: "ตอบถูกใน 60 วิ",
+    stat3: `×${b.maxCombo}`,
+    stat3Label: `Combo สูงสุด (สถิติ: ${state.progress.blitzHighScore})`,
+    backStage: "vocabHub",
+  };
+  navigate("summary");
+}
+
+function paintBlitzQuestionOnly() {
+  const b = state.vocabBlitz;
+  const area = document.getElementById("blitzQuestionArea");
+  const scoreEl = document.getElementById("blitzScoreVal");
+  const comboEl = document.getElementById("blitzComboVal");
+  if (!b || !area) return;
+
+  if (scoreEl) scoreEl.textContent = `⭐ ${b.score}`;
+  if (comboEl) comboEl.innerHTML = `🔥 ×${b.combo}${b.bonusText ? `<span class="blitz-bonus-pop">${b.bonusText}</span>` : ""}`;
+
+  const w = b.current;
+  const isEn2Th = b.dir === "en2th";
+  area.innerHTML = `
+    <div class="blitz-card">
+      <div class="blitz-sub">${isEn2Th ? "คำนี้แปลว่าอะไร? (รีบแตะให้ไว!)" : "ภาษาอังกฤษคือคำว่าอะไร?"}</div>
+      <div class="blitz-prompt">${escapeHtml(isEn2Th ? w.word : w.meaning)}</div>
+      <div class="blitz-sub">${isEn2Th ? `${escapeHtml(w.pos)} • ${escapeHtml(w.chunk)}` : `บริบท: ${escapeHtml(w.blankSent)}`}</div>
+      ${isEn2Th ? `<button type="button" class="btn-mini" id="btnBlitzSpeak" style="margin-top:8px;">🔊 ฟังเสียง</button>` : ""}
+    </div>
+    <div class="options-grid" style="grid-template-columns:${isEn2Th ? "1fr" : "1fr 1fr"};">
+      ${b.options.map((opt) => `<button type="button" class="btn btn-option" data-blopt="${escapeHtml(opt)}">${escapeHtml(opt)}</button>`).join("")}
+    </div>
+  `;
+
+  const sp = document.getElementById("btnBlitzSpeak");
+  if (sp) sp.onclick = () => speakText(w.word, 1.05);
+
+  area.querySelectorAll("[data-blopt]").forEach((btn) => {
+    btn.onclick = () => {
+      if (b.locked || b.finished) return;
+      if (btn.dataset.blopt === b.answer) {
+        b.locked = true;
+        b.correctCount++;
+        b.combo++;
+        b.maxCombo = Math.max(b.maxCombo, b.combo);
+        b.score += 10 + Math.min(b.combo, 5) * 2;
+        btn.classList.add("correct");
+        recordWordOutcome(w.word, true);
+
+        if (b.combo > 0 && b.combo % 5 === 0) {
+          b.timeLeft = Math.min(b.maxTime, b.timeLeft + 3);
+          b.bonusText = "+3s!";
+          sfx.bonus();
+        } else {
+          b.bonusText = "";
+          sfx.correct(b.combo);
+        }
+
+        if (scoreEl) scoreEl.textContent = `⭐ ${b.score}`;
+        if (comboEl) comboEl.innerHTML = `🔥 ×${b.combo}${b.bonusText ? `<span class="blitz-bonus-pop">${b.bonusText}</span>` : ""}`;
+
+        setTimeout(() => {
+          if (!state.vocabBlitz || state.vocabBlitz.finished || state.stage !== "vocabBlitz") return;
+          pickNextBlitzQuestion(b);
+          paintBlitzQuestionOnly();
+        }, 220);
+      } else {
+        b.combo = 0;
+        b.bonusText = "";
+        btn.classList.add("wrong", "shake");
+        btn.disabled = true;
+        sfx.wrong();
+        recordWordOutcome(w.word, false);
+        if (comboEl) comboEl.innerHTML = `🔥 ×0`;
+      }
+    };
+  });
+}
+
+export function renderVocabBlitz() {
+  const b = state.vocabBlitz;
+  if (!b) return navigate("vocabHub");
+  dom.appEl.innerHTML = `
+    <div class="card">
+      <div class="blitz-top">
+        <button type="button" class="pill-btn" id="btnExitBlitz">✕ ออก</button>
+        <span class="blitz-timer-pill" id="blitzTimeText">⏱️ ${b.timeLeft.toFixed(1)}s</span>
+        <span class="combo-badge" id="blitzComboVal">🔥 ×${b.combo}</span>
+        <span class="badge done-tag" id="blitzScoreVal">⭐ ${b.score}</span>
+      </div>
+      <div class="blitz-bar-wrap"><div class="blitz-bar-fill" id="blitzBarFill" style="width:${(b.timeLeft / b.maxTime) * 100}%"></div></div>
+      <div id="blitzQuestionArea"></div>
+      <p style="text-align:center;font-size:0.78rem;color:var(--muted);margin-top:12px;">💡 ตอบถูกติดกันทุก 5 ข้อ รับโบนัสเวลาเพิ่ม +3 วินาที • สถิติสูงสุดของคุณ: <strong>${state.progress.blitzHighScore || 0}</strong></p>
+    </div>
+  `;
+  document.getElementById("btnExitBlitz").onclick = () => { stopBlitzTimer(); navigate("vocabHub"); };
+  paintBlitzQuestionOnly();
 }
 
 export function renderVocabHub() {
@@ -116,11 +331,16 @@ export function renderVocabHub() {
     <section class="shop-section">
       <h3>📊 คลังศัพท์ที่ใช้ได้จริง (Active Vocabulary)</h3>
       <div class="vocab-progress-bar"><div class="vocab-progress-fill" style="width:${pct}%"></div></div>
-      <p class="shop-desc" style="margin-bottom:0;">คล่องแล้ว <strong>${activeCount} จาก ${allWords.length} คำ</strong> (${pct}%) — ระบบจะทยอยเพิ่มชุดศัพท์จำเป็นใหม่ๆ ให้เรื่อยๆ ครับ</p>
+      <p class="shop-desc" style="margin-bottom:0;">คล่องแล้ว <strong>${activeCount} จาก ${allWords.length} คำ</strong> (${pct}%) • สถิติ Speed Blitz สูงสุด: <strong>${state.progress.blitzHighScore || 0} คะแนน</strong></p>
     </section>
 
-    <div class="section-title">🎮 เกมทายคำ & ทบทวนศัพท์จำเป็น (+15 ⭐/รอบ)</div>
+    <div class="section-title">🎮 เกมทายคำ & ฝึกความไว (มีเสียงเอฟเฟกต์ + เก็บ Combo)</div>
     <section class="game-grid">
+      <button type="button" class="game-tile blitz-tile" id="playGameBlitz">
+        <div class="game-tile-icon">⚡</div>
+        <div class="game-tile-title">Speed Blitz 60 วิ</div>
+        <div class="game-tile-sub">แข่งความไวดึงศัพท์ใน 1 นาที (5 Combo = +3วิ)</div>
+      </button>
       <button type="button" class="game-tile" id="playGameEar">
         <div class="game-tile-icon">🎧</div>
         <div class="game-tile-title">ทายศัพท์จากเสียง</div>
@@ -138,7 +358,7 @@ export function renderVocabHub() {
       </button>
     </section>
 
-    <div class="section-title">📚 เรียนชุดศัพท์จำเป็น (ทีละ 5 คำ • จำยกก้อน)</div>
+    <div class="section-title">📚 เรียนชุดศัพท์จำเป็น (${state.vocabSets.length} ชุด • จำยกก้อน)</div>
     <section class="lesson-grid">
       ${state.vocabSets.map((s) => {
         const done = state.progress.completedVocabSets[s.id] || 0;
@@ -162,6 +382,7 @@ export function renderVocabHub() {
   `;
 
   document.getElementById("btnBackHome").onclick = () => navigate("home");
+  document.getElementById("playGameBlitz").onclick = startVocabBlitz;
   document.getElementById("playGameEar").onclick = () => startVocabGame("ear");
   document.getElementById("playGameRecall").onclick = () => startVocabGame("recall");
   document.getElementById("playGameWeak").onclick = () => startVocabGame("weak");
@@ -173,7 +394,6 @@ export function renderVocabStudy() {
   if (!v) return navigate("vocabHub");
   const s = v.set;
 
-  // STEP 1: CHUNK CARDS
   if (v.step === "cards") {
     dom.appEl.innerHTML = `
       <div class="card">
@@ -187,7 +407,7 @@ export function renderVocabStudy() {
           <h2>${escapeHtml(s.title)}</h2>
           <p>${escapeHtml(s.titleTh)}</p>
         </div>
-        <p style="font-size:0.86rem;color:var(--muted);margin-bottom:10px;">แตะการ์ดเพื่อฟังเสียงอ่าน และจำคู่ <strong>ก้อนวลีที่ใช้จริง</strong> ด้านล่างครับ:</p>
+        <p style="font-size:0.86rem;color:var(--muted);margin-bottom:10px;">แตะการ์ดเพื่อฟังเสียงอ่าน (ระบบโหลดเสียงล่วงหน้าให้แล้ว) และจำคู่ <strong>ก้อนวลีที่ใช้จริง</strong> ครับ:</p>
         <div class="family-list">
           ${s.words.map((w, i) => `
             <div class="word-item" data-vw="${i}">
@@ -214,15 +434,14 @@ export function renderVocabStudy() {
       el.onclick = () => { const w = s.words[Number(el.dataset.vw)]; playWordNativeThenExample(w.word, w.example); };
     });
     document.getElementById("btnVcGoEar").onclick = () => {
+      sfx.pop();
       v.step = "ear"; v.idx = 0; v.answered = false; v.clean = true; v.earScore = 0;
       v.options = buildEarOptions(s.words[0], getAllVocabWords());
-      render();
-      speakText(s.words[0].word);
+      render(); speakText(s.words[0].word);
     };
     return;
   }
 
-  // STEP 2: SPEED EAR CHECK
   if (v.step === "ear") {
     const w = s.words[v.idx];
     dom.appEl.innerHTML = `
@@ -255,10 +474,11 @@ export function renderVocabStudy() {
       btn.onclick = () => {
         if (btn.dataset.veopt === w.meaning) {
           v.answered = true; if (v.clean) v.earScore++;
+          sfx.correct(v.earScore);
           speakText(w.example); render();
         } else {
-          v.clean = false; btn.classList.add("wrong"); btn.disabled = true;
-          recordWordOutcome(w.word, false);
+          v.clean = false; btn.classList.add("wrong", "shake"); btn.disabled = true;
+          sfx.wrong(); recordWordOutcome(w.word, false);
           document.getElementById("veFb").innerHTML = `<div class="feedback err">ยังไม่ตรง ลองกดฟังในประโยคเพื่อเดาจากบริบทครับ</div>`;
         }
       };
@@ -276,7 +496,6 @@ export function renderVocabStudy() {
     return;
   }
 
-  // STEP 3: ACTIVE PULL (THAI -> ENGLISH VIA MIC OR TYPING)
   const w = s.words[v.idx];
   const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
   const maskedHint = w.word[0] + "_".repeat(Math.max(1, w.word.length - 1)) + ` (${w.word.length} ตัวอักษร)`;
@@ -318,12 +537,12 @@ export function renderVocabStudy() {
     if (clean === target || (clean.includes(target) && target.length >= 3)) {
       v.answered = true;
       if (v.clean) { v.pullScore++; recordWordOutcome(w.word, true); }
+      sfx.correct(v.pullScore);
       v.lastFeedback = { type: "ok", html: `<strong>ถูกต้อง! (${escapeHtml(w.word)})</strong> — "${escapeHtml(w.example)}"` };
       speakText(w.example);
       render();
     } else {
-      v.clean = false;
-      recordWordOutcome(w.word, false);
+      v.clean = false; sfx.wrong(); recordWordOutcome(w.word, false);
       v.lastFeedback = { type: "err", html: `ยังไม่ตรง ("${escapeHtml(raw)}") ลองอีกครั้งหรือกดขอคำใบ้ครับ` };
       render();
     }
@@ -346,7 +565,7 @@ export function renderVocabStudy() {
   if (btnH) btnH.onclick = () => { v.showHint = true; render(); };
   const btnRev = document.getElementById("btnPullReveal");
   if (btnRev) btnRev.onclick = () => {
-    v.clean = false; v.answered = true; recordWordOutcome(w.word, false);
+    v.clean = false; v.answered = true; sfx.wrong(); recordWordOutcome(w.word, false);
     v.lastFeedback = { type: "info", html: `เฉลยคือ <strong>${escapeHtml(w.word)}</strong> (${escapeHtml(w.chunk)}) — ลองฟังแล้วออกเสียงตามนะครับ` };
     speakText(`${w.word}. ${w.example}`); render();
   };
@@ -380,7 +599,7 @@ export function renderVocabGame() {
     <div class="card">
       <div class="stage-header">
         <button class="pill-btn" id="btnGBack">← ออกเกม</button>
-        <span class="combo-badge">🔥 Combo ×${g.combo}</span>
+        <span class="combo-badge" id="gComboPill">🔥 Combo ×${g.combo}</span>
         <span class="badge">${g.idx + 1}/${g.queue.length}</span>
       </div>
       <div style="text-align:center;font-weight:800;margin-bottom:10px;">${titles[g.mode]}</div>
@@ -412,7 +631,7 @@ export function renderVocabGame() {
         ${!g.answered ? `<div class="hint-row"><button type="button" class="btn-mini" id="btnGHint">💡 ขอคำใบ้</button><button type="button" class="btn-mini" id="btnGSkip">👀 ดูเฉลย</button></div>` : ""}
       `}
 
-      ${g.feedback ? `<div class="feedback ${g.feedback.type}">${g.feedback.html}</div>` : ""}
+      <div id="gFeedbackBox">${g.feedback ? `<div class="feedback ${g.feedback.type}">${g.feedback.html}</div>` : ""}</div>
       <button class="btn btn-primary" id="btnGNext" ${g.answered ? "" : "disabled"}>
         ${g.idx + 1 < g.queue.length ? "ข้อถัดไป →" : "จบเกม สรุปคะแนน 🎉"}
       </button>
@@ -423,6 +642,7 @@ export function renderVocabGame() {
   const handleCorrect = () => {
     g.answered = true;
     if (g.clean) { g.score++; g.combo++; g.maxCombo = Math.max(g.maxCombo, g.combo); recordWordOutcome(w.word, true); }
+    sfx.correct(Math.max(1, g.combo));
     g.feedback = { type: "ok", html: `<strong>แม่นมาก!</strong> ${escapeHtml(w.word)} = ${escapeHtml(w.meaning)} (${escapeHtml(w.chunk)})` };
     speakText(w.example);
     render();
@@ -435,10 +655,11 @@ export function renderVocabGame() {
       btn.onclick = () => {
         if (btn.dataset.gopt === w.meaning) handleCorrect();
         else {
-          g.clean = false; g.combo = 0; btn.classList.add("wrong"); btn.disabled = true;
-          recordWordOutcome(w.word, false);
-          g.feedback = { type: "err", html: `ยังไม่ใช่ ลองฟังอีกรอบครับ` };
-          render();
+          // อัปเดตเฉพาะปุ่มที่กดผิด ไม่รีเฟรชทั้งหน้าให้กระตุก
+          g.clean = false; g.combo = 0; btn.classList.add("wrong", "shake"); btn.disabled = true;
+          sfx.wrong(); recordWordOutcome(w.word, false);
+          const cp = document.getElementById("gComboPill"); if (cp) cp.textContent = "🔥 Combo ×0";
+          const fb = document.getElementById("gFeedbackBox"); if (fb) fb.innerHTML = `<div class="feedback err">ยังไม่ใช่ ลองฟังอีกรอบครับ</div>`;
         }
       };
     });
@@ -446,14 +667,18 @@ export function renderVocabGame() {
     const check = (val) => {
       const c = normalizeToken(val), t = normalizeToken(w.word);
       if (c === t || (c.includes(t) && t.length >= 3)) handleCorrect();
-      else { g.clean = false; g.combo = 0; recordWordOutcome(w.word, false); g.feedback = { type: "err", html: `ยังไม่ตรง ("${escapeHtml(val)}") ลองใหม่หรือขอคำใบ้ครับ` }; render(); }
+      else {
+        g.clean = false; g.combo = 0; sfx.wrong(); recordWordOutcome(w.word, false);
+        g.feedback = { type: "err", html: `ยังไม่ตรง ("${escapeHtml(val)}") ลองใหม่หรือขอคำใบ้ครับ` };
+        render();
+      }
     };
     document.getElementById("gRecallForm").onsubmit = (e) => { e.preventDefault(); const v = document.getElementById("gRecallInput").value.trim(); if (v) check(v); };
     const bMic = document.getElementById("btnGMic");
     if (bMic && SR) bMic.onclick = () => { startMicRecognition({ onResult: check, onError: (e) => { g.feedback = { type: "err", html: `จับเสียงไม่สำเร็จ (${e})` }; render(); }, onEnd: () => render() }); render(); };
     const bH = document.getElementById("btnGHint"); if (bH) bH.onclick = () => { g.showHint = true; render(); };
     const bS = document.getElementById("btnGSkip"); if (bS) bS.onclick = () => {
-      g.clean = false; g.combo = 0; g.answered = true; recordWordOutcome(w.word, false);
+      g.clean = false; g.combo = 0; g.answered = true; sfx.wrong(); recordWordOutcome(w.word, false);
       g.feedback = { type: "info", html: `เฉลย: <strong>${escapeHtml(w.word)}</strong> — "${escapeHtml(w.example)}"` };
       speakText(w.word); render();
     };
