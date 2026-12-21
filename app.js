@@ -3,6 +3,7 @@ const FIREBASE_DB_URL = "https://eng-quest-365-default-rtdb.asia-southeast1.fire
 const appEl = document.getElementById("app");
 const btnHome = document.getElementById("btnHome");
 const btnInstall = document.getElementById("btnInstall");
+const btnShare = document.getElementById("btnShare");
 const btnSync = document.getElementById("btnSync");
 const btnShop = document.getElementById("btnShop");
 const btnSpeed = document.getElementById("btnSpeed");
@@ -17,6 +18,7 @@ const SETTINGS_KEY = "engquest365_settings_v1";
 const SESSION_KEY = "engquest365_active_session_v1";
 const SESSION_META_KEY = "engquest365_session_meta_v1";
 const SYNC_CODE_KEY = "engquest365_sync_code_v1";
+const WELCOME_KEY = "engquest365_welcome_dismissed_v1";
 
 const SPEED_OPTIONS = [0.75, 0.9, 1.0, 1.15];
 const FREEZE_COST = 50;
@@ -54,6 +56,32 @@ function escapeRegex(str) {
 
 function formatThaiStress(str) {
   return escapeHtml(str).replace(/\*([^*]+)\*/g, "<strong>$1</strong>");
+}
+
+function showToast(msg) {
+  const old = document.getElementById("eqToast");
+  if (old) old.remove();
+  const el = document.createElement("div");
+  el.id = "eqToast";
+  el.className = "toast-banner";
+  el.textContent = msg;
+  document.body.appendChild(el);
+  setTimeout(() => {
+    if (el.parentNode) el.remove();
+  }, 2600);
+}
+
+function replaceBlankInSentence(sentence, blankWord, replacementHtml) {
+  const escaped = escapeRegex(blankWord);
+  const wordBoundaryRegex = new RegExp(`\\b${escaped}\\b`, "i");
+  if (wordBoundaryRegex.test(sentence)) {
+    return sentence.replace(wordBoundaryRegex, replacementHtml);
+  }
+  const plainRegex = new RegExp(escaped, "i");
+  if (plainRegex.test(sentence)) {
+    return sentence.replace(plainRegex, replacementHtml);
+  }
+  return `${escapeHtml(sentence)} (${replacementHtml})`;
 }
 
 function normalizeProgress(parsed = {}) {
@@ -129,7 +157,6 @@ function setSessionUpdatedAt(ts) {
   localStorage.setItem(SESSION_META_KEY, String(ts));
 }
 
-// --- Auto-Save & Resume Session ---
 function loadSavedSession() {
   try {
     const raw = localStorage.getItem(SESSION_KEY);
@@ -139,12 +166,28 @@ function loadSavedSession() {
   }
 }
 
+function getLessonCategory(l) {
+  if (l.category) return l.category;
+  if (l.isDaily) return "daily";
+  return "root";
+}
+
 function getAllLessons() {
-  return [...state.dailyLessons, ...state.lessons];
+  return [...state.dailyLessons, ...state.packLessons, ...state.lessons];
 }
 
 function findLessonById(id) {
   return getAllLessons().find((l) => l.id === id);
+}
+
+function isRecentDate(dateStr, maxDays = 3) {
+  if (!dateStr || !dateStr.includes("-")) return false;
+  const [y, m, d] = dateStr.split("-").map(Number);
+  const dt = new Date(y, m - 1, d);
+  const now = new Date();
+  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  const diffDays = (today - dt) / (1000 * 60 * 60 * 24);
+  return diffDays >= 0 && diffDays <= maxDays;
 }
 
 function saveCurrentSession(options = {}) {
@@ -255,7 +298,7 @@ function goHomePreservingProgress() {
   render();
 }
 
-// --- Phase 2.3b: Firebase Realtime Database Cloud Sync ---
+// --- Firebase Realtime Database Cloud Sync ---
 let cloudPushTimer = null;
 
 function getCleanFirebaseUrl() {
@@ -336,13 +379,11 @@ function mergeProgressData(localRaw, remoteRaw) {
   const remoteIsNewer = (remote.updatedAt || 0) >= (local.updatedAt || 0);
   const primary = remoteIsNewer ? remote : local;
 
-  // รวมปฏิทิน (เก็บจำนวนด่านสูงสุดของแต่ละวัน)
   const history = { ...remote.history };
   Object.entries(local.history || {}).forEach(([k, v]) => {
     history[k] = Math.max(history[k] || 0, v || 0);
   });
 
-  // รวมบันทึกด่านรายวัน (กันรายการซ้ำ)
   const dailyLogs = {};
   const allLogDates = new Set([
     ...Object.keys(remote.dailyLogs || {}),
@@ -359,7 +400,6 @@ function mergeProgressData(localRaw, remoteRaw) {
     });
   });
 
-  // รวมประวัติการผ่านด่าน
   const completedLessons = { ...remote.completedLessons };
   Object.entries(local.completedLessons || {}).forEach(([id, info]) => {
     const prev = completedLessons[id] || { count: 0, bestSpeak: 0 };
@@ -369,13 +409,11 @@ function mergeProgressData(localRaw, remoteRaw) {
     };
   });
 
-  // รวมวัน Freeze และธีมที่ปลดล็อก
   const frozenDates = Array.from(new Set([...(remote.frozenDates || []), ...(local.frozenDates || [])]));
   const unlockedThemes = Array.from(
     new Set(["mint", ...(remote.unlockedThemes || []), ...(local.unlockedThemes || [])])
   );
 
-  // รวมคลัง SRS (เลือกตัวที่ทบทวนล่าสุด)
   const srsItems = { ...(remote.srsItems || {}) };
   Object.entries(local.srsItems || {}).forEach(([k, item]) => {
     const existing = srsItems[k];
@@ -539,6 +577,32 @@ async function syncWithCloud(showNotice = false) {
   }
 }
 
+// --- Share App with Friends (Never leaks Sync Code) ---
+async function shareAppWithFriends() {
+  const shareUrl = window.location.origin + window.location.pathname;
+  const shareData = {
+    title: "EngQuest 365 — ฝึกภาษาอังกฤษวันละ 3–5 นาที",
+    text: "มาฝึกฟัง พูด อ่าน ภาษาอังกฤษฟรีวันละนิดกัน! มีข่าว หนัง/เพลง ชีวิตประจำวัน และตรวจออกเสียงผ่านไมค์:",
+    url: shareUrl,
+  };
+
+  if (navigator.share) {
+    try {
+      await navigator.share(shareData);
+      return;
+    } catch (err) {
+      if (err && err.name === "AbortError") return;
+    }
+  }
+
+  try {
+    await navigator.clipboard.writeText(`${shareData.text} ${shareUrl}`);
+    showToast("📋 คัดลอกลิงก์เว็บแล้ว ส่งต่อให้เพื่อนได้เลย!");
+  } catch (_) {
+    showToast(`ลิงก์เว็บ: ${shareUrl}`);
+  }
+}
+
 function getLocalDateKey(date = new Date()) {
   const y = date.getFullYear();
   const m = String(date.getMonth() + 1).padStart(2, "0");
@@ -615,7 +679,8 @@ async function translateEnToTh(text) {
 }
 
 async function fetchDictionaryInfo(word, includeThaiTranslation = false) {
-  const clean = word.toLowerCase().replace(/[^a-z'-]/g, "");
+  const firstToken = String(word || "").trim().split(/\s+/)[0] || "";
+  const clean = firstToken.toLowerCase().replace(/[^a-z'-]/g, "");
   if (!clean) return null;
 
   let info = dictCache[clean];
@@ -700,30 +765,33 @@ async function playWordNativeThenExample(word, exampleText = "", onStatus = null
   stopNativeAudioOnly();
   if ("speechSynthesis" in window) window.speechSynthesis.cancel();
 
-  const info = await fetchDictionaryInfo(word, false);
-  if (info && info.ok && info.audioUrl) {
-    try {
-      const audio = new Audio(info.audioUrl);
-      currentNativeAudio = audio;
-      if (onStatus) onStatus("🎙️ เสียงเจ้าของภาษาแท้");
-      audio.onended = () => {
-        if (currentNativeAudio === audio) currentNativeAudio = null;
-        if (exampleText) speakText(exampleText);
-      };
-      audio.onerror = () => {
-        if (currentNativeAudio === audio) currentNativeAudio = null;
-        if (onStatus) onStatus("🔊 เสียงระบบ");
-        speakText(exampleText ? `${word}. ${exampleText}` : word);
-      };
-      await audio.play();
-      return;
-    } catch (_) {
-      currentNativeAudio = null;
+  const isMultiWord = String(word || "").trim().includes(" ");
+  if (!isMultiWord) {
+    const info = await fetchDictionaryInfo(word, false);
+    if (info && info.ok && info.audioUrl) {
+      try {
+        const audio = new Audio(info.audioUrl);
+        currentNativeAudio = audio;
+        if (onStatus) onStatus("🎙️ เสียงเจ้าของภาษาแท้");
+        audio.onended = () => {
+          if (currentNativeAudio === audio) currentNativeAudio = null;
+          if (exampleText) speakText(exampleText);
+        };
+        audio.onerror = () => {
+          if (currentNativeAudio === audio) currentNativeAudio = null;
+          if (onStatus) onStatus("🔊 เสียงระบบ");
+          speakText(exampleText ? `${word}. ${exampleText}` : word);
+        };
+        await audio.play();
+        return;
+      } catch (_) {
+        currentNativeAudio = null;
+      }
     }
   }
 
   if (onStatus) onStatus("🔊 เสียงระบบ");
-  speakText(exampleText ? `${word}. ${exampleText}` : word, exampleText ? null : 0.7);
+  speakText(exampleText ? `${word}. ${exampleText}` : word, exampleText ? null : 0.75);
 }
 
 function stopNativeAudioOnly() {
@@ -886,10 +954,15 @@ const state = {
   lessons: [],
   dailyLessons: [],
   dailyUpdatedAt: "",
+  packLessons: [],
+  packsUpdatedAt: "",
+  activeCategory: "all", // all | daily | life | media | root
+  welcomeDismissed: localStorage.getItem(WELCOME_KEY) === "1",
+
   progress: loadProgress(),
   savedSession: loadSavedSession(),
   lesson: null,
-  stage: "home", // home | sync | shop | srs | srsSummary | family | listen | speak | summary
+  stage: "home",
   speechRate: savedSettings.speechRate,
   focusVolume: savedSettings.focusVolume,
   focusMode: "off",
@@ -897,7 +970,7 @@ const state = {
 
   // Cloud Sync state
   syncCode: loadSyncCode(),
-  syncStatus: "idle", // idle | syncing | ok | err
+  syncStatus: "idle",
   lastSyncAt: 0,
   syncError: "",
   syncNotice: null,
@@ -1283,17 +1356,19 @@ function initPWA() {
   }
 }
 
-// --- Init (Load lessons.json + daily.json + Cloud Sync) ---
+// --- Init (Load lessons.json + daily.json + packs.json + Cloud Sync) ---
 async function init() {
   applyTheme(state.progress.activeTheme);
   applyAutoStreakFreeze();
   syncTopbarUI();
   initPWA();
 
+  const bust = Date.now();
   try {
-    const [coreRes, dailyRes] = await Promise.all([
+    const [coreRes, dailyRes, packsRes] = await Promise.all([
       fetch("./lessons.json"),
-      fetch(`./daily.json?t=${Date.now()}`).catch(() => null),
+      fetch(`./daily.json?t=${bust}`).catch(() => null),
+      fetch(`./packs.json?t=${bust}`).catch(() => null),
     ]);
 
     if (!coreRes.ok) throw new Error("โหลด lessons.json ไม่สำเร็จ");
@@ -1305,6 +1380,16 @@ async function init() {
         if (Array.isArray(dailyJson.lessons)) {
           state.dailyLessons = dailyJson.lessons;
           state.dailyUpdatedAt = dailyJson.updatedAt || "";
+        }
+      } catch (_) {}
+    }
+
+    if (packsRes && packsRes.ok) {
+      try {
+        const packsJson = await packsRes.json();
+        if (Array.isArray(packsJson.lessons)) {
+          state.packLessons = packsJson.lessons;
+          state.packsUpdatedAt = packsJson.updatedAt || "";
         }
       } catch (_) {}
     }
@@ -1326,7 +1411,6 @@ async function init() {
   }
 }
 
-// Auto-sync เมื่อสลับกลับมาเปิดแอปหรือเมื่อเน็ตกลับมา
 document.addEventListener("visibilitychange", () => {
   if (document.visibilityState === "visible" && isFirebaseConfigured() && state.syncCode) {
     syncWithCloud(false);
@@ -1430,6 +1514,24 @@ function startSpeakStage() {
   render();
 }
 
+// --- Welcome Guide for New Visitors / Friends ---
+function buildWelcomeCardHtml(totalGreenDays) {
+  if (state.welcomeDismissed || totalGreenDays > 0) return "";
+  return `
+    <section class="welcome-card">
+      <div class="welcome-head">
+        <span class="welcome-title">👋 ยินดีต้อนรับสู่ EngQuest 365 (เล่นฟรี มีด่านใหม่เพิ่มทุกเช้า!)</span>
+        <button type="button" class="panel-close" id="btnDismissWelcome" title="ปิดคำแนะนำ">✕</button>
+      </div>
+      <ul class="welcome-list">
+        <li><strong>ฝึกวันละ 3–5 นาที:</strong> จบ 1 ด่านเพื่อเปิดช่องสีเขียวและสะสมแต้มแลกธีมหรือรางวัลให้ตัวเอง</li>
+        <li><strong>เล่นแบบแอปบนมือถือ:</strong> กดจุด 3 จุดของ Chrome → เลือก <em>เพิ่มลงในหน้าจอหลัก</em></li>
+        <li><strong>เล่นข้ามเครื่อง:</strong> กด <strong>☁️ ซิงก์</strong> ด้านบนแล้วกดสุ่มรหัสส่วนตัว (แยกข้อมูลของใครของมัน)</li>
+      </ul>
+    </section>
+  `;
+}
+
 // --- Build Resume Banner HTML ---
 function buildResumeBannerHtml() {
   const s = state.savedSession;
@@ -1453,7 +1555,7 @@ function buildResumeBannerHtml() {
   const lesson = findLessonById(s.lessonId);
   if (!lesson) return "";
 
-  let stageDesc = lesson.isDaily ? "1/3 ศัพท์ข่าวประจำวัน" : "1/3 Word Family";
+  let stageDesc = "1/3 เรียนรู้ศัพท์ & ประโยค";
   if (s.stage === "listen") {
     stageDesc = `2/3 ฟังเติมคำ (ข้อ ${(s.listenIdx || 0) + 1}/${lesson.listenTasks.length})`;
   } else if (s.stage === "speak") {
@@ -1463,7 +1565,7 @@ function buildResumeBannerHtml() {
   return `
     <section class="resume-card">
       <div class="resume-info">
-        <div class="resume-title">⏸️ เล่นค้างไว้: ${lesson.icon} ${escapeHtml(lesson.root)}</div>
+        <div class="resume-title">⏸️ เล่นค้างไว้: ${lesson.icon || "📘"} ${escapeHtml(lesson.root)}</div>
         <div class="resume-sub">อยู่ที่ด่าน <strong>${stageDesc}</strong> — กลับไปทำต่อจากจุดเดิมได้เลย</div>
       </div>
       <div class="resume-actions">
@@ -1648,51 +1750,117 @@ function buildSRSCardHtml() {
   `;
 }
 
-// --- Build Daily News Section ---
-function buildDailySectionHtml(pausedLessonId) {
-  if (!state.dailyLessons.length) {
-    return `
-      <div class="daily-header-row">
-        <div class="section-title">📰 ด่านข่าวอัปเดตประจำวัน (Daily News)</div>
-      </div>
-      <div class="empty-day-note">
-        กำลังรอข้อมูลข่าวประจำวันจาก <code>daily.json</code>
-      </div>
-    `;
-  }
+// --- Render Single Lesson Card with Thumbnail Illustration ---
+function buildLessonCardHtml(l, pausedLessonId) {
+  const cat = getLessonCategory(l);
+  const info = state.progress.completedLessons[l.id];
+  const isPaused = pausedLessonId === l.id;
+  const isNew = cat !== "root" && isRecentDate(l.addedDate || l.publishedDate, 3);
 
-  const updatedLabel = state.dailyUpdatedAt ? `อัปเดต ${formatThaiDate(state.dailyUpdatedAt)}` : "อัปเดตล่าสุด";
+  const cardClassMap = {
+    daily: "daily-card",
+    life: "life-card",
+    media: "media-card",
+    root: "",
+  };
+  const badgeClassMap = {
+    daily: "daily-tag",
+    life: "life-tag",
+    media: "media-tag",
+    root: "",
+  };
+  const badgeTextMap = {
+    daily: `📰 ${l.source || "ข่าวรายวัน"} • ${l.level || "B1"}`,
+    life: `💬 ชีวิตประจำวัน & งาน • ${l.level || "A2-B1"}`,
+    media: `🎬 หนัง & เพลง • ${l.level || "A2-B1"}`,
+    root: `${l.level || "A2"} • Word Family`,
+  };
+
+  const visualHtml = l.imageUrl
+    ? `<img class="lesson-thumb" src="${escapeHtml(l.imageUrl)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none';if(this.nextElementSibling)this.nextElementSibling.style.display='grid';" /><div class="lesson-icon" style="display:none;">${l.icon || "📘"}</div>`
+    : `<div class="lesson-icon">${l.icon || "📘"}</div>`;
+
+  const titleText = cat === "root" ? `${l.root} (${l.rootMeaning})` : l.root;
 
   return `
-    <div class="daily-header-row">
-      <div class="section-title">📰 ด่านข่าวอัปเดตประจำวัน (${state.dailyLessons.length} ด่าน)</div>
-      <span class="badge daily-tag">🕒 ${updatedLabel}</span>
-    </div>
-    <section class="lesson-grid">
-      ${state.dailyLessons
-        .map((l) => {
-          const info = state.progress.completedLessons[l.id];
-          const isPaused = pausedLessonId === l.id;
-          return `
-        <div class="lesson-card daily-card ${isPaused ? "paused" : info ? "completed" : ""}" data-id="${l.id}">
-          <div class="lesson-left">
-            <div class="lesson-icon">${l.icon || "📰"}</div>
-            <div>
-              <div class="badge-row">
-                <span class="badge daily-tag">📰 ${escapeHtml(l.source || "Daily News")} • ${escapeHtml(l.level || "B1")}</span>
-                ${isPaused ? `<span class="badge warn-tag">⏸ เล่นค้างไว้</span>` : ""}
-                ${info ? `<span class="badge done-tag">✓ ผ่านแล้ว ${info.count} ครั้ง</span>` : ""}
-              </div>
-              <div class="lesson-title">${escapeHtml(l.root)}</div>
-              <div class="lesson-sub">${escapeHtml(l.topicTh || l.topic)}</div>
-            </div>
+    <div class="lesson-card ${cardClassMap[cat] || ""} ${isPaused ? "paused" : info ? "completed" : ""}" data-id="${escapeHtml(l.id)}">
+      <div class="lesson-left">
+        ${visualHtml}
+        <div>
+          <div class="badge-row">
+            <span class="badge ${badgeClassMap[cat] || ""}">${escapeHtml(badgeTextMap[cat])}</span>
+            ${isNew ? `<span class="badge new-tag">🆕 ใหม่</span>` : ""}
+            ${isPaused ? `<span class="badge warn-tag">⏸ เล่นค้างไว้</span>` : ""}
+            ${info ? `<span class="badge done-tag">✓ ผ่านแล้ว ${info.count} ครั้ง</span>` : ""}
           </div>
-          <span>▶</span>
+          <div class="lesson-title">${escapeHtml(titleText)}</div>
+          <div class="lesson-sub">${escapeHtml(l.topicTh || l.topic || "")}</div>
         </div>
-      `;
-        })
+      </div>
+      <span>▶</span>
+    </div>
+  `;
+}
+
+// --- Build Category Tabs & Filtered Lesson List ---
+function buildCatalogSectionHtml(pausedLessonId) {
+  const all = getAllLessons();
+  const dailyList = state.dailyLessons;
+  const lifeList = state.packLessons.filter((l) => getLessonCategory(l) === "life");
+  const mediaList = state.packLessons.filter((l) => getLessonCategory(l) === "media");
+  const rootList = state.lessons;
+
+  const tabs = [
+    { id: "all", label: `✨ ทั้งหมด (${all.length})` },
+    { id: "daily", label: `📰 ข่าววันนี้ (${dailyList.length})` },
+    { id: "life", label: `💬 ชีวิต & งาน (${lifeList.length})` },
+    { id: "media", label: `🎬 หนัง & เพลง (${mediaList.length})` },
+    { id: "root", label: `📚 รากศัพท์ (${rootList.length})` },
+  ];
+
+  const tabHtml = `
+    <div class="cat-tabs" role="tablist">
+      ${tabs
+        .map(
+          (t) =>
+            `<button type="button" class="cat-tab ${state.activeCategory === t.id ? "active" : ""}" data-cat="${t.id}">${t.label}</button>`
+        )
         .join("")}
-    </section>
+    </div>
+  `;
+
+  let listToShow = all;
+  let headingText = `คลังบทเรียนทั้งหมด (${all.length} ด่าน)`;
+  let updatedTag = state.dailyUpdatedAt ? `อัปเดต ${formatThaiDate(state.dailyUpdatedAt)}` : "";
+
+  if (state.activeCategory === "daily") {
+    listToShow = dailyList;
+    headingText = `📰 ด่านข่าวอัปเดตประจำวัน (${dailyList.length} ด่าน)`;
+  } else if (state.activeCategory === "life") {
+    listToShow = lifeList;
+    headingText = `💬 ชีวิตประจำวัน & ทำงาน (${lifeList.length} ด่าน — เพิ่มใหม่อัตโนมัติทุกเช้า)`;
+    updatedTag = state.packsUpdatedAt ? `ล่าสุด ${formatThaiDate(state.packsUpdatedAt)}` : "";
+  } else if (state.activeCategory === "media") {
+    listToShow = mediaList;
+    headingText = `🎬 ประโยคเด็ดจากหนัง & เพลง (${mediaList.length} ด่าน — เพิ่มใหม่อัตโนมัติทุกเช้า)`;
+    updatedTag = state.packsUpdatedAt ? `ล่าสุด ${formatThaiDate(state.packsUpdatedAt)}` : "";
+  } else if (state.activeCategory === "root") {
+    listToShow = rootList;
+    headingText = `📚 คลังรากศัพท์ Word Family (${rootList.length} ด่าน)`;
+    updatedTag = "";
+  }
+
+  const bodyHtml = listToShow.length
+    ? `<section class="lesson-grid">${listToShow.map((l) => buildLessonCardHtml(l, pausedLessonId)).join("")}</section>`
+    : `<div class="empty-day-note">ยังไม่มีด่านในหมวดนี้ — ระบบจะสร้างเพิ่มให้อัตโนมัติทุกเช้า 06:00 น. (หรือกด Run workflow ใน GitHub Actions เพื่อสร้างชุดแรกทันที)</div>`;
+
+  return `
+    ${tabHtml}
+    <div class="daily-header-row" style="margin-top:4px;">
+      <div class="section-title">${headingText}</div>
+      ${updatedTag ? `<span class="badge daily-tag">🕒 ${updatedTag}</span>` : ""}
+    </div>
+    ${bodyHtml}
   `;
 }
 
@@ -1710,7 +1878,7 @@ function render() {
   else if (state.stage === "summary") renderSummary();
 }
 
-// --- Phase 2.3b: Cloud Sync View ---
+// --- Cloud Sync View ---
 function renderSync() {
   const configured = isFirebaseConfigured();
   const connected = configured && !!state.syncCode;
@@ -1860,6 +2028,7 @@ function renderHome() {
     state.savedSession && state.savedSession.kind === "lesson" ? state.savedSession.lessonId : null;
 
   appEl.innerHTML = `
+    ${buildWelcomeCardHtml(totalGreenDays)}
     ${buildResumeBannerHtml()}
 
     <section class="dashboard-card">
@@ -1932,35 +2101,17 @@ function renderHome() {
 
     ${buildSRSCardHtml()}
 
-    ${buildDailySectionHtml(pausedLessonId)}
-
-    <div class="section-title">📚 คลังรากศัพท์ Word Family (${state.lessons.length} ด่าน)</div>
-    <section class="lesson-grid">
-      ${state.lessons
-        .map((l) => {
-          const info = state.progress.completedLessons[l.id];
-          const isPaused = pausedLessonId === l.id;
-          return `
-        <div class="lesson-card ${isPaused ? "paused" : info ? "completed" : ""}" data-id="${l.id}">
-          <div class="lesson-left">
-            <div class="lesson-icon">${l.icon}</div>
-            <div>
-              <div class="badge-row">
-                <span class="badge">${l.level} • Word Family</span>
-                ${isPaused ? `<span class="badge warn-tag">⏸ เล่นค้างไว้ (แตะเพื่อทำต่อ)</span>` : ""}
-                ${info ? `<span class="badge done-tag">✓ ผ่านแล้ว ${info.count} ครั้ง</span>` : ""}
-              </div>
-              <div class="lesson-title">${escapeHtml(l.root)} (${escapeHtml(l.rootMeaning)})</div>
-              <div class="lesson-sub">${escapeHtml(l.topicTh)}</div>
-            </div>
-          </div>
-          <span>▶</span>
-        </div>
-      `;
-        })
-        .join("")}
-    </section>
+    ${buildCatalogSectionHtml(pausedLessonId)}
   `;
+
+  const btnDismissWelcome = document.getElementById("btnDismissWelcome");
+  if (btnDismissWelcome) {
+    btnDismissWelcome.onclick = () => {
+      state.welcomeDismissed = true;
+      localStorage.setItem(WELCOME_KEY, "1");
+      render();
+    };
+  }
 
   const btnResume = document.getElementById("btnResumeSession");
   if (btnResume) btnResume.onclick = resumeSavedSession;
@@ -2020,6 +2171,14 @@ function renderHome() {
   if (btnAddMore) btnAddMore.onclick = startSurpriseLesson;
 
   document.getElementById("btnSurprise").onclick = startSurpriseLesson;
+
+  document.querySelectorAll(".cat-tab").forEach((tab) => {
+    tab.onclick = () => {
+      state.activeCategory = tab.dataset.cat;
+      render();
+    };
+  });
+
   document.querySelectorAll(".lesson-card").forEach((card) => {
     card.addEventListener("click", () => openLessonFromList(card.dataset.id));
   });
@@ -2039,10 +2198,9 @@ function renderSRS() {
   const progressText = `ทบทวน ${state.srsIdx + 1}/${state.srsQueue.length} • กล่อง ${liveItem.box}`;
 
   if (item.type === "listen") {
-    const regex = new RegExp(`\\b${escapeRegex(item.blankWord)}\\b`, "i");
     const displaySentence = state.srsAnswered
-      ? item.sentence.replace(regex, `<span class="word-hit">${escapeHtml(item.blankWord)}</span>`)
-      : item.sentence.replace(regex, `<span class="blank-slot">_____</span>`);
+      ? replaceBlankInSentence(item.sentence, item.blankWord, `<span class="word-hit">${escapeHtml(item.blankWord)}</span>`)
+      : replaceBlankInSentence(item.sentence, item.blankWord, `<span class="blank-slot">_____</span>`);
 
     appEl.innerHTML = `
       <div class="card">
@@ -2117,7 +2275,6 @@ function renderSRS() {
     return;
   }
 
-  // SRS Speak Type
   const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
   const hasMissedWord = state.lastWordStatuses && state.lastWordStatuses.some((w) => !w.hit);
   const sentenceDisplay = state.lastWordStatuses
@@ -2625,10 +2782,29 @@ function renderStageHeader(stepNum, label) {
   `;
 }
 
-// --- Stage 1: Word Family OR Daily News Vocab ---
+// --- Stage 1: Word Family / News / Real-Life & Work / Movies & Songs ---
 function renderFamily() {
   const l = state.lesson;
-  const stageLabel = l.isDaily ? "1/3 ศัพท์ข่าวประจำวัน" : "1/3 Word Family";
+  const cat = getLessonCategory(l);
+  const stageLabels = {
+    daily: "1/3 ศัพท์ข่าวประจำวัน",
+    life: "1/3 ชีวิตประจำวัน & งาน",
+    media: "1/3 หนัง & เพลง",
+    root: "1/3 Word Family",
+  };
+  const stageLabel = stageLabels[cat] || "1/3 เรียนรู้ศัพท์";
+
+  const coverHtml = l.imageUrl
+    ? `
+      <figure class="cover-figure">
+        <img class="cover-img" src="${escapeHtml(l.imageUrl)}" alt="${escapeHtml(l.topic || l.root)}" referrerpolicy="no-referrer" onerror="this.parentElement.style.display='none';" />
+        ${l.imageCredit ? `<figcaption class="cover-credit">${escapeHtml(l.imageCredit)}</figcaption>` : ""}
+      </figure>
+    `
+    : "";
+
+  const briefBtnLabel =
+    cat === "daily" ? "🔊 ฟังสรุปข่าวทั้งหมด" : cat === "media" ? "🔊 ฟังฉาก/ประโยคตัวอย่าง" : "🔊 ฟังบทสนทนาตัวอย่าง";
 
   const newsBriefHtml = l.newsSummary
     ? `
@@ -2636,7 +2812,7 @@ function renderFamily() {
         <div class="news-brief-en">${escapeHtml(l.newsSummary)}</div>
         ${l.newsSummaryTh ? `<div class="news-brief-th">🇹🇭 ${escapeHtml(l.newsSummaryTh)}</div>` : ""}
         <div class="news-brief-actions">
-          <button type="button" class="btn-mini" id="btnReadNewsBrief">🔊 ฟังสรุปข่าวทั้งหมด</button>
+          <button type="button" class="btn-mini" id="btnReadNewsBrief">${briefBtnLabel}</button>
           ${
             l.sourceUrl
               ? `<a class="news-source-link" href="${escapeHtml(l.sourceUrl)}" target="_blank" rel="noopener noreferrer">อ่านข่าวต้นฉบับ (${escapeHtml(l.source || "RSS")}) ↗</a>`
@@ -2650,10 +2826,12 @@ function renderFamily() {
   appEl.innerHTML = `
     <div class="card">
       ${renderStageHeader(1, stageLabel)}
+      ${coverHtml}
+
       <div class="root-banner">
         <div class="big-icon">${l.icon || "📘"}</div>
         <h2>${escapeHtml(l.root)}</h2>
-        <p>${escapeHtml(l.isDaily ? l.topicTh : `${l.rootMeaning} — ${l.topicTh}`)}</p>
+        <p>${escapeHtml(cat === "root" ? `${l.rootMeaning} — ${l.topicTh}` : l.topicTh || l.rootMeaning)}</p>
       </div>
 
       ${newsBriefHtml}
@@ -2666,7 +2844,8 @@ function renderFamily() {
         ${l.family
           .map((f, idx) => {
             const expanded = state.expandedDictIdx[idx];
-            const cached = dictCache[f.word.toLowerCase()];
+            const firstToken = String(f.word || "").trim().split(/\s+/)[0].toLowerCase().replace(/[^a-z'-]/g, "");
+            const cached = dictCache[firstToken];
             const statusText = state.audioSourceStatus[idx] || "";
             let dictHtml = "";
 
@@ -2681,7 +2860,7 @@ function renderFamily() {
                     ${
                       cached.extraDef
                         ? `<div class="dict-row">
-                             <div><strong>คำอธิบายเพิ่มเติม:</strong> ${escapeHtml(cached.extraDef)}</div>
+                             <div><strong>คำอธิบายเพิ่มเติม (${escapeHtml(cached.word)}):</strong> ${escapeHtml(cached.extraDef)}</div>
                              ${cached.extraDefTh ? `<div class="dict-th">🇹🇭 แปล: ${escapeHtml(cached.extraDefTh)}</div>` : ""}
                            </div>`
                         : ""
@@ -2797,10 +2976,9 @@ function renderFamily() {
 function renderListen() {
   const l = state.lesson;
   const task = l.listenTasks[state.listenIdx];
-  const regex = new RegExp(`\\b${escapeRegex(task.blankWord)}\\b`, "i");
   const displaySentence = state.listenAnswered
-    ? task.sentence.replace(regex, `<span class="word-hit">${escapeHtml(task.blankWord)}</span>`)
-    : task.sentence.replace(regex, `<span class="blank-slot">_____</span>`);
+    ? replaceBlankInSentence(task.sentence, task.blankWord, `<span class="word-hit">${escapeHtml(task.blankWord)}</span>`)
+    : replaceBlankInSentence(task.sentence, task.blankWord, `<span class="blank-slot">_____</span>`);
 
   appEl.innerHTML = `
     <div class="card">
@@ -3148,6 +3326,10 @@ btnHome.onclick = () => {
     render();
   }
 };
+
+if (btnShare) {
+  btnShare.onclick = shareAppWithFriends;
+}
 
 if (btnSync) {
   btnSync.onclick = () => {
