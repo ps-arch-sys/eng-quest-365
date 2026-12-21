@@ -1,7 +1,7 @@
 import {
-  dom, state, escapeHtml, shuffleArray, normalizeToken, evaluateSpeech,
+  dom, state, sfx, escapeHtml, formatThaiStress, shuffleArray, normalizeToken, evaluateSpeech,
   speakText, stopAudioAndMic, startMicRecognition, playWordNativeThenExample,
-  recordMistakeToSRS, recordActivityCompletion, saveProgress, navigate, render
+  recordMistakeToSRS, recordActivityCompletion, navigate, render
 } from "./core.js";
 
 export const STARTER_FOUNDATIONS = [
@@ -14,14 +14,14 @@ export const STARTER_FOUNDATIONS = [
     rightEx: "Are you ready? / I agree.",
     ruleTip: "ready (พร้อม) เป็นสภาพ/คำคุณศัพท์ จึงใช้ Are ส่วน agree (เห็นด้วย) เป็นกริยาอยู่แล้ว พูด I agree ได้เลยไม่ต้องใส่ am ครับ",
     blindTasks: [
-      { sentence: "Are you ready to go?", thai: "คุณพร้อมจะไปหรือยัง", options: ["คุณพร้อมจะไปหรือยัง", "คุณอยากไปไหน", "คุณเพิ่งกลับมาจากไหน", "คุณกำลังยุ่งอยู่ไหม"], note: "สังเกตเสียงรวบ 'Are you' → อา-ยู และ 'ready to' → เร้ด-ดี้-เทอะ" },
-      { sentence: "Do you work around here?", thai: "คุณทำงานแถวนี้หรือเปล่า", options: ["คุณทำงานแถวนี้หรือเปล่า", "คุณอยู่บ้านคนเดียวไหม", "วันนี้คุณเลิกงานกี่โมง", "งานนี้ยากเกินไปไหม"], note: "work เป็นกริยา จึงขึ้นต้นคำถามด้วย Do you (ออกเสียงเร็วๆ ว่า ดู-ยู / ดะ-ยู)" },
-      { sentence: "I am not sure about that.", thai: "ฉันไม่ค่อยแน่ใจเรื่องนั้นเลย", options: ["ฉันไม่ค่อยแน่ใจเรื่องนั้นเลย", "ฉันไม่ชอบเรื่องนั้นเลย", "ฉันไม่ได้ทำเรื่องนั้น", "ฉันเข้าใจเรื่องนั้นดี"], note: "sure (แน่ใจ) เป็นสภาพ จึงปฏิเสธด้วย am not (ไม่ใช้ I don't sure)" }
+      { sentence: "Are you ready to go?", thaiRead: "อา-ยู *เร้ด*-ดี้-เทอะ *โก*", thai: "คุณพร้อมจะไปหรือยัง", options: ["คุณพร้อมจะไปหรือยัง", "คุณอยากไปไหน", "คุณเพิ่งกลับมาจากไหน", "คุณกำลังยุ่งอยู่ไหม"], note: "สังเกตเสียงรวบ 'Are you' → อา-ยู และ 'ready to' → เร้ด-ดี้-เทอะ" },
+      { sentence: "Do you work around here?", thaiRead: "ดู-ยู *เวิร์ค* อะ-*ราวด์* เฮียร์", thai: "คุณทำงานแถวนี้หรือเปล่า", options: ["คุณทำงานแถวนี้หรือเปล่า", "คุณอยู่บ้านคนเดียวไหม", "วันนี้คุณเลิกงานกี่โมง", "งานนี้ยากเกินไปไหม"], note: "work เป็นกริยา จึงขึ้นต้นคำถามด้วย Do you (ออกเสียงเร็วๆ ว่า ดู-ยู / ดะ-ยู)" },
+      { sentence: "I am not sure about that.", thaiRead: "ไอ แอม น็อท *ชัวร์* อะ-*เบ้าท์* แดท", thai: "ฉันไม่ค่อยแน่ใจเรื่องนั้นเลย", options: ["ฉันไม่ค่อยแน่ใจเรื่องนั้นเลย", "ฉันไม่ชอบเรื่องนั้นเลย", "ฉันไม่ได้ทำเรื่องนั้น", "ฉันเข้าใจเรื่องนั้นดี"], note: "sure (แน่ใจ) เป็นสภาพ จึงปฏิเสธด้วย am not (ไม่ใช้ I don't sure)" }
     ],
     recallTasks: [
-      { thai: "คุณพร้อมหรือยัง?", sentence: "Are you ready?", structureHint: "[Are you] + [สภาพ]?", firstLetterHint: "A__ y__ r____?", tip: "ขึ้นเสียงสูงท้ายคำว่า ready? เพราะเป็นคำถาม Yes/No" },
-      { thai: "คุณชอบกาแฟไหม?", sentence: "Do you like coffee?", structureHint: "[Do you] + [กริยา] + [คำนาม]?", firstLetterHint: "D_ y__ l___ c_____?", tip: "like เป็นกริยาแสดงอาการ จึงใช้ Do you" },
-      { thai: "ฉันไม่แน่ใจ", sentence: "I am not sure.", structureHint: "[I am not] + [สภาพ]", firstLetterHint: "I a_ n__ s___.", tip: "พูดสั้นๆ ว่า I'm not sure หรือ I am not sure ก็ผ่านทั้งคู่ครับ" }
+      { thai: "คุณพร้อมหรือยัง?", sentence: "Are you ready?", thaiRead: "อา-ยู *เร้ด*-ดี้", structureHint: "[Are you] + [สภาพ]?", firstLetterHint: "A__ y__ r____?", tip: "ขึ้นเสียงสูงท้ายคำว่า ready? เพราะเป็นคำถาม Yes/No" },
+      { thai: "คุณชอบกาแฟไหม?", sentence: "Do you like coffee?", thaiRead: "ดู-ยู *ไลค์* *คอฟ*-ฟี่", structureHint: "[Do you] + [กริยา] + [คำนาม]?", firstLetterHint: "D_ y__ l___ c_____?", tip: "like เป็นกริยาแสดงอาการ จึงใช้ Do you" },
+      { thai: "ฉันไม่แน่ใจ", sentence: "I am not sure.", thaiRead: "ไอ แอม น็อท *ชัวร์*", structureHint: "[I am not] + [สภาพ]", firstLetterHint: "I a_ n__ s___.", tip: "พูดสั้นๆ ว่า I'm not sure หรือ I am not sure ก็ผ่านทั้งคู่ครับ" }
     ]
   },
   {
@@ -33,14 +33,14 @@ export const STARTER_FOUNDATIONS = [
     rightEx: "Can I have some water? / Could you help me?",
     ruleTip: "จำแค่หัวประโยคให้ติดปาก พอนึกจะพูดให้ปล่อยหัวประโยคออกมาก่อน แล้วค่อยเติมคำศัพท์ 1–2 คำข้างหลังครับ",
     blindTasks: [
-      { sentence: "Can I have the menu, please?", thai: "ขอเมนูหน่อยได้ไหมครับ", options: ["ขอเมนูหน่อยได้ไหมครับ", "เก็บเงินเลยได้ไหมครับ", "มีโต๊ะว่างไหมครับ", "อันนี้ราคาเท่าไหร่ครับ"], note: "Can I มักรวบเสียงเป็น 'แคน-ไน'" },
-      { sentence: "Could you speak a bit slower?", thai: "ช่วยพูดช้าลงอีกนิดได้ไหมครับ", options: ["ช่วยพูดช้าลงอีกนิดได้ไหมครับ", "ช่วยเขียนให้ดูหน่อยได้ไหม", "คุณพูดภาษาไทยได้ไหม", "ช่วยส่งไฟล์นี้ให้หน่อย"], note: "Could you รวบเสียงเป็น 'คุด-จู' ใช้ได้บ่อยมากเวลาฟังฝรั่งไม่ทัน!" },
-      { sentence: "I need to check my schedule.", thai: "ฉันต้องเช็กตารางเวลาของฉันก่อน", options: ["ฉันต้องเช็กตารางเวลาของฉันก่อน", "ฉันลืมตารางนัดวันนี้", "ตารางงานวันนี้ว่างมาก", "ฉันอยากเปลี่ยนเวลานัด"], note: "need to อ่านเชื่อมไหลๆ ว่า 'นีด-เทอะ'" }
+      { sentence: "Can I have the menu, please?", thaiRead: "แคน-ไน แฮฟว เดอะ *เม*-นู พลีส", thai: "ขอเมนูหน่อยได้ไหมครับ", options: ["ขอเมนูหน่อยได้ไหมครับ", "เก็บเงินเลยได้ไหมครับ", "มีโต๊ะว่างไหมครับ", "อันนี้ราคาเท่าไหร่ครับ"], note: "Can I มักรวบเสียงเป็น 'แคน-ไน'" },
+      { sentence: "Could you speak a bit slower?", thaiRead: "คุด-จู *สปีค* อะ-บิท *สโล*-เออร์", thai: "ช่วยพูดช้าลงอีกนิดได้ไหมครับ", options: ["ช่วยพูดช้าลงอีกนิดได้ไหมครับ", "ช่วยเขียนให้ดูหน่อยได้ไหม", "คุณพูดภาษาไทยได้ไหม", "ช่วยส่งไฟล์นี้ให้หน่อย"], note: "Could you รวบเสียงเป็น 'คุด-จู' ใช้ได้บ่อยมากเวลาฟังฝรั่งไม่ทัน!" },
+      { sentence: "I need to check my schedule.", thaiRead: "ไอ *นีด*-เทอะ *เช็ค* มาย *สเก็ด*-จูล", thai: "ฉันต้องเช็กตารางเวลาของฉันก่อน", options: ["ฉันต้องเช็กตารางเวลาของฉันก่อน", "ฉันลืมตารางนัดวันนี้", "ตารางงานวันนี้ว่างมาก", "ฉันอยากเปลี่ยนเวลานัด"], note: "need to อ่านเชื่อมไหลๆ ว่า 'นีด-เทอะ'" }
     ],
     recallTasks: [
-      { thai: "ช่วยฉันหน่อยได้ไหม?", sentence: "Could you help me?", structureHint: "[Could you] + [กริยา] + me?", firstLetterHint: "C____ y__ h___ m_?", tip: "ออกเสียง พ เบาๆ ท้ายคำว่า help" },
-      { thai: "ขอเมนูหน่อยได้ไหม?", sentence: "Can I have the menu?", structureHint: "[Can I have] + the [คำนาม]?", firstLetterHint: "C__ I h___ t__ m___?", tip: "จำก้อน Can I have... เอาไว้ใช้สั่งของได้ทุกอย่าง" },
-      { thai: "ฉันต้องไปเดี๋ยวนี้แล้ว", sentence: "I need to go now.", structureHint: "[I need to] + [กริยา] + now", firstLetterHint: "I n___ t_ g_ n__.", tip: "I need to ใช้เวลาบอกความจำเป็นในชีวิตประจำวันได้ตลอด" }
+      { thai: "ช่วยฉันหน่อยได้ไหม?", sentence: "Could you help me?", thaiRead: "คุด-จู *เฮลพ์* มี", structureHint: "[Could you] + [กริยา] + me?", firstLetterHint: "C____ y__ h___ m_?", tip: "ออกเสียง พ เบาๆ ท้ายคำว่า help" },
+      { thai: "ขอเมนูหน่อยได้ไหม?", sentence: "Can I have the menu?", thaiRead: "แคน-ไน แฮฟว เดอะ *เม*-นู", structureHint: "[Can I have] + the [คำนาม]?", firstLetterHint: "C__ I h___ t__ m___?", tip: "จำก้อน Can I have... เอาไว้ใช้สั่งของได้ทุกอย่าง" },
+      { thai: "ฉันต้องไปเดี๋ยวนี้แล้ว", sentence: "I need to go now.", thaiRead: "ไอ *นีด*-เทอะ *โก* นาว", structureHint: "[I need to] + [กริยา] + now", firstLetterHint: "I n___ t_ g_ n__.", tip: "I need to ใช้เวลาบอกความจำเป็นในชีวิตประจำวันได้ตลอด" }
     ]
   },
   {
@@ -52,14 +52,14 @@ export const STARTER_FOUNDATIONS = [
     rightEx: "Yesterday I went to the gym. / Did you go?",
     ruleTip: "กฎเหล็กอดีต: ถ้ามี Did มาช่วยถามแล้ว กริยาตัวหลังให้กลับไปเป็นช่อง 1 เสมอ (Did you go? ไม่ใช่ Did you went?)",
     blindTasks: [
-      { sentence: "I am working on it right now.", thai: "ฉันกำลังจัดการเรื่องนี้อยู่ตอนนี้เลย", options: ["ฉันกำลังจัดการเรื่องนี้อยู่ตอนนี้เลย", "ฉันทำเรื่องนี้เสร็จเมื่อวานแล้ว", "ฉันจะเริ่มทำเรื่องนี้พรุ่งนี้", "ฉันยังไม่เข้าใจเรื่องนี้"], note: "working on it เชื่อมเสียงเป็น 'เวิร์ค-กิ้ง-ออน-นิท'" },
-      { sentence: "Did you get my message yesterday?", thai: "เมื่อวานคุณได้รับข้อความฉันไหม", options: ["เมื่อวานคุณได้รับข้อความฉันไหม", "คุณส่งข้อความมาตอนไหน", "พรุ่งนี้ช่วยส่งข้อความมานะ", "ฉันยังไม่ได้อ่านข้อความเลย"], note: "Did you ฝรั่งรวบเป็น 'ดิด-จู' ไวมาก ลองฟังช้าๆ แล้วจับจังหวะครับ" },
-      { sentence: "I am going to call them tomorrow.", thai: "พรุ่งนี้ฉันตั้งใจว่าจะโทรหาพวกเขา", options: ["พรุ่งนี้ฉันตั้งใจว่าจะโทรหาพวกเขา", "เมื่อวานพวกเขาโทรมาหาฉัน", "ตอนนี้ฉันกำลังคุยสายอยู่", "ฉันไม่อยากโทรหาพวกเขาเลย"], note: "going to ในภาษาพูดจริงมักย่อเป็น 'กอน-นา' (gonna)" }
+      { sentence: "I am working on it right now.", thaiRead: "ไอ แอม *เวิร์ค*-กิ้ง-ออน-นิท *ไรท์* นาว", thai: "ฉันกำลังจัดการเรื่องนี้อยู่ตอนนี้เลย", options: ["ฉันกำลังจัดการเรื่องนี้อยู่ตอนนี้เลย", "ฉันทำเรื่องนี้เสร็จเมื่อวานแล้ว", "ฉันจะเริ่มทำเรื่องนี้พรุ่งนี้", "ฉันยังไม่เข้าใจเรื่องนี้"], note: "working on it เชื่อมเสียงเป็น 'เวิร์ค-กิ้ง-ออน-นิท'" },
+      { sentence: "Did you get my message yesterday?", thaiRead: "ดิด-จู *เก็ท* มาย *เมส*-เสจ *เยส*-เทอร์-เดย์", thai: "เมื่อวานคุณได้รับข้อความฉันไหม", options: ["เมื่อวานคุณได้รับข้อความฉันไหม", "คุณส่งข้อความมาตอนไหน", "พรุ่งนี้ช่วยส่งข้อความมานะ", "ฉันยังไม่ได้อ่านข้อความเลย"], note: "Did you ฝรั่งรวบเป็น 'ดิด-จู' ไวมาก ลองฟังช้าๆ แล้วจับจังหวะครับ" },
+      { sentence: "I am going to call them tomorrow.", thaiRead: "ไอ แอม *โก*-อิ้ง-เทอะ *คอล* เด็ม ทู-*มอร์*-โร่ว", thai: "พรุ่งนี้ฉันตั้งใจว่าจะโทรหาพวกเขา", options: ["พรุ่งนี้ฉันตั้งใจว่าจะโทรหาพวกเขา", "เมื่อวานพวกเขาโทรมาหาฉัน", "ตอนนี้ฉันกำลังคุยสายอยู่", "ฉันไม่อยากโทรหาพวกเขาเลย"], note: "going to ในภาษาพูดจริงมักย่อเป็น 'กอน-นา' (gonna)" }
     ],
     recallTasks: [
-      { thai: "เมื่อวานคุณไปไหนมา?", sentence: "Where did you go yesterday?", structureHint: "Where + [did you] + [V.1] + yesterday?", firstLetterHint: "W____ d__ y__ g_ y________?", tip: "หลัง did you ใช้ go ช่อง 1 เสมอ" },
-      { thai: "ฉันกำลังรอคุณอยู่", sentence: "I am waiting for you.", structureHint: "[I am] + [V.ing] + for you", firstLetterHint: "I a_ w______ f__ y__.", tip: "อย่าลืมคำว่า for หลัง wait เวลาตามด้วยคน" },
-      { thai: "ฉันจะลองดูพรุ่งนี้", sentence: "I am going to try tomorrow.", structureHint: "[I am going to] + [V.1] + tomorrow", firstLetterHint: "I a_ g____ t_ t__ t_______.", tip: "ออกเสียง try (ทราย) ชัดๆ และเน้นพยางค์กลางของ to-MOR-row" }
+      { thai: "เมื่อวานคุณไปไหนมา?", sentence: "Where did you go yesterday?", thaiRead: "*แวร์* ดิด-จู *โก* *เยส*-เทอร์-เดย์", structureHint: "Where + [did you] + [V.1] + yesterday?", firstLetterHint: "W____ d__ y__ g_ y________?", tip: "หลัง did you ใช้ go ช่อง 1 เสมอ" },
+      { thai: "ฉันกำลังรอคุณอยู่", sentence: "I am waiting for you.", thaiRead: "ไอ แอม *เวท*-ติ้ง ฟอร์ ยู", structureHint: "[I am] + [V.ing] + for you", firstLetterHint: "I a_ w______ f__ y__.", tip: "อย่าลืมคำว่า for หลัง wait เวลาตามด้วยคน" },
+      { thai: "ฉันจะลองดูพรุ่งนี้", sentence: "I am going to try tomorrow.", thaiRead: "ไอ แอม *โก*-อิ้ง-เทอะ *ทราย* ทู-*มอร์*-โร่ว", structureHint: "[I am going to] + [V.1] + tomorrow", firstLetterHint: "I a_ g____ t_ t__ t_______.", tip: "ออกเสียง try (ทราย) ชัดๆ และเน้นพยางค์กลางของ to-MOR-row" }
     ]
   },
   {
@@ -71,14 +71,14 @@ export const STARTER_FOUNDATIONS = [
     rightEx: "Let me think for a second. / Sorry, could you say that again?",
     ruleTip: "แค่มีคำซื้อเวลา 2–3 ประโยคติดปาก สมองจะมีเวลา 3–5 วินาทีให้นึกคำตอบโดยไม่รู้สึกเกร็งครับ",
     blindTasks: [
-      { sentence: "Let me check it out first.", thai: "ขอฉันลองเช็กดูอันนี้ก่อนนะ", options: ["ขอฉันลองเช็กดูอันนี้ก่อนนะ", "ออกไปข้างนอกกันเถอะ", "ฉันเช็กเรียบร้อยแล้ว", "ช่วยปิดอันนี้ให้หน่อย"], note: "check it out รวบเป็น 3 พยางค์ไวๆ ว่า 'เช็ค-กิท-เอาท์'" },
-      { sentence: "Sorry, could you say that again?", thai: "ขอโทษครับ ช่วยพูดอีกครั้งได้ไหม", options: ["ขอโทษครับ ช่วยพูดอีกครั้งได้ไหม", "ขอโทษครับ ฉันมาสายไปหน่อย", "คุณหมายความว่ายังไงนะ", "ไว้คุยกันใหม่รอบหน้านะ"], note: "say that again เชื่อมเสียงตรง that+again เป็น 'แดท-ทะ-เกน'" },
-      { sentence: "Wait a second, let me think.", thai: "รอแป๊บหนึ่งนะ ขอฉันคิดก่อน", options: ["รอแป๊บหนึ่งนะ ขอฉันคิดก่อน", "ไม่ต้องรอฉันนะ ไปก่อนเลย", "ฉันคิดออกแล้วเมื่อกี้", "ขอเวลาอีกสองวันนะ"], note: "Wait a second รวบเสียงเป็น 'เวท-ทะ-เซ็ค-เคินด'" }
+      { sentence: "Let me check it out first.", thaiRead: "เล็ท-มี *เช็ค*-กิท-เอาท์ *เฟิร์สท*", thai: "ขอฉันลองเช็กดูอันนี้ก่อนนะ", options: ["ขอฉันลองเช็กดูอันนี้ก่อนนะ", "ออกไปข้างนอกกันเถอะ", "ฉันเช็กเรียบร้อยแล้ว", "ช่วยปิดอันนี้ให้หน่อย"], note: "check it out รวบเป็น 3 พยางค์ไวๆ ว่า 'เช็ค-กิท-เอาท์'" },
+      { sentence: "Sorry, could you say that again?", thaiRead: "*ซอร์*-รี่ คุด-จู *เซย์* แดท-ทะ-*เกน*", thai: "ขอโทษครับ ช่วยพูดอีกครั้งได้ไหม", options: ["ขอโทษครับ ช่วยพูดอีกครั้งได้ไหม", "ขอโทษครับ ฉันมาสายไปหน่อย", "คุณหมายความว่ายังไงนะ", "ไว้คุยกันใหม่รอบหน้านะ"], note: "say that again เชื่อมเสียงตรง that+again เป็น 'แดท-ทะ-เกน'" },
+      { sentence: "Wait a second, let me think.", thaiRead: "*เวท*-ทะ-*เซ็ค*-เคินด เล็ท-มี *ธิงค์*", thai: "รอแป๊บหนึ่งนะ ขอฉันคิดก่อน", options: ["รอแป๊บหนึ่งนะ ขอฉันคิดก่อน", "ไม่ต้องรอฉันนะ ไปก่อนเลย", "ฉันคิดออกแล้วเมื่อกี้", "ขอเวลาอีกสองวันนะ"], note: "Wait a second รวบเสียงเป็น 'เวท-ทะ-เซ็ค-เคินด'" }
     ],
     recallTasks: [
-      { thai: "ขอฉันคิดสักแป๊บนะ", sentence: "Let me think for a second.", structureHint: "[Let me think] + for a second", firstLetterHint: "L__ m_ t____ f__ a s_____.", tip: "think แลบลิ้นแตะฟันบนเบาๆ เพื่อไม่ให้เพี้ยนเป็น sink" },
-      { thai: "ช่วยพูดอีกครั้งได้ไหม?", sentence: "Could you say that again?", structureHint: "[Could you] + say that again?", firstLetterHint: "C____ y__ s__ t___ a____?", tip: "ประโยคทองคำเวลาฟังฝรั่งไม่ทัน ใช้ได้สุภาพทุกสถานการณ์" },
-      { thai: "ฉันจะลองดูมันก่อน", sentence: "Let me check it out.", structureHint: "[Let me] + check it out", firstLetterHint: "L__ m_ c____ i_ o__.", tip: "ลองพูดเชื่อมเร็วๆ เป็น เล็ท-มี-เช็ค-กิท-เอาท์" }
+      { thai: "ขอฉันคิดสักแป๊บนะ", sentence: "Let me think for a second.", thaiRead: "เล็ท-มี *ธิงค์* ฟอร์-อะ-*เซ็ค*-เคินด", structureHint: "[Let me think] + for a second", firstLetterHint: "L__ m_ t____ f__ a s_____.", tip: "think แลบลิ้นแตะฟันบนเบาๆ เพื่อไม่ให้เพี้ยนเป็น sink" },
+      { thai: "ช่วยพูดอีกครั้งได้ไหม?", sentence: "Could you say that again?", thaiRead: "คุด-จู *เซย์* แดท-ทะ-*เกน*", structureHint: "[Could you] + say that again?", firstLetterHint: "C____ y__ s__ t___ a____?", tip: "ประโยคทองคำเวลาฟังฝรั่งไม่ทัน ใช้ได้สุภาพทุกสถานการณ์" },
+      { thai: "ฉันจะลองดูมันก่อน", sentence: "Let me check it out.", thaiRead: "เล็ท-มี *เช็ค*-กิท-เอาท์", structureHint: "[Let me] + check it out", firstLetterHint: "L__ m_ c____ i_ o__.", tip: "ลองพูดเชื่อมเร็วๆ เป็น เล็ท-มี-เช็ค-กิท-เอาท์" }
     ]
   }
 ];
@@ -88,9 +88,9 @@ export function startFoundationLesson(id) {
   if (!item) return;
   stopAudioAndMic();
   state.foundation = {
-    item, step: "rule", // rule | blind | recall
+    item, step: "rule",
     idx: 0, answered: false, clean: true,
-    blindScore: 0, speakAccList: [],
+    blindScore: 0, blindOptions: [], speakAccList: [],
     hintLevel: 0, useBlocks: false,
     pool: [], selected: [],
     lastAcc: null, lastTrans: "", lastStatuses: null, passed: false,
@@ -104,6 +104,14 @@ export function startNextFoundation(level = "A2") {
   const unplayedLevel = list.find((f) => f.level === level && !state.progress.completedFoundations[f.id]);
   const unplayedAny = list.find((f) => !state.progress.completedFoundations[f.id]);
   startFoundationLesson((unplayedLevel || unplayedAny || list[0]).id);
+}
+
+function setupBlindTask(fd, idx) {
+  fd.idx = idx;
+  fd.answered = false;
+  fd.clean = true;
+  const task = fd.item.blindTasks[idx];
+  fd.blindOptions = shuffleArray(task.options || []);
 }
 
 function setupRecallTask(fd, idx) {
@@ -194,16 +202,19 @@ export function renderFoundationPlay() {
     document.getElementById("btnFdBack").onclick = () => navigate("foundationHub");
     document.getElementById("btnPlayRight").onclick = () => speakText(it.rightEx.replace(/\s*\/\s*/g, ". "));
     document.getElementById("btnGoBlind").onclick = () => {
-      fd.step = "blind"; fd.idx = 0; fd.answered = false; fd.clean = true; fd.blindScore = 0;
+      sfx.pop();
+      fd.step = "blind"; fd.blindScore = 0;
+      setupBlindTask(fd, 0);
       render();
       speakText(it.blindTasks[0].sentence);
     };
     return;
   }
 
-  // --- STEP 2: BLIND LISTENING ---
+  // --- STEP 2: BLIND LISTENING (SHUFFLED OPTIONS) ---
   if (fd.step === "blind") {
     const task = it.blindTasks[fd.idx];
+    if (!fd.blindOptions?.length) fd.blindOptions = shuffleArray(task.options || []);
     dom.appEl.innerHTML = `
       <div class="card">
         <div class="stage-header">
@@ -213,8 +224,9 @@ export function renderFoundationPlay() {
         </div>
         <div class="blind-box">
           ${fd.answered
-            ? `<div style="font-size:1.18rem;font-weight:800;color:var(--primary-dark);">${escapeHtml(task.sentence)}</div>
-               <div style="font-size:0.9rem;color:var(--muted);margin-top:6px;">🇹🇭 ${escapeHtml(task.thai)}</div>`
+            ? `<div style="font-size:1.15rem;font-weight:800;color:var(--primary-dark);">${escapeHtml(task.sentence)}</div>
+               ${task.thaiRead ? `<div class="thai-read-pill">🔊 ${formatThaiStress(task.thaiRead)}</div>` : ""}
+               <div style="font-size:0.9rem;color:var(--muted);margin-top:8px;"><span class="th-badge">แปล</span>${escapeHtml(task.thai)}</div>`
             : `<div style="font-size:2rem;">🎧</div>
                <div style="font-weight:700;margin-top:4px;">ซ่อนข้อความอังกฤษไว้ก่อน — ฟังแล้วเลือกความหมายที่ได้ยิน</div>`}
         </div>
@@ -223,7 +235,7 @@ export function renderFoundationPlay() {
           <button class="btn btn-outline" id="btnBlindSlow">🐢 ฟังช้า (0.7x)</button>
         </div>
         <div class="options-grid" style="grid-template-columns:1fr;">
-          ${task.options.map((opt) => `
+          ${fd.blindOptions.map((opt) => `
             <button class="btn btn-option ${fd.answered && opt === task.thai ? "correct" : ""}" data-bopt="${escapeHtml(opt)}" ${fd.answered ? "disabled" : ""}>${escapeHtml(opt)}</button>
           `).join("")}
         </div>
@@ -242,17 +254,20 @@ export function renderFoundationPlay() {
         if (btn.dataset.bopt === task.thai) {
           fd.answered = true;
           if (fd.clean) fd.blindScore++;
+          sfx.correct(fd.blindScore || 1);
           speakText(task.sentence);
           render();
         } else {
-          fd.clean = false; btn.classList.add("wrong"); btn.disabled = true;
+          fd.clean = false; btn.classList.add("wrong", "shake"); btn.disabled = true;
+          sfx.wrong();
           document.getElementById("blindFb").innerHTML = `<div class="feedback err">ยังไม่ตรง ลองกดฟังช้า (0.7x) อีกทีครับ</div>`;
         }
       };
     });
     document.getElementById("btnBlindNext").onclick = () => {
       if (fd.idx + 1 < it.blindTasks.length) {
-        fd.idx++; fd.answered = false; fd.clean = true; render();
+        setupBlindTask(fd, fd.idx + 1);
+        render();
         speakText(it.blindTasks[fd.idx].sentence);
       } else {
         fd.step = "recall"; fd.speakAccList = [];
@@ -272,8 +287,10 @@ export function renderFoundationPlay() {
       : "";
 
   const revealedHtml = fd.lastStatuses
-    ? `<div class="sentence-box" style="margin-top:8px;">${fd.lastStatuses.map((w) => `<span class="${w.hit ? "word-hit" : "word-miss"}" data-sw="${escapeHtml(w.raw)}">${escapeHtml(w.raw)}</span>`).join(" ")}</div>`
-    : fd.passed ? `<div class="sentence-box">${escapeHtml(task.sentence)}</div>` : "";
+    ? `<div class="sentence-box" style="margin-top:8px;"><div>${fd.lastStatuses.map((w) => `<span class="${w.hit ? "word-hit" : "word-miss"}" data-sw="${escapeHtml(w.raw)}">${escapeHtml(w.raw)}</span>`).join(" ")}</div>${task.thaiRead ? `<div class="thai-read-pill">🔊 ${formatThaiStress(task.thaiRead)}</div>` : ""}</div>`
+    : fd.passed
+      ? `<div class="sentence-box"><div>${escapeHtml(task.sentence)}</div>${task.thaiRead ? `<div class="thai-read-pill">🔊 ${formatThaiStress(task.thaiRead)}</div>` : ""}</div>`
+      : "";
 
   let fbHtml = "";
   if (fd.lastAcc !== null && !fd.useBlocks) {
@@ -335,7 +352,7 @@ export function renderFoundationPlay() {
         onResult: (transcript) => {
           const { accuracy, statuses } = evaluateSpeech(task.sentence, transcript);
           fd.lastTrans = transcript; fd.lastAcc = accuracy; fd.lastStatuses = statuses;
-          if (accuracy >= 80) fd.passed = true;
+          if (accuracy >= 80) { fd.passed = true; sfx.correct(2); }
           else { fd.clean = false; recordMistakeToSRS({ type: "speak", lessonId: it.id, root: it.title, idx: fd.idx, task }); }
           render();
         },
@@ -352,7 +369,7 @@ export function renderFoundationPlay() {
       if (!w || w.used) return;
       w.used = true; fd.selected.push(w);
       if (normalizeToken(fd.selected.map((x) => x.text).join(" ")) === normalizeToken(task.sentence)) {
-        fd.passed = true; fd.lastAcc = 100; speakText(task.sentence);
+        fd.passed = true; fd.lastAcc = 100; sfx.correct(2); speakText(task.sentence);
       }
       render();
     };
