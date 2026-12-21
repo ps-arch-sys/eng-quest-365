@@ -20,15 +20,15 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Fetch RSS and generate daily.json
+      - name: Fetch RSS and generate daily.json & packs.json
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python scripts/update_daily.py
 
-      - name: Commit and push daily.json if updated
+      - name: Commit and push updated lessons
         run: |
           git config user.name "EngQuest Bot"
           git config user.email "bot@engquest365.local"
-          git add daily.json
-          git diff --staged --quiet || git commit -m "chore: update daily news lessons"
+          git add daily.json packs.json
+          git diff --staged --quiet || git commit -m "chore: auto-update daily news and growing lesson packs"
           git push
