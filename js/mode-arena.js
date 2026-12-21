@@ -1,10 +1,36 @@
 import {
-  dom, state, dictCache, escapeHtml, formatThaiStress, formatThaiDate, isRecentDate,
+  dom, state, sfx, dictCache, escapeHtml, formatThaiStress, formatThaiDate, isRecentDate,
   shuffleArray, normalizeToken, evaluateSpeech, replaceBlankInSentence, getLessonCategory,
   getAllArenaLessons, findArenaLessonById, speakText, stopAudioAndMic, startMicRecognition,
   fetchDictionaryInfo, playWordNativeThenExample, recordMistakeToSRS, recordActivityCompletion,
   saveCurrentSession, goHomePreservingProgress, navigate, render
 } from "./core.js";
+
+function formatBriefHtml(rawText) {
+  const text = String(rawText || "").trim();
+  if (!text) return "";
+  const speakerRe = /(?:^|\s)([A-Z][a-zA-Z]{1,14}(?:\s[A-Z][a-zA-Z]{0,10})?):\s+/g;
+  const matches = [...text.matchAll(speakerRe)];
+  if (matches.length >= 2) {
+    const lines = [];
+    const lead = text.slice(0, matches[0].index).trim();
+    if (lead) lines.push(`<div class="brief-en-text" style="margin-bottom:4px;">${escapeHtml(lead)}</div>`);
+    for (let i = 0; i < matches.length; i++) {
+      const m = matches[i];
+      const speaker = m[1].trim();
+      const start = m.index + m[0].length;
+      const end = i + 1 < matches.length ? matches[i + 1].index : text.length;
+      const speech = text.slice(start, end).trim();
+      if (speech) {
+        lines.push(
+          `<div class="dialogue-line"><span class="dialogue-speaker">${escapeHtml(speaker)}</span><span class="dialogue-text">${escapeHtml(speech)}</span></div>`
+        );
+      }
+    }
+    if (lines.length) return `<div class="dialogue-list">${lines.join("")}</div>`;
+  }
+  return `<div class="brief-en-text">${escapeHtml(text)}</div>`;
+}
 
 export function startArenaLesson(id) {
   const l = findArenaLessonById(id);
@@ -13,6 +39,7 @@ export function startArenaLesson(id) {
   state.lesson = l;
   state.expandedDictIdx = {}; state.audioSourceStatus = {};
   state.listenIdx = 0; state.listenAnswered = false; state.listenFirstTryClean = true; state.listenScore = 0;
+  state.listenOptionsKey = ""; state.listenOptions = [];
   state.speakIdx = 0; state.speakPassed = false; state.speakAccuracyList = [];
   state.stage = "family";
   saveCurrentSession();
@@ -99,7 +126,16 @@ export function renderLessonFamily() {
   if (!l) return navigate("arenaHub");
   const cat = getLessonCategory(l);
   const coverHtml = l.imageUrl ? `<figure class="cover-figure"><img class="cover-img" src="${escapeHtml(l.imageUrl)}" alt="" referrerpolicy="no-referrer" onerror="this.parentElement.style.display='none';" />${l.imageCredit ? `<figcaption class="cover-credit">${escapeHtml(l.imageCredit)}</figcaption>` : ""}</figure>` : "";
-  const briefHtml = l.newsSummary ? `<div class="news-brief-box"><div class="news-brief-en">${escapeHtml(l.newsSummary)}</div>${l.newsSummaryTh ? `<div class="news-brief-th">🇹🇭 ${escapeHtml(l.newsSummaryTh)}</div>` : ""}<div class="news-brief-actions"><button type="button" class="btn-mini" id="btnReadBrief">🔊 ฟังบทความ/บทสนทนา</button>${l.sourceUrl ? `<a class="news-source-link" href="${escapeHtml(l.sourceUrl)}" target="_blank" rel="noopener">อ่านต้นฉบับ ↗</a>` : ""}</div></div>` : "";
+  const briefHtml = l.newsSummary
+    ? `<div class="news-brief-box">
+         ${formatBriefHtml(l.newsSummary)}
+         ${l.newsSummaryTh ? `<div class="news-brief-th"><span class="th-badge">แปล</span>${escapeHtml(l.newsSummaryTh)}</div>` : ""}
+         <div class="news-brief-actions">
+           <button type="button" class="btn-mini" id="btnReadBrief">🔊 ฟังบทความ/บทสนทนา</button>
+           ${l.sourceUrl ? `<a class="news-source-link" href="${escapeHtml(l.sourceUrl)}" target="_blank" rel="noopener">อ่านต้นฉบับ ↗</a>` : ""}
+         </div>
+       </div>`
+    : "";
 
   dom.appEl.innerHTML = `
     <div class="card">
@@ -117,13 +153,13 @@ export function renderLessonFamily() {
           if (open) {
             if (!cached || (cached.ok && !cached.translatedLoaded)) dHtml = `<div class="dict-box">กำลังดึง Dictionary และแปลไทย...</div>`;
             else if (!cached.ok) dHtml = `<div class="dict-box">ไม่พบข้อมูลเพิ่มเติม</div>`;
-            else dHtml = `<div class="dict-box">${cached.extraDef ? `<div class="dict-row"><div><strong>นิยาม:</strong> ${escapeHtml(cached.extraDef)}</div>${cached.extraDefTh ? `<div class="dict-th">🇹🇭 ${escapeHtml(cached.extraDefTh)}</div>` : ""}</div>` : ""}${cached.extraExample ? `<div class="dict-row"><div class="dict-ex-head"><strong>ตัวอย่าง:</strong><button type="button" class="btn-mini" data-sex="${escapeHtml(cached.extraExample)}">🔊 ฟัง</button></div><div>"${escapeHtml(cached.extraExample)}"</div>${cached.extraExampleTh ? `<div class="dict-th">🇹🇭 ${escapeHtml(cached.extraExampleTh)}</div>` : ""}</div>` : ""}</div>`;
+            else dHtml = `<div class="dict-box">${cached.extraDef ? `<div class="dict-row"><div><strong>นิยาม:</strong> ${escapeHtml(cached.extraDef)}</div>${cached.extraDefTh ? `<div class="dict-th"><span class="th-badge">แปล</span>${escapeHtml(cached.extraDefTh)}</div>` : ""}</div>` : ""}${cached.extraExample ? `<div class="dict-row"><div class="dict-ex-head"><strong>ตัวอย่าง:</strong><button type="button" class="btn-mini" data-sex="${escapeHtml(cached.extraExample)}">🔊 ฟัง</button></div><div>"${escapeHtml(cached.extraExample)}"</div>${cached.extraExampleTh ? `<div class="dict-th"><span class="th-badge">แปล</span>${escapeHtml(cached.extraExampleTh)}</div>` : ""}</div>` : ""}</div>`;
           }
           return `
             <div class="word-item" data-widx="${i}">
               <div class="word-top"><div><span class="word-main">${escapeHtml(f.word)}</span><span class="word-pos">${escapeHtml(f.pos)}</span></div><div class="word-read-box">${f.thaiRead ? `<span class="word-thai-read">🔊 ${formatThaiStress(f.thaiRead)}</span>` : ""}<span class="word-ipa">${escapeHtml(f.ipa)}</span></div></div>
               <div class="word-meaning">${escapeHtml(f.meaning)}</div>
-              <div class="word-example-box"><div class="word-example">"${escapeHtml(f.example)}"</div>${f.exampleTh ? `<div class="word-example-th">🇹🇭 ${escapeHtml(f.exampleTh)}</div>` : ""}</div>
+              <div class="word-example-box"><div class="word-example">"${escapeHtml(f.example)}"</div>${f.exampleTh ? `<div class="word-example-th"><span class="th-badge">แปล</span>${escapeHtml(f.exampleTh)}</div>` : ""}</div>
               ${f.tip ? `<div class="word-tip">💡 ${escapeHtml(f.tip)}</div>` : ""}
               <div class="word-footer-row"><span class="native-tag" id="ns-${i}">${state.audioSourceStatus[i] || ""}</span><button type="button" class="btn-mini" data-didx="${i}">${open ? "ซ่อน ▲" : "📖 Dictionary"}</button></div>
               ${dHtml}
@@ -152,13 +188,24 @@ export function renderLessonFamily() {
     };
   });
   document.getElementById("btnGoListen").onclick = () => {
+    sfx.pop();
     stopAudioAndMic(); state.stage = "listen"; state.listenIdx = 0; state.listenAnswered = false; state.listenFirstTryClean = true; state.listenScore = 0;
+    state.listenOptionsKey = ""; state.listenOptions = [];
     saveCurrentSession(); render(); speakText(l.listenTasks[0].sentence);
   };
 }
 
 export function renderLessonListen() {
   const l = state.lesson, task = l.listenTasks[state.listenIdx];
+  const optKey = `${l.id}:${state.listenIdx}`;
+  if (state.listenOptionsKey !== optKey || !Array.isArray(state.listenOptions) || !state.listenOptions.length) {
+    state.listenOptionsKey = optKey;
+    state.listenOptions = shuffleArray(task.options || []);
+  }
+
+  const matchedFam = (l.family || []).find((f) => String(f.word || "").toLowerCase() === String(task.blankWord || "").toLowerCase());
+  const readPill = matchedFam?.thaiRead ? `<div class="thai-read-pill">🔊 ${formatThaiStress(matchedFam.thaiRead)}</div>` : "";
+
   const sent = state.listenAnswered
     ? replaceBlankInSentence(task.sentence, task.blankWord, `<span class="word-hit">${escapeHtml(task.blankWord)}</span>`)
     : replaceBlankInSentence(task.sentence, task.blankWord, `<span class="blank-slot">_____</span>`);
@@ -168,8 +215,8 @@ export function renderLessonListen() {
       ${stageHeader(2, `2/3 ฟังเติมคำ (${state.listenIdx + 1}/${l.listenTasks.length})`)}
       <div class="sentence-box">${sent}</div>
       <div class="audio-row"><button class="btn btn-outline" id="btnLN">🔊 ฟัง (${state.speechRate}x)</button><button class="btn btn-outline" id="btnLS">🐢 ช้า (0.7x)</button></div>
-      <div class="options-grid">${task.options.map((o) => `<button class="btn btn-option ${state.listenAnswered && o.toLowerCase() === task.blankWord.toLowerCase() ? "correct" : ""}" data-opt="${escapeHtml(o)}" ${state.listenAnswered ? "disabled" : ""}>${escapeHtml(o)}</button>`).join("")}</div>
-      <div id="lFb">${state.listenAnswered ? `<div class="feedback ok"><strong>ถูกต้อง!</strong> — ${escapeHtml(task.thai)}</div>` : ""}</div>
+      <div class="options-grid">${state.listenOptions.map((o) => `<button class="btn btn-option ${state.listenAnswered && o.toLowerCase() === task.blankWord.toLowerCase() ? "correct" : ""}" data-opt="${escapeHtml(o)}" ${state.listenAnswered ? "disabled" : ""}>${escapeHtml(o)}</button>`).join("")}</div>
+      <div id="lFb">${state.listenAnswered ? `<div class="feedback ok"><strong>ถูกต้อง!</strong> — ${escapeHtml(task.thai)}${readPill}</div>` : ""}</div>
       <button class="btn btn-primary" id="btnLNext" ${state.listenAnswered ? "" : "disabled"}>${state.listenIdx + 1 < l.listenTasks.length ? "ข้อถัดไป →" : "ไปด่าน 3/3 ฝึกพูด →"}</button>
     </div>`;
 
@@ -180,9 +227,10 @@ export function renderLessonListen() {
     btn.onclick = () => {
       if (btn.dataset.opt.toLowerCase() === task.blankWord.toLowerCase()) {
         state.listenAnswered = true; if (state.listenFirstTryClean) state.listenScore++;
+        sfx.correct(state.listenScore || 1);
         saveCurrentSession(); speakText(task.sentence); render();
       } else {
-        state.listenFirstTryClean = false; btn.classList.add("wrong"); btn.disabled = true;
+        state.listenFirstTryClean = false; btn.classList.add("wrong", "shake"); btn.disabled = true;
         recordMistakeToSRS({ type: "listen", lessonId: l.id, root: l.root, idx: state.listenIdx, task });
         saveCurrentSession();
         document.getElementById("lFb").innerHTML = `<div class="feedback err">ยังไม่ตรง ลองฟังแล้วเลือกใหม่ (เก็บเข้า SRS แล้ว)</div>`;
@@ -191,7 +239,9 @@ export function renderLessonListen() {
   });
   document.getElementById("btnLNext").onclick = () => {
     if (state.listenIdx + 1 < l.listenTasks.length) {
-      state.listenIdx++; state.listenAnswered = false; state.listenFirstTryClean = true; saveCurrentSession(); render(); speakText(l.listenTasks[state.listenIdx].sentence);
+      state.listenIdx++; state.listenAnswered = false; state.listenFirstTryClean = true;
+      state.listenOptionsKey = ""; state.listenOptions = [];
+      saveCurrentSession(); render(); speakText(l.listenTasks[state.listenIdx].sentence);
     } else {
       state.stage = "speak"; state.speakAccuracyList = []; setupSpeakItem(0); saveCurrentSession(); render();
     }
@@ -209,7 +259,7 @@ export function renderLessonSpeak() {
   dom.appEl.innerHTML = `
     <div class="card">
       ${stageHeader(3, `3/3 ฝึกพูด (${state.speakIdx + 1}/${l.speakTasks.length})`)}
-      <div class="sentence-box"><div>${display}</div><div style="font-size:0.9rem;font-weight:400;color:var(--muted);margin-top:8px;">${escapeHtml(task.thai)}</div></div>
+      <div class="sentence-box"><div>${display}</div><div style="font-size:0.9rem;font-weight:400;color:var(--muted);margin-top:8px;"><span class="th-badge">แปล</span>${escapeHtml(task.thai)}</div></div>
       ${task.pronounceTip ? `<div class="speak-tip-box">🗣️ <strong>ทริค:</strong> ${escapeHtml(task.pronounceTip)}</div>` : ""}
       <div class="audio-row"><button class="btn btn-outline" id="btnSN">🔊 ตัวอย่าง (${state.speechRate}x)</button><button class="btn btn-outline" id="btnSS">🐢 ช้า (0.7x)</button></div>
       ${!state.useFallback ? `
@@ -234,7 +284,7 @@ export function renderLessonSpeak() {
       onResult: (tr) => {
         const { accuracy, statuses } = evaluateSpeech(task.sentence, tr);
         state.lastTranscript = tr; state.lastAccuracy = accuracy; state.lastWordStatuses = statuses;
-        if (accuracy >= 80) state.speakPassed = true;
+        if (accuracy >= 80) { state.speakPassed = true; sfx.correct(2); }
         else recordMistakeToSRS({ type: "speak", lessonId: l.id, root: l.root, idx: state.speakIdx, task });
         saveCurrentSession(); render();
       },
@@ -249,7 +299,7 @@ export function renderLessonSpeak() {
       if (!it || it.used) return;
       it.used = true; state.fallbackSelected.push(it);
       if (normalizeToken(state.fallbackSelected.map((x) => x.text).join(" ")) === normalizeToken(task.sentence)) {
-        state.speakPassed = true; state.lastAccuracy = 100; saveCurrentSession(); speakText(task.sentence);
+        state.speakPassed = true; state.lastAccuracy = 100; sfx.correct(2); saveCurrentSession(); speakText(task.sentence);
       }
       render();
     };
