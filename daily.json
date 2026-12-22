@@ -1,355 +1,353 @@
 {
-  "updatedAt": "2026-12-21",
-  "updatedAtIso": "2026-12-21T15:14:07+07:00",
+  "updatedAt": "2026-12-22",
+  "updatedAtIso": "2026-12-22T10:40:14+07:00",
   "generator": "rss-gemini",
   "lessons": [
     {
-      "id": "daily-2026-12-21-1",
+      "id": "daily-2026-12-22-1",
       "category": "daily",
       "categoryLabel": "ข่าวรายวัน",
       "isDaily": true,
       "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "publishedDate": "2026-12-21",
-      "addedDate": "2026-12-21",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "publishedDate": "2026-12-22",
+      "addedDate": "2026-12-22",
       "level": "B1",
-      "topic": "Bridge Strikes Halt Rail Traffic",
-      "topicTh": "การโจมตีสะพานทำรถไฟหยุดวิ่ง",
-      "root": "SUSPEND",
+      "topic": "US Chips and AI",
+      "topicTh": "สหรัฐฯ ควบคุมการส่งออกชิป AI",
+      "root": "RESTRICTION",
       "icon": "📰",
-      "imageQuery": "bridge train railway",
-      "rootMeaning": "ระงับชั่วคราว",
-      "newsSummary": "Ukraine launched new strikes on the Crimean Bridge. Train services were suspended while officials inspect the damage.",
-      "newsSummaryTh": "ยูเครนเปิดฉากโจมตีสะพานไครเมียรอบใหม่ ส่งผลให้การให้บริการรถไฟถูกระงับชั่วคราวขณะเจ้าหน้าที่ตรวจสอบความเสียหาย",
-      "rootTip": "คำว่า suspend แปลว่า ระงับชั่วคราว มักใช้กับการหยุดบริการหรือระงับการเรียน",
+      "imageQuery": "microchip computer technology",
+      "rootMeaning": "การจำกัดหรือการควบคุม",
+      "newsSummary": "The US government passed new rules to stop sending advanced AI chips to other countries. Lawmakers want to keep their tech advantage over China.",
+      "newsSummaryTh": "รัฐบาลสหรัฐฯ ผ่านกฎใหม่เพื่อหยุดการส่งชิป AI ขั้นสูงไปยังต่างประเทศ สมาชิกรัฐสภาน้องต้องการรักษาความได้เปรียบด้านเทคโนโลยีเหนือจีน",
+      "rootTip": "คำว่า restriction มาจาก restrict ที่แปลว่าจำกัด จำง่ายๆ ว่าห้ามทำเกินขอบเขต",
       "family": [
         {
-          "word": "suspend",
-          "pos": "v.",
-          "ipa": "/səˈspɛnd/",
-          "thaiRead": "ซัส-*เพนด์*",
-          "meaning": "ระงับชั่วคราว",
-          "example": "The company decided to suspend all train services today.",
-          "exampleTh": "บริษัทตัดสินใจระงับการให้บริการรถไฟทั้งหมดในวันนี้",
-          "tip": "ออกเสียง ซัส สั้นๆ แล้วเน้นเสียงหนักที่ เพนด์"
-        },
-        {
-          "word": "strike",
+          "word": "restriction",
           "pos": "n.",
-          "ipa": "/straɪk/",
-          "thaiRead": "*สไตรก์*",
-          "meaning": "การโจมตี",
-          "example": "The sudden strike caused damage to the main bridge.",
-          "exampleTh": "การโจมตีอย่างฉับพลันสร้างความเสียหายให้กับสะพานหลัก",
-          "tip": "อย่าลืมออกเสียง k ท้ายคำเบาๆ"
+          "ipa": "/rɪˈstrɪk.ʃən/",
+          "thaiRead": "ริส-*ทริค*-ชัน",
+          "meaning": "การจำกัด, การควบคุม",
+          "example": "The new trade restriction affects tech companies around the world.",
+          "exampleTh": "ข้อจำกัดทางการค้าใหม่ส่งผลกระทบต่อบริษัทเทคโนโลยีทั่วโลก",
+          "tip": "ลงเสียงเน้นที่พยางค์กลาง -tric-"
         },
         {
-          "word": "damage",
-          "pos": "n.",
-          "ipa": "/ˈdæm.ɪdʒ/",
-          "thaiRead": "*แดม*-มิดจ์",
-          "meaning": "ความเสียหาย",
-          "example": "Engineers are checking the structure for any heavy damage.",
-          "exampleTh": "วิศวกรกำลังตรวจสอบโครงสร้างเพื่อหาความเสียหายรุนแรง",
-          "tip": "พยางค์หลังออกเสียง มิดจ์ ไม่ใช่ เมจ"
-        },
-        {
-          "word": "inspect",
+          "word": "export",
           "pos": "v.",
-          "ipa": "/ɪnˈspɛkt/",
-          "thaiRead": "อิน-*สเปคต์*",
-          "meaning": "ตรวจสอบ",
-          "example": "Officials will inspect the bridge before opening it again.",
-          "exampleTh": "เจ้าหน้าที่จะตรวจสอบสะพานก่อนเปิดใช้งานอีกครั้ง",
-          "tip": "เน้นเสียงหนักที่พยางค์หลัง สเปคต์"
+          "ipa": "/ˈek.spɔːt/",
+          "thaiRead": "เอ็กซ์-*พอร์ต*",
+          "meaning": "ส่งออก",
+          "example": "Thailand can export many good products to other countries.",
+          "exampleTh": "ประเทศไทยสามารถส่งออกสินค้าดีๆ หลายอย่างไปยังประเทศอื่นได้",
+          "tip": "ตรงข้ามกับ import ที่แปลว่านำเข้า"
+        },
+        {
+          "word": "technology",
+          "pos": "n.",
+          "ipa": "/tekˈnɒl.ə.dʒi/",
+          "thaiRead": "เทค-*นอล*-อะ-จี้",
+          "meaning": "เทคโนโลยี",
+          "example": "Modern technology makes our daily life much easier and faster.",
+          "exampleTh": "เทคโนโลยีสมัยใหม่ทำให้ชีวิตประจำวันของเราง่ายและรวดเร็วขึ้นมาก",
+          "tip": "เน้นเสียงที่พยางค์ -nol-"
+        },
+        {
+          "word": "concern",
+          "pos": "n.",
+          "ipa": "/kənˈsɜːn/",
+          "thaiRead": "คัน-*เซิร์น*",
+          "meaning": "ความกังวล",
+          "example": "Air pollution is a major concern for people living in big cities.",
+          "exampleTh": "มลพิษทางอากาศเป็นความกังวลหลักของคนที่อาศัยอยู่ในเมืองใหญ่",
+          "tip": "ออกเสียง c ตัวแรกเหมือนเสียง k"
         }
       ],
       "listenTasks": [
         {
-          "sentence": "Officials will inspect the bridge to make sure it is safe.",
-          "blankWord": "inspect",
-          "thai": "เจ้าหน้าที่จะตรวจสอบสะพานเพื่อให้แน่ใจว่าปลอดภัย",
+          "sentence": "The government announced a new restriction on advanced computer chips today.",
+          "blankWord": "restriction",
+          "thai": "รัฐบาลประกาศข้อจำกัดใหม่เกี่ยวกับชิปคอมพิวเตอร์ขั้นสูงในวันนี้",
           "options": [
-            "strike",
-            "inspect",
-            "damage",
-            "suspend"
+            "restriction",
+            "production",
+            "protection",
+            "connection"
           ]
         },
         {
-          "sentence": "The government had to suspend all flights during the storm.",
-          "blankWord": "suspend",
-          "thai": "รัฐบาลต้องระงับเที่ยวบินทั้งหมดในระหว่างพายุ",
+          "sentence": "Many countries want to export more technology products to global markets.",
+          "blankWord": "export",
+          "thai": "หลายประเทศต้องการส่งออกสินค้าเทคโนโลยีไปยังตลาดโลกมากขึ้น",
           "options": [
-            "strike",
-            "damage",
-            "inspect",
-            "suspend"
+            "export",
+            "report",
+            "import",
+            "support"
           ]
         },
         {
-          "sentence": "The heavy rain caused severe damage to the local roads.",
-          "blankWord": "damage",
-          "thai": "ฝนที่ตกหนักทำให้เกิดความเสียหายร้ายแรงต่อถนนในท้องถิ่น",
+          "sentence": "Fast technology growth creates great concern about future job markets.",
+          "blankWord": "concern",
+          "thai": "การเติบโตอย่างรวดเร็วของเทคโนโลยีสร้างความกังวลอย่างมากเกี่ยวกับตลาดงานในอนาคต",
           "options": [
-            "inspect",
-            "strike",
-            "damage",
-            "suspend"
+            "concern",
+            "learn",
+            "pattern",
+            "return"
           ]
         }
       ],
       "speakTasks": [
         {
-          "sentence": "Train services across the bridge were suspended today.",
-          "thai": "บริการรถไฟข้ามสะพานถูกระงับในวันนี้",
-          "pronounceTip": "เน้นเสียงหนักที่คำว่า bridge และ suspended"
+          "sentence": "The US passed strict rules on AI chips.",
+          "thai": "สหรัฐฯ ผ่านกฎระเบียบที่เข้มงวดเกี่ยวกับชิป AI",
+          "pronounceTip": "เน้นเสียงคำว่า strict และ chips ให้ชัดเจน"
         },
         {
-          "sentence": "Officials are inspecting the structure for any damage.",
-          "thai": "เจ้าหน้าที่กำลังตรวจสอบโครงสร้างเพื่อหาความเสียหาย",
-          "pronounceTip": "อย่าลืมออกเสียง s ท้ายคำว่า officials ให้ชัดเจน"
+          "sentence": "Tech companies must follow the export law.",
+          "thai": "บริษัทเทคโนโลยีต้องปฏิบัติตามกฎหมายการส่งออก",
+          "pronounceTip": "เชื่อมเสียงคำว่า tech กับ companies เข้าด้วยกัน"
         },
         {
-          "sentence": "Ukraine launched fresh strikes on the main bridge.",
-          "thai": "ยูเครนเปิดฉากโจมตีรอบใหม่ที่สะพานหลัก",
-          "pronounceTip": "ออกเสียง sh ท้ายคำว่า fresh ให้เป็นลมพ่นออกเบาๆ"
+          "sentence": "People have concerns about future technology.",
+          "thai": "ผู้คนมีความกังวลเกี่ยวกับเทคโนโลยีในอนาคต",
+          "pronounceTip": "ออกเสียงตัว s ท้ายคำว่า concerns ให้ชัด"
         }
       ],
-      "imageUrl": "https://api.openverse.org/v1/images/26b72f75-549c-45fd-992b-199e10a97060/thumb/",
-      "imageCredit": "Photo: Conal Gallagher (BY)"
+      "imageUrl": "https://api.openverse.org/v1/images/12f707f8-f656-4461-9b66-09c79224f907/thumb/",
+      "imageCredit": "Photo: dhammza (BY-NC-ND)"
     },
     {
-      "id": "daily-2026-12-21-2",
+      "id": "daily-2026-12-22-2",
       "category": "daily",
       "categoryLabel": "ข่าวรายวัน",
       "isDaily": true,
       "source": "BBC Tech",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-      "publishedDate": "2026-12-21",
-      "addedDate": "2026-12-21",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "publishedDate": "2026-12-22",
+      "addedDate": "2026-12-22",
       "level": "B1",
-      "topic": "AI Makes Phone Calls",
-      "topicTh": "เอไอรับหน้าที่โทรศัพท์แทนมนุษย์",
-      "root": "CALL",
+      "topic": "US passes bill to ban prediction market bets on death and war",
+      "topicTh": "สหรัฐฯ ผ่านร่างกฎหมายห้ามเดิมพันตลาดทำนายความตายและสงคราม",
+      "root": "PASSES",
       "icon": "📰",
-      "imageQuery": "smartphone artificial intelligence calling",
-      "rootMeaning": "การโทรศัพท์",
-      "newsSummary": "AI bots are now making millions of phone calls for humans. However, experts have shared an important warning about this new technology.",
-      "newsSummaryTh": "บอท AI กำลังโทรศัพท์แทนมนุษย์นับล้านครั้ง อย่างไรก็ตาม ผู้เชี่ยวชาญได้เตือนถึงเทคโนโลยีใหม่นี้ด้วย",
-      "rootTip": "คำว่า call นอกจากแปลว่าโทรแล้ว ยังใช้หมายถึงการเรียกได้อีกด้วย",
+      "imageUrl": "https://api.openverse.org/v1/images/5344d82c-dedd-49f6-82dc-32135a476891/thumb/",
+      "imageCredit": "Photo: MrHicks46 (BY-SA)",
+      "rootMeaning": "สหรัฐฯ ผ่านร่างกฎหมายห้ามเดิมพันตลาดทำนายความตายและสงคราม",
+      "newsSummary": "US passes bill to ban prediction market bets on death and war. Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+      "newsSummaryTh": "สหรัฐฯ ผ่านร่างกฎหมายห้ามเดิมพันตลาดทำนายความตายและสงคราม",
+      "rootTip": "ข่าวประจำวันจาก BBC Tech",
       "family": [
         {
-          "word": "call",
+          "word": "passes",
           "pos": "v.",
-          "ipa": "/kɔːl/",
-          "thaiRead": "คอล",
-          "meaning": "โทรศัพท์, เรียก",
-          "example": "I will call my mother after finishing this work.",
-          "exampleTh": "ฉันจะโทรหาแม่หลังจากทำงานนี้เสร็จ",
-          "tip": "ออกเสียงเสียง l ตัวท้ายให้ชัด"
+          "ipa": "/ˈpɐːsəz/",
+          "thaiRead": "",
+          "meaning": "ผ่าน",
+          "example": "the passes of the Mississippi",
+          "exampleTh": "ทางผ่านของแม่น้ำมิสซิสซิปปี้",
+          "tip": "คำศัพท์จากข่าว BBC Tech วันนี้ แตะฟังเสียงแล้วพูดตามครับ"
         },
         {
-          "word": "bot",
+          "word": "prediction",
           "pos": "n.",
-          "ipa": "/bɒt/",
-          "thaiRead": "บ็อท",
-          "meaning": "หุ่นยนต์ซอฟต์แวร์",
-          "example": "This AI bot can answer your questions very fast.",
-          "exampleTh": "บอท AI ตัวนี้สามารถตอบคำถามคุณได้อย่างรวดเร็ว",
-          "tip": "ย่อมาจาก robot แต่ใช้เรียกโปรแกรมอัตโนมัติ"
+          "ipa": "/pɹɪˈdɪkʃn/",
+          "thaiRead": "",
+          "meaning": "การทำนาย",
+          "example": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+          "exampleTh": "แพลตฟอร์มการทำนายกำลังเผชิญกับการตรวจสอบที่เพิ่มมากขึ้นหลังจากที่ผู้ใช้ดูเหมือนจะจ่ายเงินจากการเดิมพันที่มีการโต้เถียง",
+          "tip": "คำศัพท์จากข่าว BBC Tech วันนี้ แตะฟังเสียงแล้วพูดตามครับ"
         },
         {
-          "word": "human",
+          "word": "market",
           "pos": "n.",
-          "ipa": "/ˈhjuːmən/",
-          "thaiRead": "ฮิ้ว-*เมิน*",
-          "meaning": "มนุษย์",
-          "example": "AI cannot completely replace human feelings and emotions.",
-          "exampleTh": "AI ไม่สามารถแทนที่ความรู้สึกและอารมณ์ของมนุษย์ได้ทั้งหมด",
-          "tip": "เน้นเสียงหนักที่พยางค์แรก"
+          "ipa": "/ˈmɑːkɪt/",
+          "thaiRead": "",
+          "meaning": "ตลาด",
+          "example": "The privilege to hold a weekly market was invaluable for any feudal era burgh.",
+          "exampleTh": "สิทธิพิเศษในการจัดตลาดประจำสัปดาห์นั้นมีค่ายิ่งสำหรับเมืองในยุคศักดินา",
+          "tip": "คำศัพท์จากข่าว BBC Tech วันนี้ แตะฟังเสียงแล้วพูดตามครับ"
         },
         {
-          "word": "warning",
+          "word": "death",
           "pos": "n.",
-          "ipa": "/ˈwɔːnɪŋ/",
-          "thaiRead": "วอร์-*นิ่ง*",
-          "meaning": "คำเตือน",
-          "example": "Please read this security warning before installing the app.",
-          "exampleTh": "โปรดอ่านคำเตือนด้านความปลอดภัยนี้ก่อนติดตั้งแอป",
-          "tip": "มาจากกริยา warn ที่แปลว่าเตือน"
+          "ipa": "/diːθ/",
+          "thaiRead": "",
+          "meaning": "ความตาย",
+          "example": "The death of my grandmother saddened the whole family.",
+          "exampleTh": "การตายของคุณย่าทำให้ทั้งครอบครัวเสียใจ",
+          "tip": "คำศัพท์จากข่าว BBC Tech วันนี้ แตะฟังเสียงแล้วพูดตามครับ"
         }
       ],
       "listenTasks": [
         {
-          "sentence": "AI bots are making millions of phone calls today.",
-          "blankWord": "calls",
-          "thai": "บอท AI กำลังโทรศัพท์นับล้านครั้งในวันนี้",
+          "sentence": "the passes of the Mississippi",
+          "blankWord": "passes",
+          "thai": "ทางผ่านของแม่น้ำมิสซิสซิปปี้",
           "options": [
-            "bots",
-            "warning",
-            "human",
-            "calls"
+            "death",
+            "prediction",
+            "passes",
+            "market"
           ]
         },
         {
-          "sentence": "This clever bot can talk like a real human.",
-          "blankWord": "human",
-          "thai": "บอทฉลาดตัวนี้สามารถพูดคุยเหมือนมนุษย์จริงๆ ได้",
+          "sentence": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+          "blankWord": "prediction",
+          "thai": "แพลตฟอร์มการทำนายกำลังเผชิญกับการตรวจสอบที่เพิ่มมากขึ้นหลังจากที่ผู้ใช้ดูเหมือนจะจ่ายเงินจากการเดิมพันที่มีการโต้เถียง",
           "options": [
-            "warning",
-            "human",
-            "call",
-            "bot"
+            "death",
+            "passes",
+            "prediction",
+            "market"
           ]
         },
         {
-          "sentence": "Experts gave a serious warning about using this technology.",
-          "blankWord": "warning",
-          "thai": "ผู้เชี่ยวชาญให้คำเตือนที่จริงจังเกี่ยวกับการใช้เทคโนโลยีนี้",
+          "sentence": "The privilege to hold a weekly market was invaluable for any feudal era burgh.",
+          "blankWord": "market",
+          "thai": "สิทธิพิเศษในการจัดตลาดประจำสัปดาห์นั้นมีค่ายิ่งสำหรับเมืองในยุคศักดินา",
           "options": [
-            "bot",
-            "warning",
-            "human",
-            "calls"
+            "market",
+            "passes",
+            "prediction",
+            "death"
           ]
         }
       ],
       "speakTasks": [
         {
-          "sentence": "AI bots can make phone calls for us.",
-          "thai": "บอท AI สามารถโทรศัพท์แทนเราได้",
-          "pronounceTip": "ออกเสียงคำว่า phone และ calls ให้เชื่อมต่อกันเบาๆ"
+          "sentence": "US passes bill to ban prediction market bets on death and war.",
+          "thai": "สหรัฐฯ ผ่านร่างกฎหมายห้ามเดิมพันตลาดทำนายความตายและสงคราม",
+          "pronounceTip": "กดฟังเสียงช้า 0.7x แล้วเน้นออกเสียงท้ายคำให้ชัดครับ"
         },
         {
-          "sentence": "We must listen to the expert warning.",
-          "thai": "พวกเราต้องฟังคำเตือนจากผู้เชี่ยวชาญ",
-          "pronounceTip": "เน้นเสียงหนักที่คำว่า expert และ warning"
+          "sentence": "US passes bill to ban prediction market bets on death and war.",
+          "thai": "สหรัฐฯ ผ่านร่างกฎหมายห้ามเดิมพันตลาดทำนายความตายและสงคราม",
+          "pronounceTip": "กดฟังเสียงช้า 0.7x แล้วเน้นออกเสียงท้ายคำให้ชัดครับ"
         },
         {
-          "sentence": "Technology is changing our daily lives fast.",
-          "thai": "เทคโนโลยีกำลังเปลี่ยนชีวิตประจำวันของเราอย่างรวดเร็ว",
-          "pronounceTip": "ออกเสียง s ท้ายคำว่า lives ให้ชัดเจน"
+          "sentence": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+          "thai": "แพลตฟอร์มการทำนายกำลังเผชิญกับการตรวจสอบที่เพิ่มมากขึ้นหลังจากที่ผู้ใช้ดูเหมือนจะจ่ายเงินจากการเดิมพันที่มีการโต้เถียง",
+          "pronounceTip": "กดฟังเสียงช้า 0.7x แล้วเน้นออกเสียงท้ายคำให้ชัดครับ"
         }
-      ],
-      "imageUrl": "",
-      "imageCredit": ""
+      ]
     },
     {
-      "id": "daily-2026-12-21-3",
+      "id": "daily-2026-12-22-3",
       "category": "daily",
       "categoryLabel": "ข่าวรายวัน",
       "isDaily": true,
       "source": "NPR News",
-      "sourceUrl": "https://www.npr.org/2026/12/21/847583087/frankie-valli-the-four-seasons-obituary",
-      "publishedDate": "2026-12-21",
-      "addedDate": "2026-12-21",
+      "sourceUrl": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+      "publishedDate": "2026-12-22",
+      "addedDate": "2026-12-22",
       "level": "B1",
-      "topic": "Famous Singer Passes Away",
-      "topicTh": "นักร้องชื่อดังระดับตำนานเสียชีวิต",
-      "root": "SINGER",
+      "topic": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+      "topicTh": "สภาคองเกรสทำให้การขายชิป Nvidia ไปยังประเทศจีนทำได้ยากขึ้น นี่คือสิ่งที่อยู่ในใบเรียกเก็บเงิน",
+      "root": "CONGRESS",
       "icon": "📰",
-      "imageQuery": "microphone vintage music stage",
-      "rootMeaning": "นักร้อง",
-      "newsSummary": "Frankie Valli, the famous frontman of The Four Seasons, has died at 92. He recorded many hits and inspired a Broadway musical.",
-      "newsSummaryTh": "แฟรงกี้ วัลลี นักร้องนำชื่อดังแห่งวงเดอะ โฟร์ ซีซั่นส์ เสียชีวิตด้วยวัย 92 ปี เขาฝากผลงานเพลงฮิตไว้มากมายและเป็นแรงบันดาลใจให้ละครเพลงบรอดเวย์",
-      "rootTip": "จำคำว่า Singer (นักร้อง) ไว้ใช้พูดถึงศิลปินหรือคนร้องเพลงบ่อยๆ ในข่าวบันเทิง",
+      "imageUrl": "https://api.openverse.org/v1/images/5b79dca1-ae0e-44c7-b28c-dbf2e23d8450/thumb/",
+      "imageCredit": "Photo: SpeakerBoehner (BY-NC)",
+      "rootMeaning": "สภาคองเกรสทำให้การขายชิป Nvidia ไปยังประเทศจีนทำได้ยากขึ้น นี่คือสิ่งที่อยู่ในใบเรียกเก็บเงิน",
+      "newsSummary": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill. The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.",
+      "newsSummaryTh": "สภาคองเกรสทำให้การขายชิป Nvidia ไปยังประเทศจีนทำได้ยากขึ้น นี่คือสิ่งที่อยู่ในใบเรียกเก็บเงิน",
+      "rootTip": "ข่าวประจำวันจาก NPR News",
       "family": [
         {
-          "word": "singer",
+          "word": "congress",
           "pos": "n.",
-          "ipa": "/ˈsɪŋər/",
-          "thaiRead": "*ซิง*-เก้อร์",
-          "meaning": "นักร้อง",
-          "example": "He was a very popular singer in the 1960s.",
-          "exampleTh": "เขาเป็นนักร้องที่ได้รับความนิยมมากในยุค 1960",
-          "tip": "มาจากกริยา sing ที่แปลว่าร้องเพลง เติม -er กลายเป็นผู้กระทำ"
+          "ipa": "/ˈkɒŋˌɡɹɛs/",
+          "thaiRead": "",
+          "meaning": "รัฐสภา",
+          "example": "The National Congress of American Indians",
+          "exampleTh": "สภาแห่งชาติของชาวอเมริกันอินเดียน",
+          "tip": "คำศัพท์จากข่าว NPR News วันนี้ แตะฟังเสียงแล้วพูดตามครับ"
         },
         {
-          "word": "hit",
-          "pos": "n.",
-          "ipa": "/hɪt/",
-          "thaiRead": "ฮิท",
-          "meaning": "เพลงฮิต, ความสำเร็จ",
-          "example": "The band recorded dozens of hits during their career.",
-          "exampleTh": "วงดนตรีนี้บันทึกเสียงเพลงฮิตมากมายตลอดเส้นทางอาชีพของพวกเขา",
-          "tip": "ในบริบทเพลงหมายถึงเพลงที่ดังมากๆ"
+          "word": "harder",
+          "pos": "adj.",
+          "ipa": "/hɑːdə/",
+          "thaiRead": "",
+          "meaning": "ยากขึ้น",
+          "example": "hard evidence;  a hard requirement",
+          "exampleTh": "หลักฐานยาก;  ความต้องการที่ยากลำบาก",
+          "tip": "คำศัพท์จากข่าว NPR News วันนี้ แตะฟังเสียงแล้วพูดตามครับ"
         },
         {
-          "word": "group",
+          "word": "chips",
           "pos": "n.",
-          "ipa": "/ɡruːp/",
-          "thaiRead": "กรุ๊ป",
-          "meaning": "กลุ่ม, วงดนตรี",
-          "example": "He was the leader of the famous music group.",
-          "exampleTh": "เขาเป็นหัวหน้าวงดนตรีชื่อดังกลุ่มนั้น",
-          "tip": "ใช้เรียกวงดนตรีหรือกลุ่มคนที่มีเป้าหมายเดียวกัน"
+          "ipa": "/tʃɪps/",
+          "thaiRead": "",
+          "meaning": "ชิป",
+          "example": "This cup has a chip in it.",
+          "exampleTh": "ถ้วยนี้มีชิปอยู่ในนั้น",
+          "tip": "คำศัพท์จากข่าว NPR News วันนี้ แตะฟังเสียงแล้วพูดตามครับ"
         },
         {
-          "word": "musical",
+          "word": "china",
           "pos": "n.",
-          "ipa": "/ˈmjuːzɪkl/",
-          "thaiRead": "*มิว*-ซิ-เกิล",
-          "meaning": "ละครเพลง",
-          "example": "His life story inspired a famous Broadway musical.",
-          "exampleTh": "เรื่องราวชีวิตของเขาเป็นแรงบันดาลใจให้ละครเพลงบรอดเวย์ชื่อดัง",
-          "tip": "ต่างจาก music ตรงที่ musical เป็นการแสดงละครที่มีการร้องเพลงประกอบ"
+          "ipa": "/tʃʌɪnə/",
+          "thaiRead": "",
+          "meaning": "จีน",
+          "example": "He set the table with china, cloth napkins, and crystal stemware.",
+          "exampleTh": "เขาจัดโต๊ะด้วยเครื่องลายคราม ผ้าเช็ดปาก และแก้วน้ำคริสตัล",
+          "tip": "คำศัพท์จากข่าว NPR News วันนี้ แตะฟังเสียงแล้วพูดตามครับ"
         }
       ],
       "listenTasks": [
         {
-          "sentence": "The famous singer recorded many hit songs in his life.",
-          "blankWord": "singer",
-          "thai": "นักร้องชื่อดังได้บันทึกเพลงฮิตไว้มากมายในชีวิตของเขา",
+          "sentence": "The National Congress of American Indians",
+          "blankWord": "congress",
+          "thai": "สภาแห่งชาติของชาวอเมริกันอินเดียน",
           "options": [
-            "player",
-            "singer",
-            "writer",
-            "actor"
+            "congress",
+            "china",
+            "harder",
+            "chips"
           ]
         },
         {
-          "sentence": "They played their biggest hit song at the concert.",
-          "blankWord": "hit",
-          "thai": "พวกเขาเล่นเพลงฮิตที่สุดในคอนเสิร์ต",
+          "sentence": "Congress just made it harder to sell Nvidia chips to China.",
+          "blankWord": "harder",
+          "thai": "สภาคองเกรสทำให้การขายชิป Nvidia ไปยังประเทศจีนทำได้ยากขึ้น",
           "options": [
-            "hit",
-            "loud",
-            "bad",
-            "slow"
+            "harder",
+            "chips",
+            "congress",
+            "china"
           ]
         },
         {
-          "sentence": "His life story inspired a popular Broadway musical.",
-          "blankWord": "musical",
-          "thai": "เรื่องราวชีวิตของเขาเป็นแรงบันดาลใจให้ละครเพลงบรอดเวย์ยอดนิยม",
+          "sentence": "Today's report talks about chips in the news.",
+          "blankWord": "chips",
+          "thai": "รายงานวันนี้พูดถึงชิปในข่าว",
           "options": [
-            "musical",
-            "drama",
-            "novel",
-            "movie"
+            "harder",
+            "congress",
+            "chips",
+            "china"
           ]
         }
       ],
       "speakTasks": [
         {
-          "sentence": "Frankie Valli was a legendary singer and performer.",
-          "thai": "แฟรงกี้ วัลลี เป็นนักร้องและผู้แสดงระดับตำนาน",
-          "pronounceTip": "เน้นเสียงหนักที่คำว่า *เลเจนด์-เดอ-รี* (legendary) และคำว่า *ซิง-เก้อร์* (singer)"
+          "sentence": "Congress just made it harder to sell Nvidia chips to China. Here's.",
+          "thai": "สภาคองเกรสทำให้การขายชิป Nvidia ไปยังประเทศจีนทำได้ยากขึ้น นี่..",
+          "pronounceTip": "กดฟังเสียงช้า 0.7x แล้วเน้นออกเสียงท้ายคำให้ชัดครับ"
         },
         {
-          "sentence": "The band recorded many great hits in the sixties.",
-          "thai": "วงดนตรีนี้บันทึกเพลงฮิตยอดเยี่ยมไว้มากมายในยุค 60s",
-          "pronounceTip": "ออกเสียงพยัญชนะท้าย s ในคำว่า hits และ sixties ให้ชัดเจน"
+          "sentence": "Congress just made it harder to sell Nvidia chips to China.",
+          "thai": "สภาคองเกรสทำให้การขายชิป Nvidia ไปยังประเทศจีนทำได้ยากขึ้น",
+          "pronounceTip": "กดฟังเสียงช้า 0.7x แล้วเน้นออกเสียงท้ายคำให้ชัดครับ"
         },
         {
-          "sentence": "His amazing music inspired people around the world.",
-          "thai": "ดนตรีอันยอดเยี่ยมของเขาสร้างแรงบันดาลใจให้ผู้คนทั่วโลก",
-          "pronounceTip": "เชื่อมเสียงคำว่า inspired เข้ากับ people เป็น in-spire-dpeople เล็กน้อย"
+          "sentence": "Here's what's in the bill.",
+          "thai": "นี่คือสิ่งที่อยู่ในใบเรียกเก็บเงิน",
+          "pronounceTip": "กดฟังเสียงช้า 0.7x แล้วเน้นออกเสียงท้ายคำให้ชัดครับ"
         }
-      ],
-      "imageUrl": "https://api.openverse.org/v1/images/4078f162-3e0b-406b-b618-221ef93ba511/thumb/",
-      "imageCredit": "Photo: lincolnblues (BY-NC-ND)"
+      ]
     }
   ]
 }

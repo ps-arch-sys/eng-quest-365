@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-21",
-  "updatedAtIso": "2026-12-21T15:14:07+07:00",
-  "totalSets": 2,
-  "totalWords": 10,
+  "updatedAt": "2026-12-22",
+  "updatedAtIso": "2026-12-22T10:40:14+07:00",
+  "totalSets": 3,
+  "totalWords": 15,
   "sets": [
     {
       "id": "vc-2026-12-21-1",
@@ -151,6 +151,81 @@
           "exampleTh": "ฉันหิวและอยากทานอาหารสักหน่อย",
           "blankSent": "I am ____ and want some food.",
           "tip": "ท้องร้องจ๊อกๆ เพราะ 'ฮังกรี' (หิวข้าว)"
+        }
+      ]
+    },
+    {
+      "id": "vc-2026-12-22-1",
+      "level": "A1",
+      "icon": "🍜",
+      "addedDate": "2026-12-22",
+      "title": "Food & Cafe Orders",
+      "titleTh": "ศัพท์สั่งอาหาร เครื่องดื่ม และรสชาติ",
+      "words": [
+        {
+          "word": "order",
+          "pos": "v.",
+          "ipa": "/ˈɔːr.dər/",
+          "thaiRead": "*อ๊อร์*-เดอะ",
+          "meaning": "สั่งอาหาร",
+          "chunk": "ready to order",
+          "chunkTh": "พร้อมสั่งอาหารแล้ว",
+          "example": "Are you ready to order now?",
+          "exampleTh": "คุณพร้อมสั่งอาหารตอนนี้เลยไหมครับ",
+          "blankSent": "Are you ready to ____ now?",
+          "tip": "เน้นเสียงพยางค์แรกว่า อ๊อร์ และไม่ออกเสียง เออ ยาวเกินไป"
+        },
+        {
+          "word": "drink",
+          "pos": "n.",
+          "ipa": "/drɪŋk/",
+          "thaiRead": "*ดริงก์*",
+          "meaning": "เครื่องดื่ม",
+          "chunk": "cold drink",
+          "chunkTh": "เครื่องดื่มเย็น",
+          "example": "Would you like a cold drink?",
+          "exampleTh": "คุณอยากรับเครื่องดื่มเย็นๆ ไหมครับ",
+          "blankSent": "Would you like a cold ____?",
+          "tip": "ออกเสียง ดร ควบกล้ำให้ชัด และลงท้ายด้วยเสียง ค เบาๆ ในลำคอ"
+        },
+        {
+          "word": "sweet",
+          "pos": "adj.",
+          "ipa": "/swiːt/",
+          "thaiRead": "*สวีต*",
+          "meaning": "หวาน",
+          "chunk": "too sweet",
+          "chunkTh": "หวานเกินไป",
+          "example": "This iced tea is too sweet.",
+          "exampleTh": "ชาเย็นแก้วนี้หวานเกินไปหน่อย",
+          "blankSent": "This iced tea is too ____.",
+          "tip": "ลากเสียงสระอียาวๆ ไม่ตัดเสียงสั้น และลงท้ายด้วยเสียง ท"
+        },
+        {
+          "word": "spicy",
+          "pos": "adj.",
+          "ipa": "/ˈspaɪ.si/",
+          "thaiRead": "*สไป๊*-ซี",
+          "meaning": "เผ็ด",
+          "chunk": "not too spicy",
+          "chunkTh": "ไม่เผ็ดมากเกินไป",
+          "example": "Please do not make it spicy.",
+          "exampleTh": "ช่วยทำแบบไม่เผ็ดด้วยนะคะ",
+          "blankSent": "Please do not make it ____.",
+          "tip": "เน้นน้ำหนักเสียงที่พยางค์แรก สไป๊ แล้วทอดเสียง ซี เบาๆ"
+        },
+        {
+          "word": "bill",
+          "pos": "n.",
+          "ipa": "/bɪl/",
+          "thaiRead": "*บิล*",
+          "meaning": "ใบเรียกเก็บเงิน",
+          "chunk": "pay the bill",
+          "chunkTh": "จ่ายเงินค่าอาหาร",
+          "example": "Can we have the bill, please?",
+          "exampleTh": "ขอบิลเก็บเงินด้วยครับ",
+          "blankSent": "Can we have the ____, please?",
+          "tip": "ตัว l ตัวสะกด ให้ยกปลายลิ้นขึ้นไปแตะหลังฟันบนเสมอ"
         }
       ]
     }

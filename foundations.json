@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-21",
-  "updatedAtIso": "2026-12-21T15:14:07+07:00",
-  "totalCount": 2,
+  "updatedAt": "2026-12-22",
+  "updatedAtIso": "2026-12-22T10:40:14+07:00",
+  "totalCount": 3,
   "lessons": [
     {
       "id": "fd-2026-12-21-1",
@@ -142,6 +142,77 @@
           "structureHint": "There is + [คำนามนับไม่ได้] + [___]",
           "firstLetterHint": "T____ i_ w____ i_ t___ g_____.",
           "tip": "น้ำนับไม่ได้ ถือว่าเป็นเอกพจน์ ใช้ There is เสมอ"
+        }
+      ]
+    },
+    {
+      "id": "fd-2026-12-22-1",
+      "step": 7,
+      "level": "A1",
+      "icon": "❓",
+      "addedDate": "2026-12-22",
+      "title": "WH- QUESTIONS (WHAT / WHERE / WHEN)",
+      "titleTh": "ตั้งคำถามพื้นฐานโดยไม่เรียงคำผิด",
+      "formula": "Wh- (What/Where/When) + do/does + คนทำ + การกระทำ?",
+      "wrongEx": "Where you work?",
+      "rightEx": "Where do you work?",
+      "ruleTip": "ภาษาไทยถามว่า 'คุณทำงานที่ไหน' ได้เลย แต่ภาษาอังกฤษต้องมี do หรือ does มาคั่นตรงกลางเสมอ จำง่ายๆ: Wh- ตามด้วย do ก่อนค่อยใส่คนทำ",
+      "blindTasks": [
+        {
+          "sentence": "What do you do on weekends?",
+          "thai": "คุณทำอะไรในวันหยุดสุดสัปดาห์",
+          "options": [
+            "คุณทำงานอะไรในวันธรรมดา",
+            "คุณทำอะไรในวันหยุดสุดสัปดาห์",
+            "วันหยุดนี้คุณว่างไหม",
+            "คุณไปที่ไหนในวันหยุดสุดสัปดาห์"
+          ],
+          "note": "What do you มักถูกรวบเสียงเร็วมากจนได้ยินเป็น 'ว็อด-เดอะ-ยู' หรือ 'ว็อต-ชู' จนจับคำว่า do ไม่ทัน"
+        },
+        {
+          "sentence": "Where do you want to eat?",
+          "thai": "คุณอยากไปกินข้าวที่ไหน",
+          "options": [
+            "ร้านอาหารเปิดกี่โมง",
+            "คุณอยากไปกินข้าวที่ไหน",
+            "คุณชอบกินอาหารอะไร",
+            "คุณกินข้าวเที่ยงมาหรือยัง"
+          ],
+          "note": "Where do you ออกเสียงเชื่อมเป็น 'แวร์-เดอะ-ยู' และ want to มักกร่อนเสียงติดกันเป็น 'วอน-นะ' (wanna)"
+        },
+        {
+          "sentence": "When does the train arrive here?",
+          "thai": "รถไฟมาถึงที่นี่กี่โมง",
+          "options": [
+            "สถานีรถไฟอยู่ที่ไหน",
+            "รถไฟขบวนนี้ไปที่ไหน",
+            "รถไฟมาถึงที่นี่กี่โมง",
+            "ตั๋วรถไฟราคาเท่าไหร่"
+          ],
+          "note": "When does the ถูกพูดรวบเสียงสั้นเป็น 'เว็น-ดัซ-เดอะ' อย่ารอฟังแยกทีละคำเพราะเสียงจะกลืนกัน"
+        }
+      ],
+      "recallTasks": [
+        {
+          "thai": "คุณอาศัยอยู่ที่ไหน",
+          "sentence": "Where do you live now?",
+          "structureHint": "Where + do you + [กริยา] + [ตอนนี้]?",
+          "firstLetterHint": "W____ d_ y__ l___ n__?",
+          "tip": "รวบเสียง Where do you ให้เร็วว่า 'แวร์-เดอะ-ยู' แล้วลงน้ำหนักที่ live"
+        },
+        {
+          "thai": "คุณต้องการอะไรสำหรับมื้อเช้า",
+          "sentence": "What do you want for breakfast?",
+          "structureHint": "What + do you + [กริยา] + [สำหรับมื้อเช้า]?",
+          "firstLetterHint": "W___ d_ y__ w___ f__ b________?",
+          "tip": "breakfast ให้ออกเสียงว่า 'เบร็ค-เฟิสต์' พยางค์หลังเบาๆ อย่าพูดว่า เบรก-ฟาสต์"
+        },
+        {
+          "thai": "การประชุมเริ่มกี่โมง",
+          "sentence": "When does the meeting start?",
+          "structureHint": "When + does + [ประธาน] + [กริยา]?",
+          "firstLetterHint": "W___ d___ t__ m______ s____?",
+          "tip": "meeting เป็นประธานเอกพจน์ 1 สิ่ง จึงต้องใช้ does ออกเสียงว่า 'เว็น-ดัซ-เดอะ-มีท-ทิ่ง'"
         }
       ]
     }

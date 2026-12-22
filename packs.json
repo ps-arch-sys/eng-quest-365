@@ -1,8 +1,122 @@
 {
-  "updatedAt": "2026-12-21",
-  "updatedAtIso": "2026-12-21T15:14:07+07:00",
-  "totalCount": 4,
+  "updatedAt": "2026-12-22",
+  "updatedAtIso": "2026-12-22T10:40:14+07:00",
+  "totalCount": 5,
   "lessons": [
+    {
+      "id": "media-2026-12-22-1",
+      "category": "media",
+      "categoryLabel": "หนัง & เพลง",
+      "isDaily": false,
+      "source": "Movies & Songs",
+      "addedDate": "2026-12-22",
+      "level": "A2-B1",
+      "topic": "Chasing Dreams in Movies",
+      "topicTh": "วลีปลุกใจวิ่งตามฝันฉบับภาพยนตร์",
+      "root": "KEEP MOVING FORWARD",
+      "icon": "🎬",
+      "imageQuery": "running track runner sunrise",
+      "rootMeaning": "ก้าวต่อไปข้างหน้า ไม่ยอมแพ้",
+      "newsSummary": "Coach: You had a tough setback today, but remember this. When life knocks you down, you must keep moving forward.",
+      "newsSummaryTh": "โค้ช: วันนี้เจอบทเรียนที่ยากลำบากหน่อยนะ แต่จำไว้ว่าเมื่อไหร่ที่ชีวิตทำให้เราล้มลง เราต้องก้าวต่อไปข้างหน้า (ฟีลหนังให้พลังใจอย่าง Rocky หรือ Meet the Robinsons เวลาตัวละครโดนปฏิเสธแต่เลือกสู้ต่อ)",
+      "rootTip": "วลีนี้ใช้ปลอบใจและกระตุ้นพลังบวกให้เพื่อนหรือตัวเองได้ดีมาก ให้ความรู้สึกมั่นคง สุภาพ และไม่ยอมจำนนต่ออุปสรรค",
+      "family": [
+        {
+          "word": "go for it",
+          "pos": "phrase",
+          "ipa": "/ɡoʊ fɔːr ɪt/",
+          "thaiRead": "โก ฟอร์ *อิท*",
+          "meaning": "ลุยเลย / คว้าโอกาสไว้เลย",
+          "example": "If you really want that job, go for it!",
+          "exampleTh": "ถ้าเธออยากได้งานนั้นจริงๆ ก็ลุยเลยสิ!",
+          "tip": "ออกเสียงเชื่อม 'for it' เป็น 'ฟอ-หริท' เบาๆ จะฟังดูเป็นธรรมชาติมาก"
+        },
+        {
+          "word": "make it count",
+          "pos": "phrase",
+          "ipa": "/meɪk ɪt kaʊnt/",
+          "thaiRead": "เมค อิท *เคานต์*",
+          "meaning": "ใช้ชีวิตให้คุ้มค่า / ทำให้มีความหมาย",
+          "example": "Today is a gift, so make it count.",
+          "exampleTh": "วันนี้คือของขวัญ ดังนั้นจงใช้มันให้คุ้มค่านะ",
+          "tip": "วลีระดับตำนานจากหนัง Titanic อย่าลืมออกเสียงท้ายคำว่า count ให้มีเสียง /t/ ชัดเจน"
+        },
+        {
+          "word": "hang in there",
+          "pos": "phrase",
+          "ipa": "/hæŋ ɪn ðer/",
+          "thaiRead": "แฮง อิน *แดร์*",
+          "meaning": "อดทนไว้นะ / อย่ายอมแพ้นะ",
+          "example": "I know you are tired, but hang in there.",
+          "exampleTh": "ฉันรู้ว่าเธอกำลังเหนื่อย แต่อดทนสู้ไว้นะ",
+          "tip": "เป็นสำนวนยอดนิยมที่ฝรั่งใช้พูดแทนคำว่า 'สู้ๆ นะ' ที่คนไทยคุ้นเคย"
+        },
+        {
+          "word": "reach for the stars",
+          "pos": "phrase",
+          "ipa": "/riːtʃ fɔːr ðə stɑːrz/",
+          "thaiRead": "รีช ฟอร์ เดอะ *สตาร์ซ*",
+          "meaning": "ตั้งเป้าหมายให้ยิ่งใหญ่ / คว้าฝันสูงสุด",
+          "example": "You are talented enough to reach for the stars.",
+          "exampleTh": "เธอมีความสามารถมากพอที่จะคว้าฝันสูงสุดได้",
+          "tip": "คำว่า reach ลงท้ายด้วยเสียง 'ช' เบาๆ และ stars มีเสียง 'ซ/ส' ตอนท้ายเสมอ"
+        }
+      ],
+      "listenTasks": [
+        {
+          "sentence": "No matter what happens, you must keep moving forward.",
+          "blankWord": "keep moving forward",
+          "thai": "ไม่ว่าจะเกิดอะไรขึ้น คุณต้องก้าวต่อไปข้างหน้า",
+          "options": [
+            "give up immediately",
+            "keep moving forward",
+            "stay behind today",
+            "turn around quickly"
+          ]
+        },
+        {
+          "sentence": "This audition is your big chance, so go for it!",
+          "blankWord": "go for it",
+          "thai": "การออดิชันครั้งนี้คือโอกาสสำคัญ ลุยให้เต็มที่เลย!",
+          "options": [
+            "run from it",
+            "go for it",
+            "drop it now",
+            "hide from it"
+          ]
+        },
+        {
+          "sentence": "Work is stressful right now, but please hang in there.",
+          "blankWord": "hang in there",
+          "thai": "ช่วงนี้งานอาจจะตึงเครียด แต่อดทนสู้อีกนิดนะ",
+          "options": [
+            "sleep all day",
+            "walk right here",
+            "hang in there",
+            "leave the room"
+          ]
+        }
+      ],
+      "speakTasks": [
+        {
+          "sentence": "Every single day is a chance to make it count.",
+          "thai": "ทุกๆ วันคือโอกาสในการทำให้ชีวิตมีความหมาย",
+          "pronounceTip": "เน้นเสียงหนักที่ Every, chance และ count เพื่อให้อารมณ์ประโยคดูมุ่งมั่น"
+        },
+        {
+          "sentence": "Do not give up now, just keep moving forward.",
+          "thai": "อย่าเพิ่งยอมแพ้ตอนนี้นะ แค่ก้าวต่อไปข้างหน้าเรื่อยๆ",
+          "pronounceTip": "เชื่อมเสียง keep เข้ากับ moving และผ่อนเสียง forward ลงช่วงท้ายประโยค"
+        },
+        {
+          "sentence": "Believe in yourself and always reach for the stars.",
+          "thai": "จงเชื่อมั่นในตัวเองและตั้งเป้าหมายให้ยิ่งใหญ่เสมอ",
+          "pronounceTip": "คำว่า stars ให้ออกเสียงยาวสระ 'อา' และลงท้ายด้วยเสียงลมสั่นเบาๆ"
+        }
+      ],
+      "imageUrl": "https://api.openverse.org/v1/images/c2f86ad2-41a8-4586-91cc-1e02de0a5fa0/thumb/",
+      "imageCredit": "Photo: Fuzzy Gerdes (BY)"
+    },
     {
       "id": "life-2026-12-21-1",
       "category": "life",
