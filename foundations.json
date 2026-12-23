@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-22",
-  "updatedAtIso": "2026-12-22T10:40:14+07:00",
-  "totalCount": 3,
+  "updatedAt": "2026-12-23",
+  "updatedAtIso": "2026-12-23T10:03:31+07:00",
+  "totalCount": 4,
   "lessons": [
     {
       "id": "fd-2026-12-21-1",
@@ -213,6 +213,77 @@
           "structureHint": "When + does + [ประธาน] + [กริยา]?",
           "firstLetterHint": "W___ d___ t__ m______ s____?",
           "tip": "meeting เป็นประธานเอกพจน์ 1 สิ่ง จึงต้องใช้ does ออกเสียงว่า 'เว็น-ดัซ-เดอะ-มีท-ทิ่ง'"
+        }
+      ]
+    },
+    {
+      "id": "fd-2026-12-23-1",
+      "step": 8,
+      "level": "A1",
+      "icon": "🚫",
+      "addedDate": "2026-12-23",
+      "title": "SAYING NO POLITELY (DON'T / CAN'T)",
+      "titleTh": "ปฏิเสธและบอกสิ่งที่ทำไม่ได้อย่างเป็นธรรมชาติ",
+      "formula": "I'd love to, but... (ฉันอยากทำนะ แต่ว่า...) + เหตุผล",
+      "wrongEx": "No, I cannot do that because I am busy.",
+      "rightEx": "I'd love to, but I'm busy right now.",
+      "ruleTip": "คนไทยมักพูด 'No' ตรงๆ ซึ่งฟังดูแข็งเกินไป ลองเติมคำว่า 'I'd love to, but' ข้างหน้า จะช่วยให้การปฏิเสธนุ่มนวลและเป็นธรรมชาติขึ้นมากครับ",
+      "blindTasks": [
+        {
+          "sentence": "I'd love to, but I have to go.",
+          "thai": "ฉันก็อยากไปนะ แต่ฉันต้องไปแล้วล่ะ",
+          "options": [
+            "ฉันชอบนะแต่ฉันไม่ไป",
+            "ฉันไม่อยากไปไหนทั้งนั้น",
+            "ฉันก็อยากไปนะ แต่ฉันต้องไปแล้วล่ะ",
+            "ฉันต้องไปตอนนี้เพราะฉันอยาก"
+          ],
+          "note": "เสียง 'I'd love' จะเชื่อมติดกับ 'to' เป็น 'ไอ-ดลัฟ-ทู' และ 'have to' มักออกเสียงว่า 'ฮัฟ-ทู'"
+        },
+        {
+          "sentence": "I'm sorry, I can't eat spicy food.",
+          "thai": "ขอโทษด้วยนะ ฉันกินอาหารเผ็ดไม่ได้",
+          "options": [
+            "ฉันกินเผ็ดได้แต่วันนี้ไม่กิน",
+            "ฉันขอโทษฉันชอบกินเผ็ด",
+            "ขอโทษนะเผ็ดเกินไปฉันไม่กิน",
+            "ขอโทษด้วยนะ ฉันกินอาหารเผ็ดไม่ได้"
+          ],
+          "note": "คำว่า 'I'm sorry' มักพูดรวบสั้นๆ ว่า 'อัม-ซอ-รี่' และ 'can't' มักออกเสียงสั้นๆ เน้นเสียงที (t)"
+        },
+        {
+          "sentence": "I'm afraid I don't drink coffee.",
+          "thai": "เกรงว่าฉันจะไม่ดื่มกาแฟนะ",
+          "options": [
+            "ฉันดื่มกาแฟไม่ได้เลย",
+            "ฉันกลัวการดื่มกาแฟมาก",
+            "ฉันไม่ชอบกาแฟช่วยด้วย",
+            "เกรงว่าฉันจะไม่ดื่มกาแฟนะ"
+          ],
+          "note": "สำนวน 'I'm afraid' เป็นวิธีปฏิเสธที่สุภาพมากๆ ไม่ได้แปลว่ากลัวนะ"
+        }
+      ],
+      "recallTasks": [
+        {
+          "thai": "ฉันอยากช่วยนะ แต่ฉันทำไม่ได้",
+          "sentence": "I'd love to help, but I can't.",
+          "structureHint": "I'd love to + [___], but I can't.",
+          "firstLetterHint": "I'd l____ t__ h____, b__ I c_____.",
+          "tip": "เน้นเสียงคำว่า 'love' และ 'help' ให้ชัด แล้วเสียง 't' ใน but จะกลืนหายไปเบาๆ"
+        },
+        {
+          "thai": "ขอโทษที วันนี้ฉันไม่ว่าง",
+          "sentence": "I'm sorry, I'm busy today.",
+          "structureHint": "I'm sorry, + I'm [___] today.",
+          "firstLetterHint": "I'm s____, I'm b____ t____.",
+          "tip": "ออกเสียงเชื่อม 'I'm' กับ 'busy' ให้ลื่นไหล ไม่ต้องหยุดสะดุด"
+        },
+        {
+          "thai": "ฉันไม่ดื่มแอลกอฮอล์ ขอบคุณนะ",
+          "sentence": "I don't drink alcohol, thank you.",
+          "structureHint": "I don't + [___], thank you.",
+          "firstLetterHint": "I d____ d____ a_____, t____ y___.",
+          "tip": "เสียง 'don't' มักออกเสียงเป็น 'โด๊น' แบบไม่เน้นตัวทีตอนท้าย"
         }
       ]
     }

@@ -1,8 +1,236 @@
 {
-  "updatedAt": "2026-12-22",
-  "updatedAtIso": "2026-12-22T10:40:14+07:00",
-  "totalCount": 5,
+  "updatedAt": "2026-12-23",
+  "updatedAtIso": "2026-12-23T10:03:31+07:00",
+  "totalCount": 7,
   "lessons": [
+    {
+      "id": "life-2026-12-23-1",
+      "category": "life",
+      "categoryLabel": "ชีวิตประจำวัน & งาน",
+      "isDaily": false,
+      "source": "Real-Life & Work",
+      "addedDate": "2026-12-23",
+      "level": "A2-B1",
+      "topic": "Could You Say That Slower?",
+      "topicTh": "ขอให้พูดช้าลงหน่อย พูดแบบนี้เลย!",
+      "root": "SPEAK A BIT SLOWER",
+      "icon": "💬",
+      "imageQuery": "office meeting colleague listening carefully",
+      "rootMeaning": "พูดให้ช้าลงหน่อยได้ไหม",
+      "newsSummary": "Colleague: Let's review the quarterly revenue projections and optimize our marketing funnel right now. You: Wait, could you speak a bit slower, please? I want to make sure I catch everything.",
+      "newsSummaryTh": "เพื่อนร่วมงานพูดรัวภาษาอังกฤษใส่จนฟังไม่ทัน เราสามารถขอให้เขาพูดช้าลงอย่างสุภาพด้วยประโยคนี้ ช่วยลดความกดดันได้ดีมาก",
+      "rootTip": "เวลาฝรั่งพูดเร็วแล้วเราฟังไม่ทัน อย่าเพิ่งตกใจ แค่ใช้รอยยิ้มและน้ำเสียงสุภาพขอให้เขาพูดช้าลง พวกเขาพร้อมยินดีช่วยแน่นอน",
+      "family": [
+        {
+          "word": "speak a bit slower",
+          "pos": "phrase",
+          "ipa": "/spiːk ə bɪt ˈsloʊ.ər/",
+          "thaiRead": "สปีค *อะ* บิด *สลัวะ* เริ่",
+          "meaning": "พูดให้ช้าลงอีกนิดหน่อย",
+          "example": "Could you speak a bit slower? My English is still improving.",
+          "exampleTh": "ช่วยพูดช้าลงหน่อยได้ไหม ภาษาอังกฤษฉันกำลังพัฒนาอยู่",
+          "tip": "คำว่า bit กับ slower มักจะเชื่อมเสียงกันเป็น bit slower"
+        },
+        {
+          "word": "say that again",
+          "pos": "phrase",
+          "ipa": "/seɪ ðæt əˈɡen/",
+          "thaiRead": "เซย์ แดท อะ*เกน*",
+          "meaning": "พูดใหม่อีกครั้งซิ",
+          "example": "I didn't catch that. Could you say that again?",
+          "exampleTh": "ฉันฟังไม่ทัน ช่วยพูดใหม่อีกรอบได้ไหม",
+          "tip": "ใช้เมื่อหลุดโฟกัสและต้องการฟังประโยคเดิมซ้ำอีกครั้ง"
+        },
+        {
+          "word": "come again",
+          "pos": "phrase",
+          "ipa": "/kʌm əˈɡen/",
+          "thaiRead": "คัม อะ*เกน*",
+          "meaning": "อะไรนะ พูดใหม่อีกรอบนะ (แบบเป็นกันเอง)",
+          "example": "Come again? I missed the last part of your sentence.",
+          "exampleTh": "ว่ายังไงนะ ฉันพลาดประโยคช่วงท้ายของคุณไป",
+          "tip": "เป็นสำนวนพูดคุยกับเพื่อนหรือคนที่สนิทกันในที่ทำงาน"
+        },
+        {
+          "word": "run that by me",
+          "pos": "phrase",
+          "ipa": "/rʌn ðæt baɪ miː/",
+          "thaiRead": "รัน แดท บาย มี",
+          "meaning": "ช่วยอธิบายเรื่องนั้นให้ฟังอีกรอบสิ",
+          "example": "Could you run that by me one more time?",
+          "exampleTh": "ช่วยอธิบายเรื่องนั้นให้ฉันฟังใหม่อีกรอบได้ไหม",
+          "tip": "เหมาะมากสำหรับใช้ในที่ประชุมเวลาเจอเรื่องงานซับซ้อน"
+        }
+      ],
+      "listenTasks": [
+        {
+          "sentence": "Could you please speak a bit slower for me?",
+          "blankWord": "speak a bit slower",
+          "thai": "ช่วยพูดช้าลงให้ฉันหน่อยได้ไหม",
+          "options": [
+            "speak very loudly",
+            "write it down",
+            "speak a bit slower",
+            "talk to someone else"
+          ]
+        },
+        {
+          "sentence": "Sorry, I missed that. Could you say that again?",
+          "blankWord": "say that again",
+          "thai": "ขอโทษทีฉันฟังไม่ทัน ช่วยพูดใหม่อีกครั้งได้ไหม",
+          "options": [
+            "call me later",
+            "turn it off",
+            "say that again",
+            "leave the room"
+          ]
+        },
+        {
+          "sentence": "That was a bit fast. Could you run that by me?",
+          "blankWord": "run that by me",
+          "thai": "เมื่อกี้เร็วไปหน่อย ช่วยอธิบายให้ฟังใหม่อีกรอบได้ไหม",
+          "options": [
+            "run that by me",
+            "buy lunch for me",
+            "clean my desk",
+            "show me your phone"
+          ]
+        }
+      ],
+      "speakTasks": [
+        {
+          "sentence": "Could you speak a bit slower, please?",
+          "thai": "ช่วยพูดให้ช้าลงหน่อยได้ไหมคะ/ครับ",
+          "pronounceTip": "เน้นเสียงที่คำว่า slower และใช้น้ำเสียงสูงขึ้นเล็กน้อยตอนท้ายเพื่อความสุภาพ"
+        },
+        {
+          "sentence": "I didn't quite catch that. Say it again?",
+          "thai": "ฉันจับใจความไม่ค่อยทัน พูดใหม่อีกทีได้ไหม",
+          "pronounceTip": "เชื่อมเสียง didn't กับ catch และออกเสียงคำว่า catch ให้ชัดเจน"
+        },
+        {
+          "sentence": "Could you run that by me one more time?",
+          "thai": "ช่วยทวนเรื่องนั้นให้ฟังใหม่อีกรอบได้ไหม",
+          "pronounceTip": "พูดคำว่า run that by me เป็นจังหวะต่อเนื่องโดยไม่ต้องเว้นวรรค"
+        }
+      ],
+      "imageUrl": "https://api.openverse.org/v1/images/9db682af-42d9-4736-8996-5cea32feafda/thumb/",
+      "imageCredit": "Photo: USDAgov (PDM)"
+    },
+    {
+      "id": "media-2026-12-23-1",
+      "category": "media",
+      "categoryLabel": "หนัง & เพลง",
+      "isDaily": false,
+      "source": "Movies & Songs",
+      "addedDate": "2026-12-23",
+      "level": "A2-B1",
+      "topic": "Singing Through The Storm",
+      "topicTh": "ร้องเพลงผ่านพ้นมรสุมชีวิต",
+      "root": "WEATHER THE STORM",
+      "icon": "🎶",
+      "imageQuery": "rainy window acoustic guitar cozy room",
+      "rootMeaning": "ผ่านพ้นช่วงเวลาที่ยากลำบากไปให้ได้",
+      "newsSummary": "We often hear songs about walking through heavy rain or dark clouds. When someone tells you they will help you weather the storm, it means they will stand by your side until things get better.",
+      "newsSummaryTh": "เรามักได้ยินเพลงสากลเปรียบเทียบปัญหาชีวิตกับฝนตกหรือเมฆฝน เวลาใครบอกว่าจะช่วยเรา weather the storm แปลว่าเขาพร้อมจะเคียงข้างจนกว่าเรื่องแย่ๆ จะผ่านพ้นไป อารมณ์เพลงซึ้งๆ ให้กำลังใจ",
+      "rootTip": "คำว่า weather ในที่นี้ไม่ได้แปลว่าสภาพอากาศ แต่เป็นคำกริยาแปลว่า 'อดทนผ่านพ้น' ใช้บ่อยมากทั้งในเพลงและหนังดราม่า",
+      "family": [
+        {
+          "word": "weather the storm",
+          "pos": "phrase",
+          "ipa": "/ˈweð.ɚ ðə stɔːrm/",
+          "thaiRead": "เวธ-*เดอะ*-สตอร์ม",
+          "meaning": "อดทนผ่านพ้นช่วงเวลาที่ยากลำบาก",
+          "example": "True friends will always help you weather the storm together.",
+          "exampleTh": "เพื่อนแท้จะคอยช่วยเหลือให้คุณผ่านพ้นช่วงเวลาแย่ๆ ไปด้วยกันเสมอ",
+          "tip": "ออกเสียงเชื่อมเสียง d ใน weather กับ the ให้กลวนเป็นเสียงเดียว"
+        },
+        {
+          "word": "right as rain",
+          "pos": "phrase",
+          "ipa": "/ˌraɪt əz ˈreɪn/",
+          "thaiRead": "ไรท์-แอส-*เรน*",
+          "meaning": "สบายดีมาก, กลับมาปกติสมบูรณ์",
+          "example": "Just take a short rest and you will feel right as rain.",
+          "exampleTh": "แค่นอนพักสักหน่อยแล้วคุณก็จะกลับมาสดชื่นกระปรี้กระเปร่าเหมือนเดิม",
+          "tip": "เป็นสำนวนเปรียบเทียบว่าหลังฝนตกอากาศจะสดใส เหมือนร่างกายที่หายป่วย"
+        },
+        {
+          "word": "chasing rainbows",
+          "pos": "phrase",
+          "ipa": "/ˈtʃeɪ.ɪŋ ˈreɪn.boʊz/",
+          "thaiRead": "เช-ซิ่ง-*เรน*-โบว์ส",
+          "meaning": "ไขว่คว้าหาความฝันที่อาจเป็นไปไม่ได้",
+          "example": "Stop chasing rainbows and focus on what is real today.",
+          "exampleTh": "เลิกเพ้อฝันลมๆ แล้งๆ แล้วหันมาสนใจความจริงในวันนี้เถอะ",
+          "tip": "ใช้เตือนสติเพื่อนๆ เวลาที่เขาคาดหวังอะไรที่เกินจริงเกินไป"
+        },
+        {
+          "word": "a ray of sunshine",
+          "pos": "phrase",
+          "ipa": "/ə reɪ əv ˈsʌn.ʃaɪn/",
+          "thaiRead": "อะ-*เรย์*-ออฟ-*ซัน*-ชาิน",
+          "meaning": "แสงสว่าง, คนที่ทำให้ยิ้มและมีความสุข",
+          "example": "Your smile is always a ray of sunshine in my gloomy day.",
+          "exampleTh": "รอยยิ้มของคุณคือแสงสว่างในวันที่หม่นหมองของฉันเสมอ",
+          "tip": "นำไปชมเพื่อนหรือคนรู้ใจเวลาที่เขาเข้ามาเติมเต็มพลังบวก"
+        }
+      ],
+      "listenTasks": [
+        {
+          "sentence": "We need to stay strong and weather the storm together.",
+          "blankWord": "weather the storm",
+          "thai": "พวกเราต้องเข้มแข็งและผ่านพ้นพายุนี้ไปด้วยกัน",
+          "options": [
+            "change the song",
+            "breathe in the smoke",
+            "gather the stone",
+            "weather the storm"
+          ]
+        },
+        {
+          "sentence": "Have a cup of warm tea and you will be right as rain.",
+          "blankWord": "right as rain",
+          "thai": "ดื่มชาร้อนๆ สักแก้วแล้วเธอจะอาการดีขึ้นเป็นปลิดทิ้ง",
+          "options": [
+            "right as rain",
+            "bright and clean",
+            "flight or plane",
+            "tight and plain"
+          ]
+        },
+        {
+          "sentence": "She brings a ray of sunshine into the office every morning.",
+          "blankWord": "a ray of sunshine",
+          "thai": "เธอคอยสร้างความสดใสและพลังบวกให้ที่ทำงานทุกเช้า",
+          "options": [
+            "a ray of sunshine",
+            "a sound of music",
+            "a piece of puzzle",
+            "a cup of coffee"
+          ]
+        }
+      ],
+      "speakTasks": [
+        {
+          "sentence": "I know we can weather the storm.",
+          "thai": "ฉันรู้ว่าพวกเราจะผ่านพ้นช่วงเวลานี้ไปได้",
+          "pronounceTip": "เน้นเสียงหนักที่คำว่า wea-ther และ storm เพื่อแสดงความมั่นใจ"
+        },
+        {
+          "sentence": "Don't worry, you will be right as rain tomorrow.",
+          "thai": "ไม่ต้องห่วง เดี๋ยวพรุ่งนี้เธอก็หายดีเป็นปกติแล้ว",
+          "pronounceTip": "รวบเสียง you will เป็น you'll เพื่อความไหลลื่นแบบเจ้าของภาษา"
+        },
+        {
+          "sentence": "You are a true ray of sunshine today.",
+          "thai": "วันนี้เธอสดใสเปล่งประกายมากๆ เลยนะ",
+          "pronounceTip": "เน้นเสียงสูงที่คำว่า sunshine เพื่อสื่อถึงความกระตือรือร้นและรอยยิ้ม"
+        }
+      ],
+      "imageUrl": "",
+      "imageCredit": ""
+    },
     {
       "id": "media-2026-12-22-1",
       "category": "media",

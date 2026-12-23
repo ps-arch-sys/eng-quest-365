@@ -1,353 +1,355 @@
 {
-  "updatedAt": "2026-12-22",
-  "updatedAtIso": "2026-12-22T10:40:14+07:00",
+  "updatedAt": "2026-12-23",
+  "updatedAtIso": "2026-12-23T10:03:31+07:00",
   "generator": "rss-gemini",
   "lessons": [
     {
-      "id": "daily-2026-12-22-1",
+      "id": "daily-2026-12-23-1",
       "category": "daily",
       "categoryLabel": "ข่าวรายวัน",
       "isDaily": true,
       "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "publishedDate": "2026-12-22",
-      "addedDate": "2026-12-22",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "publishedDate": "2026-12-23",
+      "addedDate": "2026-12-23",
       "level": "B1",
-      "topic": "US Chips and AI",
-      "topicTh": "สหรัฐฯ ควบคุมการส่งออกชิป AI",
-      "root": "RESTRICTION",
+      "topic": "Trump sells property deal",
+      "topicTh": "ทรัมป์ยืนยันดีลขายทรัพย์สิน",
+      "root": "PROPERTY",
       "icon": "📰",
-      "imageQuery": "microchip computer technology",
-      "rootMeaning": "การจำกัดหรือการควบคุม",
-      "newsSummary": "The US government passed new rules to stop sending advanced AI chips to other countries. Lawmakers want to keep their tech advantage over China.",
-      "newsSummaryTh": "รัฐบาลสหรัฐฯ ผ่านกฎใหม่เพื่อหยุดการส่งชิป AI ขั้นสูงไปยังต่างประเทศ สมาชิกรัฐสภาน้องต้องการรักษาความได้เปรียบด้านเทคโนโลยีเหนือจีน",
-      "rootTip": "คำว่า restriction มาจาก restrict ที่แปลว่าจำกัด จำง่ายๆ ว่าห้ามทำเกินขอบเขต",
+      "imageQuery": "historic building white house",
+      "rootMeaning": "ทรัพย์สินหรืออสังหาริมทรัพย์",
+      "newsSummary": "Donald Trump confirmed a deal to sell a historic property near the White House. Critics argue the price is too low, but officials say it followed the law.",
+      "newsSummaryTh": "โดนัลด์ ทรัมป์ ยืนยันข้อตกลงขายทรัพย์สินประวัติศาสตร์ใกล้ทำเนียบขาว ฝ่ายวิจารณ์มองว่าราคาถูกเกินไป แต่เจ้าหน้าที่ยืนยันว่าทำตามกฎหมาย",
+      "rootTip": "คำว่า property แปลว่า ทรัพย์สินหรืออสังหาริมทรัพย์ มักใช้บ่อยในข่าวธุรกิจและการเมือง",
       "family": [
         {
-          "word": "restriction",
+          "word": "property",
           "pos": "n.",
-          "ipa": "/rɪˈstrɪk.ʃən/",
-          "thaiRead": "ริส-*ทริค*-ชัน",
-          "meaning": "การจำกัด, การควบคุม",
-          "example": "The new trade restriction affects tech companies around the world.",
-          "exampleTh": "ข้อจำกัดทางการค้าใหม่ส่งผลกระทบต่อบริษัทเทคโนโลยีทั่วโลก",
-          "tip": "ลงเสียงเน้นที่พยางค์กลาง -tric-"
+          "ipa": "/ˈprɒp.ə.ti/",
+          "thaiRead": "*พร็อพ*-พะ-ทิ",
+          "meaning": "ทรัพย์สิน, อสังหาริมทรัพย์",
+          "example": "He bought a new property near the city center.",
+          "exampleTh": "เขาซื้ออสังหาริมทรัพย์แห่งใหม่ใกล้ใจกลางเมือง",
+          "tip": "ออกเสียงเน้นหนักที่พยางค์แรกให้ชัดเจน"
         },
         {
-          "word": "export",
-          "pos": "v.",
-          "ipa": "/ˈek.spɔːt/",
-          "thaiRead": "เอ็กซ์-*พอร์ต*",
-          "meaning": "ส่งออก",
-          "example": "Thailand can export many good products to other countries.",
-          "exampleTh": "ประเทศไทยสามารถส่งออกสินค้าดีๆ หลายอย่างไปยังประเทศอื่นได้",
-          "tip": "ตรงข้ามกับ import ที่แปลว่านำเข้า"
+          "word": "deal",
+          "pos": "n.",
+          "ipa": "/diːl/",
+          "thaiRead": "ดีล",
+          "meaning": "ข้อตกลง, การซื้อขาย",
+          "example": "Both companies finally signed a big business deal today.",
+          "exampleTh": "บริษัททั้งสองแห่งเซ็นสัญญาธุรกิจชิ้นใหญ่ในที่สุดวันนี้",
+          "tip": "เสียงสระอีลากยาวเล็กน้อย"
         },
         {
-          "word": "technology",
-          "pos": "n.",
-          "ipa": "/tekˈnɒl.ə.dʒi/",
-          "thaiRead": "เทค-*นอล*-อะ-จี้",
-          "meaning": "เทคโนโลยี",
-          "example": "Modern technology makes our daily life much easier and faster.",
-          "exampleTh": "เทคโนโลยีสมัยใหม่ทำให้ชีวิตประจำวันของเราง่ายและรวดเร็วขึ้นมาก",
-          "tip": "เน้นเสียงที่พยางค์ -nol-"
+          "word": "historic",
+          "pos": "adj.",
+          "ipa": "/hɪˈstɒr.ɪk/",
+          "thaiRead": "ฮิส-*ตอ*-ริค",
+          "meaning": "ทางประวัติศาสตร์",
+          "example": "We visited many historic buildings during our trip.",
+          "exampleTh": "เราไปเยี่ยมชมอาคารทางประวัติศาสตร์หลายแห่งระหว่างการเดินทาง",
+          "tip": "ระวังอย่าสับสนกับ historical ที่แปลว่าเกี่ยวกับประวัติศาสตร์ทั่วไป"
         },
         {
-          "word": "concern",
+          "word": "critic",
           "pos": "n.",
-          "ipa": "/kənˈsɜːn/",
-          "thaiRead": "คัน-*เซิร์น*",
-          "meaning": "ความกังวล",
-          "example": "Air pollution is a major concern for people living in big cities.",
-          "exampleTh": "มลพิษทางอากาศเป็นความกังวลหลักของคนที่อาศัยอยู่ในเมืองใหญ่",
-          "tip": "ออกเสียง c ตัวแรกเหมือนเสียง k"
+          "ipa": "/ˈkrɪt.ɪk/",
+          "thaiRead": "*คริท*-ทิค",
+          "meaning": "นักวิจารณ์, ผู้ติชม",
+          "example": "The movie received mixed reviews from every film critic.",
+          "exampleTh": "ภาพยนตร์เรื่องนี้ได้รับเสียงวิจารณ์ที่หลากหลายจากนักวิจารณ์ภาพยนตร์ทุกคน",
+          "tip": "เน้นเสียงหนักที่พยางค์แรก คริท"
         }
       ],
       "listenTasks": [
         {
-          "sentence": "The government announced a new restriction on advanced computer chips today.",
-          "blankWord": "restriction",
-          "thai": "รัฐบาลประกาศข้อจำกัดใหม่เกี่ยวกับชิปคอมพิวเตอร์ขั้นสูงในวันนี้",
+          "sentence": "Donald Trump confirmed a deal to sell the historic property.",
+          "blankWord": "property",
+          "thai": "โดนัลด์ ทรัมป์ ยืนยันข้อตกลงในการขายทรัพย์สินทางประวัติศาสตร์",
           "options": [
-            "restriction",
-            "production",
-            "protection",
-            "connection"
+            "historic",
+            "property",
+            "critic",
+            "deal"
           ]
         },
         {
-          "sentence": "Many countries want to export more technology products to global markets.",
-          "blankWord": "export",
-          "thai": "หลายประเทศต้องการส่งออกสินค้าเทคโนโลยีไปยังตลาดโลกมากขึ้น",
+          "sentence": "Both sides finally reached a good deal yesterday.",
+          "blankWord": "deal",
+          "thai": "ทั้งสองฝ่ายบรรลุข้อตกลงที่ดีในที่สุดเมื่อวานนี้",
           "options": [
-            "export",
-            "report",
-            "import",
-            "support"
+            "property",
+            "critic",
+            "deal",
+            "historic"
           ]
         },
         {
-          "sentence": "Fast technology growth creates great concern about future job markets.",
-          "blankWord": "concern",
-          "thai": "การเติบโตอย่างรวดเร็วของเทคโนโลยีสร้างความกังวลอย่างมากเกี่ยวกับตลาดงานในอนาคต",
+          "sentence": "Many critics think the price is too low.",
+          "blankWord": "critics",
+          "thai": "นักวิจารณ์หลายคนคิดว่าราคาต่ำเกินไป",
           "options": [
-            "concern",
-            "learn",
-            "pattern",
-            "return"
+            "property",
+            "historic",
+            "critics",
+            "deal"
           ]
         }
       ],
       "speakTasks": [
         {
-          "sentence": "The US passed strict rules on AI chips.",
-          "thai": "สหรัฐฯ ผ่านกฎระเบียบที่เข้มงวดเกี่ยวกับชิป AI",
-          "pronounceTip": "เน้นเสียงคำว่า strict และ chips ให้ชัดเจน"
+          "sentence": "Trump confirmed the property deal today.",
+          "thai": "ทรัมป์ยืนยันข้อตกลงทรัพย์สินในวันนี้",
+          "pronounceTip": "เน้นเสียงคำว่า property และ deal ให้ชัดเจน"
         },
         {
-          "sentence": "Tech companies must follow the export law.",
-          "thai": "บริษัทเทคโนโลยีต้องปฏิบัติตามกฎหมายการส่งออก",
-          "pronounceTip": "เชื่อมเสียงคำว่า tech กับ companies เข้าด้วยกัน"
+          "sentence": "Critics say the price is too low.",
+          "thai": "นักวิจารณ์บอกว่าราคาต่ำเกินไป",
+          "pronounceTip": "ออกเสียง s ท้ายคำว่า critics ให้ชัด"
         },
         {
-          "sentence": "People have concerns about future technology.",
-          "thai": "ผู้คนมีความกังวลเกี่ยวกับเทคโนโลยีในอนาคต",
-          "pronounceTip": "ออกเสียงตัว s ท้ายคำว่า concerns ให้ชัด"
+          "sentence": "This is a very historic building.",
+          "thai": "นี่คืออาคารที่มีความสำคัญทางประวัติศาสตร์มาก",
+          "pronounceTip": "เชื่อมเสียงคำว่า a กับ very ให้ลื่นไหล"
         }
       ],
-      "imageUrl": "https://api.openverse.org/v1/images/12f707f8-f656-4461-9b66-09c79224f907/thumb/",
-      "imageCredit": "Photo: dhammza (BY-NC-ND)"
+      "imageUrl": "https://api.openverse.org/v1/images/da5615d5-32b6-40f2-a17d-de5a23f11da6/thumb/",
+      "imageCredit": "Photo: Onasill - Bill Badzo - 149 Million Views - Thank Y (PDM)"
     },
     {
-      "id": "daily-2026-12-22-2",
+      "id": "daily-2026-12-23-2",
       "category": "daily",
       "categoryLabel": "ข่าวรายวัน",
       "isDaily": true,
       "source": "BBC Tech",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-      "publishedDate": "2026-12-22",
-      "addedDate": "2026-12-22",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+      "publishedDate": "2026-12-23",
+      "addedDate": "2026-12-23",
       "level": "B1",
-      "topic": "US passes bill to ban prediction market bets on death and war",
-      "topicTh": "สหรัฐฯ ผ่านร่างกฎหมายห้ามเดิมพันตลาดทำนายความตายและสงคราม",
-      "root": "PASSES",
-      "icon": "📰",
-      "imageUrl": "https://api.openverse.org/v1/images/5344d82c-dedd-49f6-82dc-32135a476891/thumb/",
-      "imageCredit": "Photo: MrHicks46 (BY-SA)",
-      "rootMeaning": "สหรัฐฯ ผ่านร่างกฎหมายห้ามเดิมพันตลาดทำนายความตายและสงคราม",
-      "newsSummary": "US passes bill to ban prediction market bets on death and war. Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-      "newsSummaryTh": "สหรัฐฯ ผ่านร่างกฎหมายห้ามเดิมพันตลาดทำนายความตายและสงคราม",
-      "rootTip": "ข่าวประจำวันจาก BBC Tech",
+      "topic": "Cheaper TV Prices Today",
+      "topicTh": "ทำไมทีวีราคาถูกลงสวนกระแสเงินเฟ้อ",
+      "root": "TELEVISION",
+      "icon": "📺",
+      "imageQuery": "modern smart television",
+      "rootMeaning": "โทรทัศน์ หรือ ทีวี",
+      "newsSummary": "While most items are getting more expensive today, televisions have actually become much cheaper and better. Technology improves fast, making new screens more affordable for everyone.",
+      "newsSummaryTh": "ในขณะที่ของส่วนใหญ่มีราคาแพงขึ้น แต่ทีวีกลับมีราคาถูกลงและดีขึ้น เทคโนโลยีพัฒนาอย่างรวดเร็วทำให้หน้าจอใหม่ๆ มีราคาที่ทุกคนเข้าถึงได้",
+      "rootTip": "คำว่า television ย่อได้เป็น TV และมักใช้พูดถึงหน้าจอความบันเทิงในบ้าน",
       "family": [
         {
-          "word": "passes",
-          "pos": "v.",
-          "ipa": "/ˈpɐːsəz/",
-          "thaiRead": "",
-          "meaning": "ผ่าน",
-          "example": "the passes of the Mississippi",
-          "exampleTh": "ทางผ่านของแม่น้ำมิสซิสซิปปี้",
-          "tip": "คำศัพท์จากข่าว BBC Tech วันนี้ แตะฟังเสียงแล้วพูดตามครับ"
+          "word": "price",
+          "pos": "n.",
+          "ipa": "/praɪs/",
+          "thaiRead": "ไพรส์",
+          "meaning": "ราคา",
+          "example": "The price of this new television is very good.",
+          "exampleTh": "ราคาของทีวีเครื่องใหม่นี้ดีมากๆ เลย",
+          "tip": "ออกเสียง 'ซ' สะกดท้ายคำให้ชัดเจน"
         },
         {
-          "word": "prediction",
-          "pos": "n.",
-          "ipa": "/pɹɪˈdɪkʃn/",
-          "thaiRead": "",
-          "meaning": "การทำนาย",
-          "example": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-          "exampleTh": "แพลตฟอร์มการทำนายกำลังเผชิญกับการตรวจสอบที่เพิ่มมากขึ้นหลังจากที่ผู้ใช้ดูเหมือนจะจ่ายเงินจากการเดิมพันที่มีการโต้เถียง",
-          "tip": "คำศัพท์จากข่าว BBC Tech วันนี้ แตะฟังเสียงแล้วพูดตามครับ"
+          "word": "expensive",
+          "pos": "adj.",
+          "ipa": "/ɪkˈspensɪv/",
+          "thaiRead": "อิค-*สเปน*-สิฟ",
+          "meaning": "ราคาแพง",
+          "example": "Most electronics are expensive, but TVs are getting cheaper.",
+          "exampleTh": "สินค้าอิเล็กทรอนิกส์ส่วนใหญ่ราคาแพง แต่ทีวีกำลังถูกลง",
+          "tip": "เน้นเสียงหนักที่พยางค์กลาง 'สเปน'"
         },
         {
-          "word": "market",
+          "word": "value",
           "pos": "n.",
-          "ipa": "/ˈmɑːkɪt/",
-          "thaiRead": "",
-          "meaning": "ตลาด",
-          "example": "The privilege to hold a weekly market was invaluable for any feudal era burgh.",
-          "exampleTh": "สิทธิพิเศษในการจัดตลาดประจำสัปดาห์นั้นมีค่ายิ่งสำหรับเมืองในยุคศักดินา",
-          "tip": "คำศัพท์จากข่าว BBC Tech วันนี้ แตะฟังเสียงแล้วพูดตามครับ"
+          "ipa": "/ˈvæluː/",
+          "thaiRead": "*แว้ว*-หลิว",
+          "meaning": "ความคุ้มค่า",
+          "example": "Buying this screen gives you great value for money.",
+          "exampleTh": "การซื้อหน้าจอนี้ทำให้คุณได้ความคุ้มค่ากับเงินที่จ่ายไป",
+          "tip": "ระวังออกเสียง v เป็น w ให้ทำปากจู๋ตอนออกเสียง v"
         },
         {
-          "word": "death",
-          "pos": "n.",
-          "ipa": "/diːθ/",
-          "thaiRead": "",
-          "meaning": "ความตาย",
-          "example": "The death of my grandmother saddened the whole family.",
-          "exampleTh": "การตายของคุณย่าทำให้ทั้งครอบครัวเสียใจ",
-          "tip": "คำศัพท์จากข่าว BBC Tech วันนี้ แตะฟังเสียงแล้วพูดตามครับ"
+          "word": "cheap",
+          "pos": "adj.",
+          "ipa": "/tʃiːp/",
+          "thaiRead": "ชีพ",
+          "meaning": "ราคาถูก",
+          "example": "You can find a cheap television online very easily.",
+          "exampleTh": "คุณสามารถหาซื้อทีวีราคาถูกทางออนไลน์ได้อย่างง่ายดาย",
+          "tip": "ลากเสียงสระอีให้ยาวเล็กน้อยก่อนปิดด้วยเสียง p"
         }
       ],
       "listenTasks": [
         {
-          "sentence": "the passes of the Mississippi",
-          "blankWord": "passes",
-          "thai": "ทางผ่านของแม่น้ำมิสซิสซิปปี้",
+          "sentence": "The price of televisions is lower than last year.",
+          "blankWord": "price",
+          "thai": "ราคาของโทรทัศน์ต่ำกว่าปีที่แล้ว",
           "options": [
-            "death",
-            "prediction",
-            "passes",
-            "market"
+            "price",
+            "value",
+            "cheap",
+            "expensive"
           ]
         },
         {
-          "sentence": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-          "blankWord": "prediction",
-          "thai": "แพลตฟอร์มการทำนายกำลังเผชิญกับการตรวจสอบที่เพิ่มมากขึ้นหลังจากที่ผู้ใช้ดูเหมือนจะจ่ายเงินจากการเดิมพันที่มีการโต้เถียง",
+          "sentence": "Most things are expensive, but televisions are cheaper now.",
+          "blankWord": "expensive",
+          "thai": "ของส่วนใหญ่ราคาแพง แต่ตอนนี้ทีวีราคาถูกลง",
           "options": [
-            "death",
-            "passes",
-            "prediction",
-            "market"
+            "expensive",
+            "value",
+            "cheap",
+            "price"
           ]
         },
         {
-          "sentence": "The privilege to hold a weekly market was invaluable for any feudal era burgh.",
-          "blankWord": "market",
-          "thai": "สิทธิพิเศษในการจัดตลาดประจำสัปดาห์นั้นมีค่ายิ่งสำหรับเมืองในยุคศักดินา",
+          "sentence": "Buying a modern smart screen offers great value.",
+          "blankWord": "value",
+          "thai": "การซื้อหน้าจออัจฉริยะสมัยใหม่มอบความคุ้มค่าอย่างมาก",
           "options": [
-            "market",
-            "passes",
-            "prediction",
-            "death"
+            "cheap",
+            "expensive",
+            "value",
+            "price"
           ]
         }
       ],
       "speakTasks": [
         {
-          "sentence": "US passes bill to ban prediction market bets on death and war.",
-          "thai": "สหรัฐฯ ผ่านร่างกฎหมายห้ามเดิมพันตลาดทำนายความตายและสงคราม",
-          "pronounceTip": "กดฟังเสียงช้า 0.7x แล้วเน้นออกเสียงท้ายคำให้ชัดครับ"
+          "sentence": "Televisions are getting cheaper today.",
+          "thai": "ทีวีมีราคาถูกลงในปัจจุบันนี้",
+          "pronounceTip": "เชื่อมเสียงคำว่า are กับ getting เข้าด้วยกันเบาๆ"
         },
         {
-          "sentence": "US passes bill to ban prediction market bets on death and war.",
-          "thai": "สหรัฐฯ ผ่านร่างกฎหมายห้ามเดิมพันตลาดทำนายความตายและสงคราม",
-          "pronounceTip": "กดฟังเสียงช้า 0.7x แล้วเน้นออกเสียงท้ายคำให้ชัดครับ"
+          "sentence": "Why are TV prices so low now?",
+          "thai": "ทำไมราคา TV ถึงต่ำจังตอนนี้",
+          "pronounceTip": "ออกเสียง rising tone (เสียงสูง) ที่คำว่า Why"
         },
         {
-          "sentence": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-          "thai": "แพลตฟอร์มการทำนายกำลังเผชิญกับการตรวจสอบที่เพิ่มมากขึ้นหลังจากที่ผู้ใช้ดูเหมือนจะจ่ายเงินจากการเดิมพันที่มีการโต้เถียง",
-          "pronounceTip": "กดฟังเสียงช้า 0.7x แล้วเน้นออกเสียงท้ายคำให้ชัดครับ"
+          "sentence": "This screen gives you great value.",
+          "thai": "หน้าจอนี้มอบความคุ้มค่าให้คุณอย่างมาก",
+          "pronounceTip": "เน้นเสียงหนักที่คำว่า great ให้ชัดเจน"
         }
-      ]
+      ],
+      "imageUrl": "https://api.openverse.org/v1/images/91c15f94-b6cd-437f-adf1-5a2e35c28834/thumb/",
+      "imageCredit": "Photo: Janitors (BY)"
     },
     {
-      "id": "daily-2026-12-22-3",
+      "id": "daily-2026-12-23-3",
       "category": "daily",
       "categoryLabel": "ข่าวรายวัน",
       "isDaily": true,
       "source": "NPR News",
-      "sourceUrl": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
-      "publishedDate": "2026-12-22",
-      "addedDate": "2026-12-22",
+      "sourceUrl": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
+      "publishedDate": "2026-12-23",
+      "addedDate": "2026-12-23",
       "level": "B1",
-      "topic": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
-      "topicTh": "สภาคองเกรสทำให้การขายชิป Nvidia ไปยังประเทศจีนทำได้ยากขึ้น นี่คือสิ่งที่อยู่ในใบเรียกเก็บเงิน",
-      "root": "CONGRESS",
+      "topic": "CDC Measles Response Plan",
+      "topicTh": "แผนรับมือโรคหัดของ CDC",
+      "root": "MEASLES",
       "icon": "📰",
-      "imageUrl": "https://api.openverse.org/v1/images/5b79dca1-ae0e-44c7-b28c-dbf2e23d8450/thumb/",
-      "imageCredit": "Photo: SpeakerBoehner (BY-NC)",
-      "rootMeaning": "สภาคองเกรสทำให้การขายชิป Nvidia ไปยังประเทศจีนทำได้ยากขึ้น นี่คือสิ่งที่อยู่ในใบเรียกเก็บเงิน",
-      "newsSummary": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill. The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.",
-      "newsSummaryTh": "สภาคองเกรสทำให้การขายชิป Nvidia ไปยังประเทศจีนทำได้ยากขึ้น นี่คือสิ่งที่อยู่ในใบเรียกเก็บเงิน",
-      "rootTip": "ข่าวประจำวันจาก NPR News",
+      "imageQuery": "health clinic vaccine symbol",
+      "rootMeaning": "โรคหัด",
+      "newsSummary": "The CDC released a new plan to stop the spread of measles. However, the plan does not have many specific details yet.",
+      "newsSummaryTh": "CDC ได้ปล่อยแผนใหม่เพื่อหยุดการแพร่ระบาดของโรคหัด แต่แผนนี้ยังขาดรายละเอียดที่ชัดเจน",
+      "rootTip": "คำว่า Measles ถึงจะมี s ลงท้าย แต่เป็นคำนามนับไม่ได้เอกพจน์ แปลว่าโรคหัด",
       "family": [
         {
-          "word": "congress",
+          "word": "measles",
           "pos": "n.",
-          "ipa": "/ˈkɒŋˌɡɹɛs/",
-          "thaiRead": "",
-          "meaning": "รัฐสภา",
-          "example": "The National Congress of American Indians",
-          "exampleTh": "สภาแห่งชาติของชาวอเมริกันอินเดียน",
-          "tip": "คำศัพท์จากข่าว NPR News วันนี้ แตะฟังเสียงแล้วพูดตามครับ"
+          "ipa": "/ˈmiː.zəlz/",
+          "thaiRead": "*มี*-เซิลส์",
+          "meaning": "โรคหัด",
+          "example": "Children should get vaccinated to prevent getting sick with measles.",
+          "exampleTh": "เด็กๆ ควรได้รับการฉีดวัคซีนเพื่อป้องกันการป่วยเป็นโรคหัด",
+          "tip": "ลงท้ายด้วย s เสมอแต่ใช้เป็นคำนามเอกพจน์"
         },
         {
-          "word": "harder",
-          "pos": "adj.",
-          "ipa": "/hɑːdə/",
-          "thaiRead": "",
-          "meaning": "ยากขึ้น",
-          "example": "hard evidence;  a hard requirement",
-          "exampleTh": "หลักฐานยาก;  ความต้องการที่ยากลำบาก",
-          "tip": "คำศัพท์จากข่าว NPR News วันนี้ แตะฟังเสียงแล้วพูดตามครับ"
+          "word": "plan",
+          "pos": "n.",
+          "ipa": "/plæn/",
+          "thaiRead": "แพลน",
+          "meaning": "แผนงาน",
+          "example": "The government made a good plan to help sick people.",
+          "exampleTh": "รัฐบาลทำแผนที่ดีเพื่อช่วยเหลือผู้ป่วย",
+          "tip": "ออกเสียง pl ควบกล้ำให้ชัดเจน"
         },
         {
-          "word": "chips",
+          "word": "vaccine",
           "pos": "n.",
-          "ipa": "/tʃɪps/",
-          "thaiRead": "",
-          "meaning": "ชิป",
-          "example": "This cup has a chip in it.",
-          "exampleTh": "ถ้วยนี้มีชิปอยู่ในนั้น",
-          "tip": "คำศัพท์จากข่าว NPR News วันนี้ แตะฟังเสียงแล้วพูดตามครับ"
+          "ipa": "/ˈvæk.siːn/",
+          "thaiRead": "*แว๊ก*-ซีน",
+          "meaning": "วัคซีน",
+          "example": "Getting a vaccine protects you from many dangerous diseases.",
+          "exampleTh": "การรับวัคซีนช่วยปกป้องคุณจากโรคอันตรายหลายชนิด",
+          "tip": "เน้นเสียงหนักที่พยางค์แรก แว๊ก"
         },
         {
-          "word": "china",
+          "word": "outbreak",
           "pos": "n.",
-          "ipa": "/tʃʌɪnə/",
-          "thaiRead": "",
-          "meaning": "จีน",
-          "example": "He set the table with china, cloth napkins, and crystal stemware.",
-          "exampleTh": "เขาจัดโต๊ะด้วยเครื่องลายคราม ผ้าเช็ดปาก และแก้วน้ำคริสตัล",
-          "tip": "คำศัพท์จากข่าว NPR News วันนี้ แตะฟังเสียงแล้วพูดตามครับ"
+          "ipa": "/ˈaʊt.breɪk/",
+          "thaiRead": "*เว่าท*-เบรค",
+          "meaning": "การระบาด",
+          "example": "Health workers are trying to stop a new disease outbreak.",
+          "exampleTh": "เจ้าหน้าที่สาธารณสุขกำลังพยายามหยุดการระบาดของโรคใหม่",
+          "tip": "เกิดจากคำว่า out และ break รวมกันแปลว่าการระบาดพุ่งขึ้นมา"
         }
       ],
       "listenTasks": [
         {
-          "sentence": "The National Congress of American Indians",
-          "blankWord": "congress",
-          "thai": "สภาแห่งชาติของชาวอเมริกันอินเดียน",
+          "sentence": "The CDC released a new plan to stop measles.",
+          "blankWord": "measles",
+          "thai": "CDC ออกแผนใหม่เพื่อหยุดโรคหัด",
           "options": [
-            "congress",
-            "china",
-            "harder",
-            "chips"
+            "flu",
+            "measles",
+            "cough",
+            "fever"
           ]
         },
         {
-          "sentence": "Congress just made it harder to sell Nvidia chips to China.",
-          "blankWord": "harder",
-          "thai": "สภาคองเกรสทำให้การขายชิป Nvidia ไปยังประเทศจีนทำได้ยากขึ้น",
+          "sentence": "We need a strong vaccine to protect our children.",
+          "blankWord": "vaccine",
+          "thai": "เราต้องการวัคซีนที่มีประสิทธิภาพเพื่อปกป้องเด็กๆ ของเรา",
           "options": [
-            "harder",
-            "chips",
-            "congress",
-            "china"
+            "vaccine",
+            "medicine",
+            "nurse",
+            "doctor"
           ]
         },
         {
-          "sentence": "Today's report talks about chips in the news.",
-          "blankWord": "chips",
-          "thai": "รายงานวันนี้พูดถึงชิปในข่าว",
+          "sentence": "The health department is tracking a dangerous outbreak.",
+          "blankWord": "outbreak",
+          "thai": "แผนกสาธารณสุขกำลังติดตามการระบาดที่อันตราย",
           "options": [
-            "harder",
-            "congress",
-            "chips",
-            "china"
+            "holiday",
+            "outbreak",
+            "weather",
+            "traffic"
           ]
         }
       ],
       "speakTasks": [
         {
-          "sentence": "Congress just made it harder to sell Nvidia chips to China. Here's.",
-          "thai": "สภาคองเกรสทำให้การขายชิป Nvidia ไปยังประเทศจีนทำได้ยากขึ้น นี่..",
-          "pronounceTip": "กดฟังเสียงช้า 0.7x แล้วเน้นออกเสียงท้ายคำให้ชัดครับ"
+          "sentence": "The health agency released a new plan.",
+          "thai": "หน่วยงานด้านสุขภาพได้ออกแผนงานใหม่",
+          "pronounceTip": "เชื่อมเสียงตัว t ในคำว่า released เข้ากับ a เป็น released-a"
         },
         {
-          "sentence": "Congress just made it harder to sell Nvidia chips to China.",
-          "thai": "สภาคองเกรสทำให้การขายชิป Nvidia ไปยังประเทศจีนทำได้ยากขึ้น",
-          "pronounceTip": "กดฟังเสียงช้า 0.7x แล้วเน้นออกเสียงท้ายคำให้ชัดครับ"
+          "sentence": "Measles cases are increasing in many places.",
+          "thai": "เคสโรคหัดกำลังเพิ่มขึ้นในหลายๆ พื้นที่",
+          "pronounceTip": "ออกเสียง s ท้ายคำ cases และ places ให้ชัดเจน"
         },
         {
-          "sentence": "Here's what's in the bill.",
-          "thai": "นี่คือสิ่งที่อยู่ในใบเรียกเก็บเงิน",
-          "pronounceTip": "กดฟังเสียงช้า 0.7x แล้วเน้นออกเสียงท้ายคำให้ชัดครับ"
+          "sentence": "People should get vaccinated as soon as possible.",
+          "thai": "ผู้คนควรได้รับการฉีดวัคซีนโดยเร็วที่สุด",
+          "pronounceTip": "เน้นเสียงหนักที่คำว่า vaccinated และออกเสียง t ท้าย fast"
         }
-      ]
+      ],
+      "imageUrl": "",
+      "imageCredit": ""
     }
   ]
 }

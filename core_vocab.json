@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-22",
-  "updatedAtIso": "2026-12-22T10:40:14+07:00",
-  "totalSets": 3,
-  "totalWords": 15,
+  "updatedAt": "2026-12-23",
+  "updatedAtIso": "2026-12-23T10:03:31+07:00",
+  "totalSets": 4,
+  "totalWords": 20,
   "sets": [
     {
       "id": "vc-2026-12-21-1",
@@ -226,6 +226,81 @@
           "exampleTh": "ขอบิลเก็บเงินด้วยครับ",
           "blankSent": "Can we have the ____, please?",
           "tip": "ตัว l ตัวสะกด ให้ยกปลายลิ้นขึ้นไปแตะหลังฟันบนเสมอ"
+        }
+      ]
+    },
+    {
+      "id": "vc-2026-12-23-1",
+      "level": "A1",
+      "icon": "🏠",
+      "addedDate": "2026-12-23",
+      "title": "Home & Daily Routine",
+      "titleTh": "ศัพท์กิจวัตรประจำวันและของใช้รอบตัว",
+      "words": [
+        {
+          "word": "sleep",
+          "pos": "v.",
+          "ipa": "/sliːp/",
+          "thaiRead": "*สลีป*",
+          "meaning": "นอนหลับ",
+          "chunk": "sleep early tonight",
+          "chunkTh": "นอนเร็วคืนนี้",
+          "example": "I want to sleep early tonight.",
+          "exampleTh": "ฉันต้องการนอนเร็วคืนนี้",
+          "blankSent": "I want to ____ early tonight.",
+          "tip": "จำง่ายๆ ว่าตอนนอนเราส่งเสียงกรนเบาๆ หรือฝันถึงเสียง 'สลีป'"
+        },
+        {
+          "word": "wake",
+          "pos": "v.",
+          "ipa": "/weɪk/",
+          "thaiRead": "*เวด*",
+          "meaning": "ตื่นนอน",
+          "chunk": "wake up early",
+          "chunkTh": "ตื่นแต่เช้า",
+          "example": "I wake up early every morning.",
+          "exampleTh": "ฉันตื่นนอนแต่เช้าทุกวัน",
+          "blankSent": "I ____ up early every morning.",
+          "tip": "คู่กับคำว่า up เป็น wake up แปลว่าตื่นนอน"
+        },
+        {
+          "word": "brush",
+          "pos": "v.",
+          "ipa": "/brʌʃ/",
+          "thaiRead": "*บรัช*",
+          "meaning": "แปรง",
+          "chunk": "brush your teeth",
+          "chunkTh": "แปรงฟันของคุณ",
+          "example": "Please brush your teeth before bed.",
+          "exampleTh": "โปรดแปรงฟันก่อนนอน",
+          "blankSent": "Please ____ your teeth before bed.",
+          "tip": "เสียง 'บรัช' คล้ายเสียงเวลาแปรงฟันซู่ซ่า"
+        },
+        {
+          "word": "clean",
+          "pos": "v.",
+          "ipa": "/kliːn/",
+          "thaiRead": "*คลีน*",
+          "meaning": "ทำความสะอาด",
+          "chunk": "clean the room",
+          "chunkTh": "ทำความสะอาดห้อง",
+          "example": "I clean the room on Sunday.",
+          "exampleTh": "ฉันทำความสะอาดห้องในวันอาทิตย์",
+          "blankSent": "I ____ the room on Sunday.",
+          "tip": "อาหารคลีนคืออาหารที่สะอาด คำนี้ก็แปลว่าสะอาดหรือทำความสะอาดได้"
+        },
+        {
+          "word": "door",
+          "pos": "n.",
+          "ipa": "/dɔːr/",
+          "thaiRead": "*ดอร์*",
+          "meaning": "ประตู",
+          "chunk": "close the door",
+          "chunkTh": "ปิดประตู",
+          "example": "Please close the door behind you.",
+          "exampleTh": "โปรดปิดประตูข้างหลังคุณด้วย",
+          "blankSent": "Please close the ____ behind you.",
+          "tip": "ออกเสียง 'ดอร์' สั้นๆ คล้ายคำว่า door ในภาษาอังกฤษ"
         }
       ]
     }
