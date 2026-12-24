@@ -1,8 +1,236 @@
 {
-  "updatedAt": "2026-12-23",
-  "updatedAtIso": "2026-12-23T10:03:31+07:00",
-  "totalCount": 7,
+  "updatedAt": "2026-12-24",
+  "updatedAtIso": "2026-12-24T09:59:53+07:00",
+  "totalCount": 9,
   "lessons": [
+    {
+      "id": "life-2026-12-24-1",
+      "category": "life",
+      "categoryLabel": "ชีวิตประจำวัน & งาน",
+      "isDaily": false,
+      "source": "Real-Life & Work",
+      "addedDate": "2026-12-24",
+      "level": "A2-B1",
+      "topic": "My Daily Routine And Habits",
+      "topicTh": "คุยเรื่องกิจวัตรประจำวัน การออกกำลังกาย และการนอน",
+      "root": "MY DAILY ROUTINE",
+      "icon": "⏰",
+      "imageQuery": "alarm clock morning coffee running shoes",
+      "rootMeaning": "กิจวัตรประจำวันของฉัน",
+      "newsSummary": "A: What time do you usually wake up?\nB: I try to hit the gym before work, then grab a quick breakfast.",
+      "newsSummaryTh": "A: ปกติคุณตื่นกี่โมง?\nB: ฉันพยายามไปยิมก่อนไปทำงาน แล้วค่อยหาอะไรง่ายๆ กินเป็นมื้อเช้า (ใช้พูดคุยทักทายเรื่องไลฟ์สไตล์กับเพื่อนร่วมงาน)",
+      "rootTip": "เวลาเล่ากิจวัตร ให้ใช้ Present Simple Tense และคำเชื่อมง่ายๆ เช่น before หรือ then เพื่อให้บทสนทนาไหลลื่น",
+      "family": [
+        {
+          "word": "hit the gym",
+          "pos": "v.",
+          "ipa": "/hɪt ðə dʒɪm/",
+          "thaiRead": "ฮิท เดอะ *จิม*",
+          "meaning": "ไปออกกำลังกายที่ยิม",
+          "example": "I usually hit the gym three times a week after work.",
+          "exampleTh": "ฉันมักจะไปยิมสัปดาห์ละสามครั้งหลังเลิกงาน",
+          "tip": "คำว่า hit ในที่นี้แปลว่า ไปหรือแวะ ไม่ได้แปลว่าตี"
+        },
+        {
+          "word": "grab a bite",
+          "pos": "v.",
+          "ipa": "/ɡræb ə baɪt/",
+          "thaiRead": "แกร็บ บะ *ไบท์*",
+          "meaning": "หาอะไรกินรองท้องเร่งด่วน",
+          "example": "Let's grab a bite before our afternoon meeting starts.",
+          "exampleTh": "ไปหาอะไรง่ายๆ กินกันก่อนประชุมบ่ายเริ่มเถอะ",
+          "tip": "เป็นสำนวนยอดฮิต แปลว่า หาอะไรกิน ไม่จำเป็นต้องกินมื้อใหญ่"
+        },
+        {
+          "word": "wind down",
+          "pos": "v.",
+          "ipa": "/waɪnd daʊn/",
+          "thaiRead": "ไวนด์ *ดาวน์*",
+          "meaning": "ผ่อนคลายความเครียดก่อนนอน",
+          "example": "I like to read a book to wind down before sleep.",
+          "exampleTh": "ฉันชอบอ่านหนังสือก่อนนอนเพื่อให้ร่างกายผ่อนคลาย",
+          "tip": "ระวังออกเสียง wind เป็นเสียง /waɪnd/ (ยาว) ไม่ใช่ลม (/wɪnd/)"
+        },
+        {
+          "word": "early bird",
+          "pos": "n.",
+          "ipa": "/ˈɜːrli bɜːrd/",
+          "thaiRead": "*เออร์*-ลี่ *เบิร์ด*",
+          "meaning": "คนที่ชอบตื่นเช้า",
+          "example": "My manager is an early bird who arrives at 7 AM.",
+          "exampleTh": "ผู้จัดการของฉันเป็นคนตื่นเช้าและมาถึงตั้งแต่เจ็ดโมงเช้า",
+          "tip": "ใช้เรียกคนที่ตื่นเช้าและเริ่มทำงานเร็วกว่าคนอื่น"
+        }
+      ],
+      "listenTasks": [
+        {
+          "sentence": "I usually hit the gym before starting my workday.",
+          "blankWord": "hit the gym",
+          "thai": "ฉันมักจะไปยิมก่อนเริ่มวันทำงาน",
+          "options": [
+            "wind down",
+            "grab a bite",
+            "hit the gym",
+            "early bird"
+          ]
+        },
+        {
+          "sentence": "We have ten minutes to grab a bite for lunch.",
+          "blankWord": "grab a bite",
+          "thai": "เรามีเวลาสิบนาทีเพื่อหาอะไรง่ายๆ กินเป็นมื้อเที่ยง",
+          "options": [
+            "hit the gym",
+            "early bird",
+            "grab a bite",
+            "wind down"
+          ]
+        },
+        {
+          "sentence": "Listening to soft music helps me wind down easily.",
+          "blankWord": "wind down",
+          "thai": "การฟังเพลงเบาๆ ช่วยให้ฉันผ่อนคลายได้อย่างง่ายดาย",
+          "options": [
+            "wind down",
+            "grab a bite",
+            "hit the gym",
+            "early bird"
+          ]
+        }
+      ],
+      "speakTasks": [
+        {
+          "sentence": "I try to hit the gym every single morning.",
+          "thai": "ฉันพยายามไปยิมทุกๆ เช้า",
+          "pronounceTip": "เน้นเสียงหนักที่คำว่า *ยิม* (gym) และเชื่อมเสียง every กับ single เข้าด้วยกัน"
+        },
+        {
+          "sentence": "Let's grab a quick bite near the office.",
+          "thai": "ไปหาอะไรกินเร่งด่วนแถวออฟฟิศกันเถอะ",
+          "pronounceTip": "ออกเสียง quick และ bite ให้ชัดเจน ไม่อมพยางค์ท้าย"
+        },
+        {
+          "sentence": "I need some quiet time to wind down.",
+          "thai": "ฉันต้องการเวลาเงียบๆ เพื่อพักผ่อนหย่อนใจ",
+          "pronounceTip": "ออกเสียงเชื่อมคำว่า some กับ quiet และเน้นเสียงที่ wind down"
+        }
+      ],
+      "imageUrl": "https://api.openverse.org/v1/images/c16e48bf-f76c-4279-8dd9-ac27431bfe36/thumb/",
+      "imageCredit": "Photo: CharlesFred (BY-NC-SA)"
+    },
+    {
+      "id": "media-2026-12-24-1",
+      "category": "media",
+      "categoryLabel": "หนัง & เพลง",
+      "isDaily": false,
+      "source": "Movies & Songs",
+      "addedDate": "2026-12-24",
+      "level": "A2-B1",
+      "topic": "Turn Back Time And Memories",
+      "topicTh": "ย้อนวันวานและความทรงจำจากเพลงป๊อป",
+      "root": "TURN BACK TIME",
+      "icon": "🎵",
+      "imageQuery": "vintage clock old photograph vinyl record",
+      "rootMeaning": "ย้อนเวลาเวลากลับไปในอดีต",
+      "newsSummary": "When we hear a nostalgic song on the radio, we often wish we could turn back time to relive happy memories. This classic emotional phrase is widely used in sad pop ballads and coming-of-age movie soundtracks.",
+      "newsSummaryTh": "เวลาที่เราได้ยินเพลงเก่าๆ ทางวิทยุ เรามักจะอยากย้อนเวลากลับไปเพื่อใช้ช่วงเวลาที่มีความสุขอีกครั้ง เป็นวลีอารมณ์ซึ้งๆ ที่มักเจอในเพลงป๊อปเศร้าๆ และหนังวัยรุ่น",
+      "rootTip": "จำไว้ใช้เวลาพูดถึงความทรงจำเก่าๆ หรือตอนที่อยากแก้ไขเรื่องราวในอดีต มักเจอในเพลงแนว Indie-pop และหนังแนวเดินทางข้ามเวลา",
+      "family": [
+        {
+          "word": "turn back time",
+          "pos": "phrase",
+          "ipa": "/tɜːn bæk taɪm/",
+          "thaiRead": "เทิร์น-*แบ็ค*-ไทม์",
+          "meaning": "ย้อนเวลากลับไป",
+          "example": "If I could turn back time, I would change my past mistakes.",
+          "exampleTh": "ถ้าฉันย้อนเวลากลับไปได้ ฉันจะแก้ไขข้อผิดพลาดในอดีต",
+          "tip": "ออกเสียงเชื่อมคำว่า turn และ back เข้าด้วยกันเป็นเทิร์นแบ็ค"
+        },
+        {
+          "word": "fade away",
+          "pos": "phrase",
+          "ipa": "/feɪd əˈweɪ/",
+          "thaiRead": "เฟด-อะ-*เวย์*",
+          "meaning": "ค่อยๆ เลือนหายไป",
+          "example": "Good memories never fade away even when we grow up.",
+          "exampleTh": "ความทรงจำดีๆ ไม่มีวันเลือนหายไปแม้ว่าเราจะโตขึ้นก็ตาม",
+          "tip": "ใช้บ่อยในเพลงเศร้าตอนที่พูดถึงความทรงจำที่ค่อยๆ จางลง"
+        },
+        {
+          "word": "brand new start",
+          "pos": "phrase",
+          "ipa": "/brænd nuː stɑːt/",
+          "thaiRead": "แบรนด์-*นิว*-สตาร์ท",
+          "meaning": "การเริ่มต้นใหม่อย่างสดใส",
+          "example": "Every sunrise gives us a chance for a brand new start.",
+          "exampleTh": "พระอาทิตย์ขึ้นทุกดวงมอบโอกาสให้เราเริ่มต้นใหม่อย่างสดใส",
+          "tip": "ใช้พูดถึงการก้าวผ่านเรื่องแย่ๆ แล้วเริ่มใหม่"
+        },
+        {
+          "word": "flashback",
+          "pos": "n.",
+          "ipa": "/ˈflæʃ.bæk/",
+          "thaiRead": "*แฟลช*-แบ็ค",
+          "meaning": "ภาพเหตุการณ์ในอดีตที่ผุดขึ้นมา",
+          "example": "That old song gave me a sudden flashback of high school.",
+          "exampleTh": "เพลงเก่าเพลงนั้นทำให้ฉันนึกถึงภาพสมัยมัธยมขึ้นมาทันที",
+          "tip": "เน้นเสียงหนักที่พยางค์แรกเสมอ (แฟลช)"
+        }
+      ],
+      "listenTasks": [
+        {
+          "sentence": "I wish I could turn back time and fix everything.",
+          "blankWord": "turn back time",
+          "thai": "ฉันหวังว่าฉันจะย้อนเวลากลับไปและแก้ไขทุกอย่างได้",
+          "options": [
+            "run out fast",
+            "turn back time",
+            "take a break",
+            "stop the clock"
+          ]
+        },
+        {
+          "sentence": "Those sweet memories will never fade away easily.",
+          "blankWord": "fade away",
+          "thai": "ความทรงจำที่หวานชื่นเหล่านั้นไม่มีวันเลือนหายไปง่ายๆ",
+          "options": [
+            "break apart",
+            "fade away",
+            "walk around",
+            "drop down"
+          ]
+        },
+        {
+          "sentence": "Let us welcome this brand new start together tomorrow.",
+          "blankWord": "brand new start",
+          "thai": "มาต้อนรับการเริ่มต้นใหม่นี้ด้วยกันในวันพรุ่งนี้เถอะ",
+          "options": [
+            "bad weather time",
+            "old school day",
+            "long dark night",
+            "brand new start"
+          ]
+        }
+      ],
+      "speakTasks": [
+        {
+          "sentence": "Sometimes I just want to turn back time.",
+          "thai": "บางครั้งฉันก็แค่อยากจะย้อนเวลากลับไป",
+          "pronounceTip": "ออกเสียงเชื่อม want to เป็น 'วอนนา' และเน้นคำว่า turn back ให้ชัดเจน"
+        },
+        {
+          "sentence": "Don't let good memories fade away.",
+          "thai": "อย่าปล่อยให้ความทรงจำดีๆ เลือนหายไปนะ",
+          "pronounceTip": "ออกเสียง don't แบบรวบเสียงตัว t เบาๆ ไม่กระแทกเสียงแรงเกินไป"
+        },
+        {
+          "sentence": "Today is a great day for a brand new start.",
+          "thai": "วันนี้เป็นวันที่ดีเยี่ยมสำหรับการเริ่มต้นใหม่",
+          "pronounceTip": "เน้นเสียงหนักที่คำว่า great และ brand ให้ประโยคดูมีพลัง"
+        }
+      ],
+      "imageUrl": "https://api.openverse.org/v1/images/96954ece-2a1a-4d6e-b315-26de96433209/thumb/",
+      "imageCredit": "Photo: Walt Stoneburner (BY)"
+    },
     {
       "id": "life-2026-12-23-1",
       "category": "life",

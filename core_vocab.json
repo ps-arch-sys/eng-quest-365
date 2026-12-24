@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-23",
-  "updatedAtIso": "2026-12-23T10:03:31+07:00",
-  "totalSets": 4,
-  "totalWords": 20,
+  "updatedAt": "2026-12-24",
+  "updatedAtIso": "2026-12-24T09:59:53+07:00",
+  "totalSets": 5,
+  "totalWords": 25,
   "sets": [
     {
       "id": "vc-2026-12-21-1",
@@ -301,6 +301,81 @@
           "exampleTh": "โปรดปิดประตูข้างหลังคุณด้วย",
           "blankSent": "Please close the ____ behind you.",
           "tip": "ออกเสียง 'ดอร์' สั้นๆ คล้ายคำว่า door ในภาษาอังกฤษ"
+        }
+      ]
+    },
+    {
+      "id": "vc-2026-12-24-1",
+      "level": "A1",
+      "icon": "🚶",
+      "addedDate": "2026-12-24",
+      "title": "Movement & Directions",
+      "titleTh": "ศัพท์บอกทางและการเดินทางพื้นฐาน",
+      "words": [
+        {
+          "word": "walk",
+          "pos": "v.",
+          "ipa": "/wɔːk/",
+          "thaiRead": "*วอล์ก*",
+          "meaning": "เดิน",
+          "chunk": "walk slowly",
+          "chunkTh": "เดินอย่างช้าๆ",
+          "example": "I walk to school every morning.",
+          "exampleTh": "ฉันเดินไปโรงเรียนทุกเช้า",
+          "blankSent": "I ____ to school every morning.",
+          "tip": "ไม่ออกเสียงตัว L ออกเสียงเป็น วอล์ก สั้นๆ"
+        },
+        {
+          "word": "stop",
+          "pos": "v.",
+          "ipa": "/stɒp/",
+          "thaiRead": "*สต็อป*",
+          "meaning": "หยุด",
+          "chunk": "stop here",
+          "chunkTh": "หยุดตรงนี้",
+          "example": "Please stop the car right here.",
+          "exampleTh": "กรุณาจอดรถตรงนี้",
+          "blankSent": "Please ____ the car right here.",
+          "tip": "ออกเสียง สต- เบาๆ ควบกล้ำกับ ท็อป"
+        },
+        {
+          "word": "turn",
+          "pos": "v.",
+          "ipa": "/tɜːn/",
+          "thaiRead": "*เทิร์น*",
+          "meaning": "เลี้ยว",
+          "chunk": "turn around",
+          "chunkTh": "หันกลับไป",
+          "example": "Turn left at the next corner.",
+          "exampleTh": "เลี้ยวซ้ายที่หัวมุมถัดไป",
+          "blankSent": "____ left at the next corner.",
+          "tip": "ออกเสียงสระ เออ ห่อลิ้นเล็กน้อยตอนท้าย"
+        },
+        {
+          "word": "left",
+          "pos": "adv.",
+          "ipa": "/left/",
+          "thaiRead": "*เล็ฟต์*",
+          "meaning": "ทางซ้าย",
+          "chunk": "on the left",
+          "chunkTh": "อยู่ทางซ้ายมือ",
+          "example": "The shop is on your left.",
+          "exampleTh": "ร้านค้าอยู่ทางซ้ายมือของคุณ",
+          "blankSent": "The shop is on your ____.",
+          "tip": "อย่าลืมออกเสียงท้าย ฟ-ท (ft) ให้ชัดเจน"
+        },
+        {
+          "word": "right",
+          "pos": "adv.",
+          "ipa": "/raɪt/",
+          "thaiRead": "*ไรต์*",
+          "meaning": "ทางขวา",
+          "chunk": "turn right",
+          "chunkTh": "เลี้ยวขวา",
+          "example": "Go straight and turn right here.",
+          "exampleTh": "ตรงไปแล้วเลี้ยวขวาตรงนี้",
+          "blankSent": "Go straight and turn ____ here.",
+          "tip": "ทำปากจู๋ก่อนออกเสียงตัว R ไม่สับสนกับ Light"
         }
       ]
     }

@@ -1,355 +1,355 @@
 {
-  "updatedAt": "2026-12-23",
-  "updatedAtIso": "2026-12-23T10:03:31+07:00",
+  "updatedAt": "2026-12-24",
+  "updatedAtIso": "2026-12-24T09:59:53+07:00",
   "generator": "rss-gemini",
   "lessons": [
     {
-      "id": "daily-2026-12-23-1",
+      "id": "daily-2026-12-24-1",
       "category": "daily",
       "categoryLabel": "ข่าวรายวัน",
       "isDaily": true,
       "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "publishedDate": "2026-12-23",
-      "addedDate": "2026-12-23",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "publishedDate": "2026-12-24",
+      "addedDate": "2026-12-24",
       "level": "B1",
-      "topic": "Trump sells property deal",
-      "topicTh": "ทรัมป์ยืนยันดีลขายทรัพย์สิน",
-      "root": "PROPERTY",
+      "topic": "Russian strikes in Ukraine",
+      "topicTh": "การโจมตีทางอากาศในยูเครน",
+      "root": "ATTACK",
       "icon": "📰",
-      "imageQuery": "historic building white house",
-      "rootMeaning": "ทรัพย์สินหรืออสังหาริมทรัพย์",
-      "newsSummary": "Donald Trump confirmed a deal to sell a historic property near the White House. Critics argue the price is too low, but officials say it followed the law.",
-      "newsSummaryTh": "โดนัลด์ ทรัมป์ ยืนยันข้อตกลงขายทรัพย์สินประวัติศาสตร์ใกล้ทำเนียบขาว ฝ่ายวิจารณ์มองว่าราคาถูกเกินไป แต่เจ้าหน้าที่ยืนยันว่าทำตามกฎหมาย",
-      "rootTip": "คำว่า property แปลว่า ทรัพย์สินหรืออสังหาริมทรัพย์ มักใช้บ่อยในข่าวธุรกิจและการเมือง",
+      "imageQuery": "ukraine city damage winter",
+      "rootMeaning": "การโจมตี",
+      "newsSummary": "Russian attacks killed at least fourteen people in Ukraine. The strikes destroyed homes and cut power to thousands of families.",
+      "newsSummaryTh": "การโจมตีของรัสเซียทำให้มีผู้เสียชีวิตอย่างน้อย 14 คนในยูเครน แรงระเบิดทำลายบ้านเรือนและทำให้หลายพันครอบครัวไม่มีไฟฟ้าใช้",
+      "rootTip": "คำว่า Attack เป็นได้ทั้งคำนาม (การโจมตี) และกริยา (โจมตี) ใช้บ่อยในข่าวต่างประเทศ",
       "family": [
         {
-          "word": "property",
-          "pos": "n.",
-          "ipa": "/ˈprɒp.ə.ti/",
-          "thaiRead": "*พร็อพ*-พะ-ทิ",
-          "meaning": "ทรัพย์สิน, อสังหาริมทรัพย์",
-          "example": "He bought a new property near the city center.",
-          "exampleTh": "เขาซื้ออสังหาริมทรัพย์แห่งใหม่ใกล้ใจกลางเมือง",
-          "tip": "ออกเสียงเน้นหนักที่พยางค์แรกให้ชัดเจน"
+          "word": "attack",
+          "pos": "v.",
+          "ipa": "/əˈtæk/",
+          "thaiRead": "อะ-*แท็ค*",
+          "meaning": "โจมตี",
+          "example": "The country decided to attack during the cold winter night.",
+          "exampleTh": "ประเทศดังกล่าวตัดสินใจโจมตีในช่วงคืนฤดูหนาวอันหนดเหน็บ",
+          "tip": "เน้นเสียงหนักที่พยางค์หลัง tack"
         },
         {
-          "word": "deal",
+          "word": "ceasefire",
           "pos": "n.",
-          "ipa": "/diːl/",
-          "thaiRead": "ดีล",
-          "meaning": "ข้อตกลง, การซื้อขาย",
-          "example": "Both companies finally signed a big business deal today.",
-          "exampleTh": "บริษัททั้งสองแห่งเซ็นสัญญาธุรกิจชิ้นใหญ่ในที่สุดวันนี้",
-          "tip": "เสียงสระอีลากยาวเล็กน้อย"
+          "ipa": "/ˈsiːs.faɪər/",
+          "thaiRead": "*ซีส*-ไฟเออร์",
+          "meaning": "การหยุดยิง",
+          "example": "People are hoping for a peaceful ceasefire before the holiday.",
+          "exampleTh": "ผู้คนกำลังหวังว่าจะมีการหยุดยิงอย่างสันติกอนวันหยุดยาว",
+          "tip": "เกิดจากคำว่า cease (หยุด) + fire (ไฟ/การยิง)"
         },
         {
-          "word": "historic",
-          "pos": "adj.",
-          "ipa": "/hɪˈstɒr.ɪk/",
-          "thaiRead": "ฮิส-*ตอ*-ริค",
-          "meaning": "ทางประวัติศาสตร์",
-          "example": "We visited many historic buildings during our trip.",
-          "exampleTh": "เราไปเยี่ยมชมอาคารทางประวัติศาสตร์หลายแห่งระหว่างการเดินทาง",
-          "tip": "ระวังอย่าสับสนกับ historical ที่แปลว่าเกี่ยวกับประวัติศาสตร์ทั่วไป"
+          "word": "power",
+          "pos": "n.",
+          "ipa": "/ˈpaʊ.ər/",
+          "thaiRead": "*พาว*-เออร์",
+          "meaning": "พลังงาน, ไฟฟ้า",
+          "example": "The strong storm cut off power to many homes.",
+          "exampleTh": "พายุที่รุนแรงตัดกระแสไฟฟ้าไปยังบ้านเรือนหลายหลัง",
+          "tip": "ออกเสียงควบกล่ำ pau-er ให้เชื่อมเสียงกัน"
         },
         {
-          "word": "critic",
+          "word": "family",
           "pos": "n.",
-          "ipa": "/ˈkrɪt.ɪk/",
-          "thaiRead": "*คริท*-ทิค",
-          "meaning": "นักวิจารณ์, ผู้ติชม",
-          "example": "The movie received mixed reviews from every film critic.",
-          "exampleTh": "ภาพยนตร์เรื่องนี้ได้รับเสียงวิจารณ์ที่หลากหลายจากนักวิจารณ์ภาพยนตร์ทุกคน",
-          "tip": "เน้นเสียงหนักที่พยางค์แรก คริท"
+          "ipa": "/ˈfæm.əl.i/",
+          "thaiRead": "*แฟม*-มิ-ลี่",
+          "meaning": "ครอบครัว",
+          "example": "A mother and her daughters spent the evening together.",
+          "exampleTh": "แม่และลูกสาวใช้เวลาช่วงเย็นร่วมกัน",
+          "tip": "ระวังการออกเสียงตัวตรงกลาง fam-i-ly ออกเสียงเบาๆ"
         }
       ],
       "listenTasks": [
         {
-          "sentence": "Donald Trump confirmed a deal to sell the historic property.",
-          "blankWord": "property",
-          "thai": "โดนัลด์ ทรัมป์ ยืนยันข้อตกลงในการขายทรัพย์สินทางประวัติศาสตร์",
+          "sentence": "Russian attacks killed many people in Ukraine recently.",
+          "blankWord": "attacks",
+          "thai": "การโจมตีของรัสเซียทำให้มีผู้เสียชีวิตจำนวนมากในยูเครนเมื่อเร็วๆ นี้",
           "options": [
-            "historic",
-            "property",
-            "critic",
-            "deal"
+            "ceasefire",
+            "power",
+            "family",
+            "attacks"
           ]
         },
         {
-          "sentence": "Both sides finally reached a good deal yesterday.",
-          "blankWord": "deal",
-          "thai": "ทั้งสองฝ่ายบรรลุข้อตกลงที่ดีในที่สุดเมื่อวานนี้",
+          "sentence": "Both sides are talking about a possible ceasefire now.",
+          "blankWord": "ceasefire",
+          "thai": "ทั้งสองฝ่ายกำลังพูดคุยเกี่ยวกับการหยุดยิงที่เป็นไปได้ในตอนนี้",
           "options": [
-            "property",
-            "critic",
-            "deal",
-            "historic"
+            "ceasefire",
+            "attacks",
+            "power",
+            "family"
           ]
         },
         {
-          "sentence": "Many critics think the price is too low.",
-          "blankWord": "critics",
-          "thai": "นักวิจารณ์หลายคนคิดว่าราคาต่ำเกินไป",
+          "sentence": "The bad weather cut power to thousands of homes.",
+          "blankWord": "power",
+          "thai": "สภาพอากาศที่ย่ำแย่ทำให้ไฟฟ้าดับในบ้านเรือนหลายพันหลัง",
           "options": [
-            "property",
-            "historic",
-            "critics",
-            "deal"
+            "ceasefire",
+            "attacks",
+            "power",
+            "family"
           ]
         }
       ],
       "speakTasks": [
         {
-          "sentence": "Trump confirmed the property deal today.",
-          "thai": "ทรัมป์ยืนยันข้อตกลงทรัพย์สินในวันนี้",
-          "pronounceTip": "เน้นเสียงคำว่า property และ deal ให้ชัดเจน"
+          "sentence": "Russian strikes killed fourteen people in Ukraine.",
+          "thai": "การโจมตีของรัสเซียทำให้มีผู้เสียชีวิตสิบสี่คนในยูเครน",
+          "pronounceTip": "เน้นเสียงที่คำว่า strikes และ fourteen ให้ชัดเจน"
         },
         {
-          "sentence": "Critics say the price is too low.",
-          "thai": "นักวิจารณ์บอกว่าราคาต่ำเกินไป",
-          "pronounceTip": "ออกเสียง s ท้ายคำว่า critics ให้ชัด"
+          "sentence": "The attack cut power to thousands of homes.",
+          "thai": "การโจมตีทำให้ไฟฟ้าดับในบ้านเรือนหลายพันหลัง",
+          "pronounceTip": "ออกเสียงตัว t ท้ายคำว่า cut เบาๆ และเน้นคำว่า power"
         },
         {
-          "sentence": "This is a very historic building.",
-          "thai": "นี่คืออาคารที่มีความสำคัญทางประวัติศาสตร์มาก",
-          "pronounceTip": "เชื่อมเสียงคำว่า a กับ very ให้ลื่นไหล"
+          "sentence": "People hope for a ceasefire soon.",
+          "thai": "ผู้คนหวังว่าจะมีการหยุดยิงในเร็วๆ นี้",
+          "pronounceTip": "เชื่อมเสียงคำว่า hope for เข้าด้วยกันเล็กน้อย"
         }
       ],
-      "imageUrl": "https://api.openverse.org/v1/images/da5615d5-32b6-40f2-a17d-de5a23f11da6/thumb/",
-      "imageCredit": "Photo: Onasill - Bill Badzo - 149 Million Views - Thank Y (PDM)"
+      "imageUrl": "https://api.openverse.org/v1/images/3a432f0c-2dbb-4eb6-916b-1f476e79d430/thumb/",
+      "imageCredit": "Photo: Matt. Create. (BY-NC-SA)"
     },
     {
-      "id": "daily-2026-12-23-2",
+      "id": "daily-2026-12-24-2",
       "category": "daily",
       "categoryLabel": "ข่าวรายวัน",
       "isDaily": true,
       "source": "BBC Tech",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-      "publishedDate": "2026-12-23",
-      "addedDate": "2026-12-23",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "publishedDate": "2026-12-24",
+      "addedDate": "2026-12-24",
       "level": "B1",
-      "topic": "Cheaper TV Prices Today",
-      "topicTh": "ทำไมทีวีราคาถูกลงสวนกระแสเงินเฟ้อ",
-      "root": "TELEVISION",
-      "icon": "📺",
-      "imageQuery": "modern smart television",
-      "rootMeaning": "โทรทัศน์ หรือ ทีวี",
-      "newsSummary": "While most items are getting more expensive today, televisions have actually become much cheaper and better. Technology improves fast, making new screens more affordable for everyone.",
-      "newsSummaryTh": "ในขณะที่ของส่วนใหญ่มีราคาแพงขึ้น แต่ทีวีกลับมีราคาถูกลงและดีขึ้น เทคโนโลยีพัฒนาอย่างรวดเร็วทำให้หน้าจอใหม่ๆ มีราคาที่ทุกคนเข้าถึงได้",
-      "rootTip": "คำว่า television ย่อได้เป็น TV และมักใช้พูดถึงหน้าจอความบันเทิงในบ้าน",
-      "family": [
-        {
-          "word": "price",
-          "pos": "n.",
-          "ipa": "/praɪs/",
-          "thaiRead": "ไพรส์",
-          "meaning": "ราคา",
-          "example": "The price of this new television is very good.",
-          "exampleTh": "ราคาของทีวีเครื่องใหม่นี้ดีมากๆ เลย",
-          "tip": "ออกเสียง 'ซ' สะกดท้ายคำให้ชัดเจน"
-        },
-        {
-          "word": "expensive",
-          "pos": "adj.",
-          "ipa": "/ɪkˈspensɪv/",
-          "thaiRead": "อิค-*สเปน*-สิฟ",
-          "meaning": "ราคาแพง",
-          "example": "Most electronics are expensive, but TVs are getting cheaper.",
-          "exampleTh": "สินค้าอิเล็กทรอนิกส์ส่วนใหญ่ราคาแพง แต่ทีวีกำลังถูกลง",
-          "tip": "เน้นเสียงหนักที่พยางค์กลาง 'สเปน'"
-        },
-        {
-          "word": "value",
-          "pos": "n.",
-          "ipa": "/ˈvæluː/",
-          "thaiRead": "*แว้ว*-หลิว",
-          "meaning": "ความคุ้มค่า",
-          "example": "Buying this screen gives you great value for money.",
-          "exampleTh": "การซื้อหน้าจอนี้ทำให้คุณได้ความคุ้มค่ากับเงินที่จ่ายไป",
-          "tip": "ระวังออกเสียง v เป็น w ให้ทำปากจู๋ตอนออกเสียง v"
-        },
-        {
-          "word": "cheap",
-          "pos": "adj.",
-          "ipa": "/tʃiːp/",
-          "thaiRead": "ชีพ",
-          "meaning": "ราคาถูก",
-          "example": "You can find a cheap television online very easily.",
-          "exampleTh": "คุณสามารถหาซื้อทีวีราคาถูกทางออนไลน์ได้อย่างง่ายดาย",
-          "tip": "ลากเสียงสระอีให้ยาวเล็กน้อยก่อนปิดด้วยเสียง p"
-        }
-      ],
-      "listenTasks": [
-        {
-          "sentence": "The price of televisions is lower than last year.",
-          "blankWord": "price",
-          "thai": "ราคาของโทรทัศน์ต่ำกว่าปีที่แล้ว",
-          "options": [
-            "price",
-            "value",
-            "cheap",
-            "expensive"
-          ]
-        },
-        {
-          "sentence": "Most things are expensive, but televisions are cheaper now.",
-          "blankWord": "expensive",
-          "thai": "ของส่วนใหญ่ราคาแพง แต่ตอนนี้ทีวีราคาถูกลง",
-          "options": [
-            "expensive",
-            "value",
-            "cheap",
-            "price"
-          ]
-        },
-        {
-          "sentence": "Buying a modern smart screen offers great value.",
-          "blankWord": "value",
-          "thai": "การซื้อหน้าจออัจฉริยะสมัยใหม่มอบความคุ้มค่าอย่างมาก",
-          "options": [
-            "cheap",
-            "expensive",
-            "value",
-            "price"
-          ]
-        }
-      ],
-      "speakTasks": [
-        {
-          "sentence": "Televisions are getting cheaper today.",
-          "thai": "ทีวีมีราคาถูกลงในปัจจุบันนี้",
-          "pronounceTip": "เชื่อมเสียงคำว่า are กับ getting เข้าด้วยกันเบาๆ"
-        },
-        {
-          "sentence": "Why are TV prices so low now?",
-          "thai": "ทำไมราคา TV ถึงต่ำจังตอนนี้",
-          "pronounceTip": "ออกเสียง rising tone (เสียงสูง) ที่คำว่า Why"
-        },
-        {
-          "sentence": "This screen gives you great value.",
-          "thai": "หน้าจอนี้มอบความคุ้มค่าให้คุณอย่างมาก",
-          "pronounceTip": "เน้นเสียงหนักที่คำว่า great ให้ชัดเจน"
-        }
-      ],
-      "imageUrl": "https://api.openverse.org/v1/images/91c15f94-b6cd-437f-adf1-5a2e35c28834/thumb/",
-      "imageCredit": "Photo: Janitors (BY)"
-    },
-    {
-      "id": "daily-2026-12-23-3",
-      "category": "daily",
-      "categoryLabel": "ข่าวรายวัน",
-      "isDaily": true,
-      "source": "NPR News",
-      "sourceUrl": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
-      "publishedDate": "2026-12-23",
-      "addedDate": "2026-12-23",
-      "level": "B1",
-      "topic": "CDC Measles Response Plan",
-      "topicTh": "แผนรับมือโรคหัดของ CDC",
-      "root": "MEASLES",
+      "topic": "SpaceX Restricts Starlink in Ukraine",
+      "topicTh": "สเปซเอ็กซ์จำกัดการใช้ดาวเทียมสตาร์ลิงก์ในยูเครน",
+      "root": "RESTRICT",
       "icon": "📰",
-      "imageQuery": "health clinic vaccine symbol",
-      "rootMeaning": "โรคหัด",
-      "newsSummary": "The CDC released a new plan to stop the spread of measles. However, the plan does not have many specific details yet.",
-      "newsSummaryTh": "CDC ได้ปล่อยแผนใหม่เพื่อหยุดการแพร่ระบาดของโรคหัด แต่แผนนี้ยังขาดรายละเอียดที่ชัดเจน",
-      "rootTip": "คำว่า Measles ถึงจะมี s ลงท้าย แต่เป็นคำนามนับไม่ได้เอกพจน์ แปลว่าโรคหัด",
+      "imageQuery": "satellite dish internet drone",
+      "rootMeaning": "จำกัด ควบคุมการใช้งาน",
+      "newsSummary": "SpaceX limited Starlink internet service in Ukraine because of unauthorized drone use. The company explained that drones were used in ways they did not plan for.",
+      "newsSummaryTh": "บริษัทสเปซเอ็กซ์จำกัดการใช้อินเทอร์เน็ตสตาร์ลิงก์ในยูเครนเนื่องจากมีการใช้โดรนโดยไม่ได้รับอนุญาต ทางบริษัทอธิบายว่าโดรนถูกนำไปใช้ในลักษณะที่ไม่ได้วางแผนไว้",
+      "rootTip": "คำว่า restrict มักใช้กับกฎระเบียบหรือการจำกัดสิทธิ์ต่างๆ คล้ายกับคำว่า limit",
       "family": [
         {
-          "word": "measles",
-          "pos": "n.",
-          "ipa": "/ˈmiː.zəlz/",
-          "thaiRead": "*มี*-เซิลส์",
-          "meaning": "โรคหัด",
-          "example": "Children should get vaccinated to prevent getting sick with measles.",
-          "exampleTh": "เด็กๆ ควรได้รับการฉีดวัคซีนเพื่อป้องกันการป่วยเป็นโรคหัด",
-          "tip": "ลงท้ายด้วย s เสมอแต่ใช้เป็นคำนามเอกพจน์"
+          "word": "restrict",
+          "pos": "v.",
+          "ipa": "/rɪˈstrɪkt/",
+          "thaiRead": "รีส-*ทริค*",
+          "meaning": "จำกัด ควบคุม",
+          "example": "The company decided to restrict internet access for safety.",
+          "exampleTh": "บริษัทตัดสินใจจำกัดการเข้าถึงอินเทอร์เน็ตเพื่อความปลอดภัย",
+          "tip": "ลงท้ายด้วยเสียง -ct ออกเสียงควบกล้ำ t ชัดเจน"
         },
         {
-          "word": "plan",
+          "word": "statement",
           "pos": "n.",
-          "ipa": "/plæn/",
-          "thaiRead": "แพลน",
-          "meaning": "แผนงาน",
-          "example": "The government made a good plan to help sick people.",
-          "exampleTh": "รัฐบาลทำแผนที่ดีเพื่อช่วยเหลือผู้ป่วย",
-          "tip": "ออกเสียง pl ควบกล้ำให้ชัดเจน"
+          "ipa": "/ˈsteɪtmənt/",
+          "thaiRead": "เสท-*เมิ่น*-ทึ",
+          "meaning": "คำแถลงการณ์",
+          "example": "The manager released a formal statement about the issue.",
+          "exampleTh": "ผู้จัดการได้ออกแถลงการณ์อย่างเป็นทางการเกี่ยวกับปัญหาดังกล่าว",
+          "tip": "แยกพยางค์ state (พูด/กล่าว) + ment (การกระทำ)"
         },
         {
-          "word": "vaccine",
+          "word": "drone",
           "pos": "n.",
-          "ipa": "/ˈvæk.siːn/",
-          "thaiRead": "*แว๊ก*-ซีน",
-          "meaning": "วัคซีน",
-          "example": "Getting a vaccine protects you from many dangerous diseases.",
-          "exampleTh": "การรับวัคซีนช่วยปกป้องคุณจากโรคอันตรายหลายชนิด",
-          "tip": "เน้นเสียงหนักที่พยางค์แรก แว๊ก"
+          "ipa": "/droʊn/",
+          "thaiRead": "โดรน",
+          "meaning": "อากาศยานไร้คนขับ โดรน",
+          "example": "They used a small drone to take photos from above.",
+          "exampleTh": "พวกเขาใช้โดรนขนาดเล็กเพื่อถ่ายภาพจากมุมสูง",
+          "tip": "สระโอ (o-e) ออกเสียงยาว dr-o-ne"
         },
         {
-          "word": "outbreak",
+          "word": "company",
           "pos": "n.",
-          "ipa": "/ˈaʊt.breɪk/",
-          "thaiRead": "*เว่าท*-เบรค",
-          "meaning": "การระบาด",
-          "example": "Health workers are trying to stop a new disease outbreak.",
-          "exampleTh": "เจ้าหน้าที่สาธารณสุขกำลังพยายามหยุดการระบาดของโรคใหม่",
-          "tip": "เกิดจากคำว่า out และ break รวมกันแปลว่าการระบาดพุ่งขึ้นมา"
+          "ipa": "/ˈkʌmpəni/",
+          "thaiRead": "คัม-*พะ*-นี",
+          "meaning": "บริษัท",
+          "example": "This technology company creates fast internet satellites.",
+          "exampleTh": "บริษัทเทคโนโลยีแห่งนี้สร้างดาวเทียมอินเทอร์เน็ตความเร็วสูง",
+          "tip": "เน้นเสียงหนักที่พยางค์แรก คัม"
         }
       ],
       "listenTasks": [
         {
-          "sentence": "The CDC released a new plan to stop measles.",
-          "blankWord": "measles",
-          "thai": "CDC ออกแผนใหม่เพื่อหยุดโรคหัด",
+          "sentence": "SpaceX had to restrict Starlink service in Ukraine recently.",
+          "blankWord": "restrict",
+          "thai": "สเปซเอ็กซ์จำเป็นต้องจำกัดบริการสตาร์ลิงก์ในยูเครนเมื่อเร็วๆ นี้",
           "options": [
-            "flu",
-            "measles",
-            "cough",
-            "fever"
+            "remove",
+            "replace",
+            "restrict",
+            "release"
           ]
         },
         {
-          "sentence": "We need a strong vaccine to protect our children.",
-          "blankWord": "vaccine",
-          "thai": "เราต้องการวัคซีนที่มีประสิทธิภาพเพื่อปกป้องเด็กๆ ของเรา",
+          "sentence": "The company released an important statement this morning.",
+          "blankWord": "statement",
+          "thai": "บริษัทได้ออกแถลงการณ์สำคัญเมื่อเช้านี้",
           "options": [
-            "vaccine",
-            "medicine",
-            "nurse",
-            "doctor"
+            "statement",
+            "story",
+            "structure",
+            "system"
           ]
         },
         {
-          "sentence": "The health department is tracking a dangerous outbreak.",
-          "blankWord": "outbreak",
-          "thai": "แผนกสาธารณสุขกำลังติดตามการระบาดที่อันตราย",
+          "sentence": "They flew a drone to check the area.",
+          "blankWord": "drone",
+          "thai": "พวกเขาบินโดรนเพื่อตรวจสอบพื้นที่",
           "options": [
-            "holiday",
-            "outbreak",
-            "weather",
-            "traffic"
+            "drone",
+            "danger",
+            "driver",
+            "device"
           ]
         }
       ],
       "speakTasks": [
         {
-          "sentence": "The health agency released a new plan.",
-          "thai": "หน่วยงานด้านสุขภาพได้ออกแผนงานใหม่",
-          "pronounceTip": "เชื่อมเสียงตัว t ในคำว่า released เข้ากับ a เป็น released-a"
+          "sentence": "SpaceX restricted Starlink because of drone use.",
+          "thai": "สเปซเอ็กซ์จำกัดสตาร์ลิงก์เนื่องจากการใช้โดรน",
+          "pronounceTip": "เน้นเสียงคำว่า restrict และ drone ให้ชัดเจน"
         },
         {
-          "sentence": "Measles cases are increasing in many places.",
-          "thai": "เคสโรคหัดกำลังเพิ่มขึ้นในหลายๆ พื้นที่",
-          "pronounceTip": "ออกเสียง s ท้ายคำ cases และ places ให้ชัดเจน"
+          "sentence": "The company gave a clear statement.",
+          "thai": "บริษัทได้ให้คำแถลงการณ์ที่ชัดเจน",
+          "pronounceTip": "ออกเสียงตัว t ท้ายคำ statement ให้เบาและสั้น"
         },
         {
-          "sentence": "People should get vaccinated as soon as possible.",
-          "thai": "ผู้คนควรได้รับการฉีดวัคซีนโดยเร็วที่สุด",
-          "pronounceTip": "เน้นเสียงหนักที่คำว่า vaccinated และออกเสียง t ท้าย fast"
+          "sentence": "Ukraine used unauthorized drones.",
+          "thai": "ยูเครนใช้โดรนโดยไม่ได้รับอนุญาต",
+          "pronounceTip": "คำว่า unauthorized ค่อยๆ อ่านทีละพยางค์อัน-ออ-เทอ-ไพรส์ด"
         }
       ],
       "imageUrl": "",
       "imageCredit": ""
+    },
+    {
+      "id": "daily-2026-12-24-3",
+      "category": "daily",
+      "categoryLabel": "ข่าวรายวัน",
+      "isDaily": true,
+      "source": "NPR News",
+      "sourceUrl": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
+      "publishedDate": "2026-12-24",
+      "addedDate": "2026-12-24",
+      "level": "B1",
+      "topic": "Holiday Travel Storms",
+      "topicTh": "พายุและปัญหาสายการบินช่วงวันหยุด",
+      "root": "TRAVEL",
+      "icon": "📰",
+      "imageQuery": "snow airport flight delay",
+      "rootMeaning": "การเดินทาง",
+      "newsSummary": "Snow and heavy rain are causing big problems for holiday travel. More than 7,000 flights were delayed across the country on Wednesday.",
+      "newsSummaryTh": "หิมะและฝนตกหนักกำลังสร้างปัญหาใหญ่ให้กับการเดินทางช่วงวันหยุด มีเที่ยวบินมากกว่า 7,000เที่ยวที่ถูกเลื่อนออกไปทั่วประเทศในวันพุธ",
+      "rootTip": "สังเกตคำว่า Travel ที่แปลว่าการเดินทาง และ Flight ที่แปลว่าเที่ยวบิน ใช้บ่อยในข่าวการเดินทาง",
+      "family": [
+        {
+          "word": "delay",
+          "pos": "v.",
+          "ipa": "/dɪˈleɪ/",
+          "thaiRead": "ดิ-*เลย์*",
+          "meaning": "ล่าช้า, เลื่อนเวลา",
+          "example": "My flight was delayed for two hours because of bad weather.",
+          "exampleTh": "เที่ยวบินของฉันถูกเลื่อนออกไปสองชั่วโมงเพราะสภาพอากาศแย่",
+          "tip": "จำว่า delay คือการทำให้อะไรต้องช้าออกไปจากเวลาเดิม"
+        },
+        {
+          "word": "heavy",
+          "pos": "adj.",
+          "ipa": "/ˈhevi/",
+          "thaiRead": "เฮ้-*วี่*",
+          "meaning": "หนัก (ฝน/หิมะ)",
+          "example": "We had heavy rain and strong wind all night long.",
+          "exampleTh": "พวกเราเจอฝนตกหนักและลมแรงตลอดทั้งคืน",
+          "tip": "นอกจากน้ำหนักแล้ว heavy ยังใช้กับฝน (heavy rain) หรือจราจร (heavy traffic) ได้ด้วย"
+        },
+        {
+          "word": "weather",
+          "pos": "n.",
+          "ipa": "/ˈweðər/",
+          "thaiRead": "เว-*เดอร์*",
+          "meaning": "สภาพอากาศ",
+          "example": "The weather is very cold and snowy this Christmas.",
+          "exampleTh": "สภาพอากาศหนาวมากและมีหิมะตกในวันคริสต์มาสนี้",
+          "tip": "ระวังสะกดต่างกับ whether ที่แปลว่า 'ว่า...หรือไม่'"
+        },
+        {
+          "word": "nationwide",
+          "pos": "adv.",
+          "ipa": "/ˈneɪʃnwaɪd/",
+          "thaiRead": "เน-ชัน-*ไวด์*",
+          "meaning": "ทั่วประเทศ",
+          "example": "The store offers free delivery for all orders nationwide.",
+          "exampleTh": "ร้านค้ามีบริการจัดส่งฟรีสำหรับทุกคำสั่งซื้อทั่วประเทศ",
+          "tip": "มาจาก nation (ประเทศ) + wide (กว้าง) รวมกันเป็นทั่วประเทศ"
+        }
+      ],
+      "listenTasks": [
+        {
+          "sentence": "More than seven thousand flights were delayed by late afternoon.",
+          "blankWord": "delayed",
+          "thai": "เที่ยวบินมากกว่าเจ็ดพันเที่ยวถูกเลื่อนเวลาในช่วงบ่ายแก่ๆ",
+          "options": [
+            "booked",
+            "delayed",
+            "started",
+            "canceled"
+          ]
+        },
+        {
+          "sentence": "Heavy rain and snow are making holiday travel very difficult.",
+          "blankWord": "heavy",
+          "thai": "ฝนตกหนักและหิมะทำให้การเดินทางช่วงวันหยุดยากลำบากมาก",
+          "options": [
+            "nice",
+            "sunny",
+            "heavy",
+            "warm"
+          ]
+        },
+        {
+          "sentence": "Bad weather affected travel plans for millions of people today.",
+          "blankWord": "weather",
+          "thai": "สภาพอากาศแย่ๆ ส่งผลกระทบต่อแผนการเดินทางของคนนับล้านในวันนี้",
+          "options": [
+            "holiday",
+            "ticket",
+            "traffic",
+            "weather"
+          ]
+        }
+      ],
+      "speakTasks": [
+        {
+          "sentence": "Snow and heavy rains are causing travel problems.",
+          "thai": "หิมะและฝนตกหนักกำลังทำให้เกิดปัญหาการเดินทาง",
+          "pronounceTip": "ออกเสียงเชื่อมเสียง 'rains are' เป็น เรน-ซาร์ เพื่อความไหลลื่น"
+        },
+        {
+          "sentence": "Thousands of flights were delayed today.",
+          "thai": "เที่ยวบินนับพันเที่ยวถูกเลื่อนในวันนี้",
+          "pronounceTip": "เน้นเสียงหนักที่คำว่า 'Thousands' และออกเสียงตัว d ท้ายคำ delayed ให้ชัดเจน"
+        },
+        {
+          "sentence": "Bad weather ruined my holiday trip.",
+          "thai": "สภาพอากาศแย่ๆ ทำให้ทริปวันหยุดของฉันพังหมดเลย",
+          "pronounceTip": "ออกเสียง th ในคำว่า 'weather' ให้ถูกโดยเอาลิ้นแตะฟันบน"
+        }
+      ],
+      "imageUrl": "https://api.openverse.org/v1/images/dd4e894d-b256-40e3-9ede-89057635365b/thumb/",
+      "imageCredit": "Photo: nesnet (BY-ND)"
     }
   ]
 }
