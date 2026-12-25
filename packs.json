@@ -1,8 +1,236 @@
 {
-  "updatedAt": "2026-12-24",
-  "updatedAtIso": "2026-12-24T09:59:53+07:00",
-  "totalCount": 9,
+  "updatedAt": "2026-12-25",
+  "updatedAtIso": "2026-12-25T09:53:32+07:00",
+  "totalCount": 11,
   "lessons": [
+    {
+      "id": "life-2026-12-25-1",
+      "category": "life",
+      "categoryLabel": "ชีวิตประจำวัน & งาน",
+      "isDaily": false,
+      "source": "Real-Life & Work",
+      "addedDate": "2026-12-25",
+      "level": "A2-B1",
+      "topic": "Explaining Health Symptoms at Pharmacy",
+      "topicTh": "การบอกอาการป่วยที่ร้านขายยา",
+      "root": "I HAVE A",
+      "icon": "💊",
+      "imageQuery": "pharmacy medicine pharmacist counter",
+      "rootMeaning": "ฉันมีอาการ... / ฉันปวด...",
+      "newsSummary": "Pharmacist: 'Hi! How can I help you today?' Customer: 'I am not feeling well. I have a sore throat and a runny nose.'",
+      "newsSummaryTh": "เภสัชกร: 'สวัสดีครับ วันนี้มีอะไรให้ช่วยไหมครับ?' ลูกค้า: 'รู้สึกไม่ค่อยสบายครับ ผมมีอาการเจ็บคอและน้ำมูกไหล' (ใช้สื่อสารจริงเมื่อไปร้านขายยาต่างประเทศ)",
+      "rootTip": "เวลาบอกอาการป่วยเบื้องต้น ใช้รูปประโยค 'I have a + อาการ' ได้ทันที เช่น I have a headache (ปวดหัว) หรือ I have a fever (มีไข้)",
+      "family": [
+        {
+          "word": "sore throat",
+          "pos": "n.",
+          "ipa": "/sɔːr θroʊt/",
+          "thaiRead": "*ซอร์* *โธรท*",
+          "meaning": "อาการเจ็บคอ",
+          "example": "I have a sore throat and need some medicine.",
+          "exampleTh": "ฉันมีอาการเจ็บคอและต้องการยาบางอย่าง",
+          "tip": "เสียง th ใน throat ให้เอาปลายลิ้นแตะฟันหน้าแล้วพ่นลมออกเบาๆ"
+        },
+        {
+          "word": "feel dizzy",
+          "pos": "v.",
+          "ipa": "/fiːl ˈdɪzi/",
+          "thaiRead": "ฟีล *ดิซซี*",
+          "meaning": "รู้สึกเวียนหัว",
+          "example": "I feel dizzy when I stand up too fast.",
+          "exampleTh": "ฉันรู้สึกเวียนหัวเวลาลุกขึ้นยืนเร็วเกินไป",
+          "tip": "เน้นเสียง z ใน dizzy ให้สั่นลำคอเล็กน้อย ไม่ใช่เสียง s"
+        },
+        {
+          "word": "runny nose",
+          "pos": "n.",
+          "ipa": "/ˈrʌni noʊz/",
+          "thaiRead": "*รันนี* โนซ",
+          "meaning": "น้ำมูกไหล",
+          "example": "Do you have any medication for a runny nose?",
+          "exampleTh": "คุณมียารักษาอาการน้ำมูกไหลไหมครับ?",
+          "tip": "nose ออกเสียง z ลงท้าย ไม่ใช่เสียง s"
+        },
+        {
+          "word": "allergic to",
+          "pos": "adj.",
+          "ipa": "/əˈlɜːrdʒɪk tuː/",
+          "thaiRead": "อะ*เลอร์จิก* ทู",
+          "meaning": "แพ้ (ยา หรือ อาหาร)",
+          "example": "Please note that I am allergic to penicillin.",
+          "exampleTh": "โปรดทราบว่าฉันแพ้ยาเพนิซิลลินค่ะ",
+          "tip": "allergic เน้นเสียงหนักที่พยางค์กลาง 'เลอร์'"
+        }
+      ],
+      "listenTasks": [
+        {
+          "sentence": "I need something for a sore throat please.",
+          "blankWord": "sore throat",
+          "thai": "ฉันต้องการยาสำหรับอาการเจ็บคอครับ",
+          "options": [
+            "stomach pain",
+            "sore throat",
+            "head allergy",
+            "dizzy nose"
+          ]
+        },
+        {
+          "sentence": "Do you feel dizzy after taking this medicine?",
+          "blankWord": "feel dizzy",
+          "thai": "คุณรู้สึกเวียนหัวหลังจากทานยานี้ไหม?",
+          "options": [
+            "pain fever",
+            "feel dizzy",
+            "runny throat",
+            "have cough"
+          ]
+        },
+        {
+          "sentence": "Please tell the doctor if you are allergic to penicillin.",
+          "blankWord": "allergic to",
+          "thai": "กรุณาบอกแพทย์หากคุณแพ้ยาเพนิซิลลิน",
+          "options": [
+            "allergic to",
+            "tired with",
+            "sick of",
+            "afraid of"
+          ]
+        }
+      ],
+      "speakTasks": [
+        {
+          "sentence": "I have a terrible headache and a fever.",
+          "thai": "ฉันปวดหัวมากและมีไข้",
+          "pronounceTip": "เชื่อมเสียง 'have a' เป็น 'แฮฟ-เวอะ' และออกเสียง headache ว่า 'เฮด-เอค'"
+        },
+        {
+          "sentence": "Is this medicine safe for children?",
+          "thai": "ยานี้ปลอดภัยสำหรับเด็กไหมครับ?",
+          "pronounceTip": "เน้นเสียงสูงท้ายประโยคคำถาม Is... ? และออกเสียง safe พ่นลมริมฝีปากล่าง"
+        },
+        {
+          "sentence": "How many times a day should I take this?",
+          "thai": "ฉันควรทานยานี้วันละกี่ครั้ง?",
+          "pronounceTip": "เชื่อมเสียง 'times a' เป็น 'ไทม์-เซอะ' และเน้นคำว่า 'How' กับ 'take'"
+        }
+      ],
+      "imageUrl": "https://api.openverse.org/v1/images/4e3206bb-b4d9-4347-89d1-54e04060e603/thumb/",
+      "imageCredit": "Photo: Seth Capitulo (BY)"
+    },
+    {
+      "id": "media-2026-12-25-1",
+      "category": "media",
+      "categoryLabel": "หนัง & เพลง",
+      "isDaily": false,
+      "source": "Movies & Songs",
+      "addedDate": "2026-12-25",
+      "level": "A2-B1",
+      "topic": "Fresh Starts in Pop Songs",
+      "topicTh": "เริ่มต้นใหม่ตามจังหวะเพลงป็อป",
+      "root": "A FRESH START",
+      "icon": "🎬",
+      "imageQuery": "acoustic guitar vinyl record sunrise bookshelf",
+      "rootMeaning": "การเริ่มต้นใหม่ / การเริ่มนับหนึ่งใหม่",
+      "newsSummary": "As the new year begins, many indie pop songs talk about leaving the past behind. Starting a new chapter gives us energy and hope for the future.",
+      "newsSummaryTh": "ช่วงเวลาเริ่มต้นใหม่หรือหลังจากผ่านมรสุมชีวิต เพลงแนวอินดี้และป็อปมักจะพูดถึงการทิ้งอดีตไว้ข้างหลัง ประโยคแนว 'A Fresh Start' ให้ความรู้สึกแจ่มใส มีความหวัง เหมาะสำหรับใช้บอกเล่าการเปลี่ยนบทใหม่ของชีวิต",
+      "rootTip": "ประโยคนี้ใช้พูดได้ทั้งเรื่องงาน ความสัมพันธ์ หรือนิสัยส่วนตัว เมื่อต้องการบอกว่าจะเริ่มต้นใหม่โดยไม่ยึดติดกับความผิดพลาดในอดีต",
+      "family": [
+        {
+          "word": "turn over a new leaf",
+          "pos": "phrase",
+          "ipa": "/tɜːrn ˈoʊvər ə nuː liːf/",
+          "thaiRead": "*เทิร์น* *โอ้*เว่อร์ เออะ นู *ลีฟ*",
+          "meaning": "เริ่มต้นใหม่ เปลี่ยนปรับปรุงตัวเองเป็นคนที่ดีขึ้น",
+          "example": "I decided to turn over a new leaf this year.",
+          "exampleTh": "ฉันตัดสินใจที่จะเริ่มต้นใหม่และเป็นคนที่ดีขึ้นในปีนี้",
+          "tip": "คำว่า leaf ในที่นี้หมายถึงหน้าหนังสือ (page) ไม่ใช่ใบไม้บนต้นไม้"
+        },
+        {
+          "word": "in the blink of an eye",
+          "pos": "phrase",
+          "ipa": "/ɪn ðə blɪŋk əv ən aɪ/",
+          "thaiRead": "อิน เดอะ *บลิงก์* เอิฟ เอิน *ไอ*",
+          "meaning": "ชั่วพริบตาเดียว / รวดเร็วมาก",
+          "example": "Time passed in the blink of an eye during summer.",
+          "exampleTh": "เวลาผ่านไปอย่างรวดเร็วราวกับพริบตาเดียวในช่วงฤดูร้อน",
+          "tip": "เน้นเสียงหนักที่ blink และ eye พร้อมเชื่อมเสียง blink-of-an-eye เข้าด้วยกัน"
+        },
+        {
+          "word": "blast from the past",
+          "pos": "phrase",
+          "ipa": "/blæst frəm ðə pæst/",
+          "thaiRead": "*บลาสต์* เฟรอม เดอะ *พาสต์*",
+          "meaning": "สิ่งที่ทำให้หวนคิดถึงความหลังอย่างมีความสุข",
+          "example": "Hearing that old song was a blast from the past.",
+          "exampleTh": "การได้ฟังเพลงเก่านั้นเป็นสิ่งที่ทำให้หวนคิดถึงอดีตสุดๆ",
+          "tip": "นิยมใช้พูดเวลาเจอเพลงเก่า ของสะสมเก่า หรือเจอเพื่อนเก่าที่ไม่ได้เจอกันนาน"
+        },
+        {
+          "word": "start from scratch",
+          "pos": "phrase",
+          "ipa": "/stɑːrt frəm skrætʃ/",
+          "thaiRead": "*สตาร์ต* เฟรอม *สแครตช์*",
+          "meaning": "เริ่มต้นใหม่หมดตั้งแต่ศูนย์",
+          "example": "We had to start from scratch after losing our files.",
+          "exampleTh": "พวกเราต้องเริ่มนับหนึ่งใหม่หลังจากไฟล์หายหมด",
+          "tip": "คำว่า scratch ในที่นี้มาจากเส้นขีดเริ่มต้นจุดปล่อยตัวในการแข่งขันกีฬา"
+        }
+      ],
+      "listenTasks": [
+        {
+          "sentence": "I want to turn over a new leaf today.",
+          "blankWord": "turn over a new leaf",
+          "thai": "ฉันอยากจะเริ่มต้นเป็นคนใหม่ตั้งแต่วันนี้",
+          "options": [
+            "start from scratch",
+            "turn over a new leaf",
+            "in the blink of an eye",
+            "blast from the past"
+          ]
+        },
+        {
+          "sentence": "That sweet song was a blast from the past for me.",
+          "blankWord": "blast from the past",
+          "thai": "เพลงเพราะๆ เพลงนั้นทำให้นึกถึงความหลังหวานๆ",
+          "options": [
+            "turn over a new leaf",
+            "start from scratch",
+            "in the blink of an eye",
+            "blast from the past"
+          ]
+        },
+        {
+          "sentence": "The entire year flew by in the blink of an eye.",
+          "blankWord": "in the blink of an eye",
+          "thai": "เวลาทั้งปีผ่านไปอย่างรวดเร็วในชั่วพริบตา",
+          "options": [
+            "start from scratch",
+            "in the blink of an eye",
+            "turn over a new leaf",
+            "blast from the past"
+          ]
+        }
+      ],
+      "speakTasks": [
+        {
+          "sentence": "It is time to turn over a new leaf.",
+          "thai": "ถึงเวลาเริ่มต้นเป็นคนใหม่แล้ว",
+          "pronounceTip": "เชื่อมเสียง turn-over (เทิร์น-โนเว่อร์) และลงท้ายเสียง leaf ให้ชัดเจน"
+        },
+        {
+          "sentence": "That music was a blast from the past.",
+          "thai": "เพลงนั้นทำให้นึกถึงความหลังจังเลย",
+          "pronounceTip": "ออกเสียง st ท้ายคำว่า blast และ past ให้ได้ยินเสียงลมเบาๆ"
+        },
+        {
+          "sentence": "Everything changed in the blink of an eye.",
+          "thai": "ทุกอย่างเปลี่ยนแปลงไปในชั่วพริบตาเดียว",
+          "pronounceTip": "รวบเสียง blink-of-an-eye เป็นจังหวะเดียวต่อเนื่องกัน"
+        }
+      ],
+      "imageUrl": "https://api.openverse.org/v1/images/ac07f489-82f2-4f73-8056-aefc58dea517/thumb/",
+      "imageCredit": "Photo: Thomas Cizauskas (BY-NC-ND)"
+    },
     {
       "id": "life-2026-12-24-1",
       "category": "life",

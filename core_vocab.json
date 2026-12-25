@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-24",
-  "updatedAtIso": "2026-12-24T09:59:53+07:00",
-  "totalSets": 5,
-  "totalWords": 25,
+  "updatedAt": "2026-12-25",
+  "updatedAtIso": "2026-12-25T09:53:32+07:00",
+  "totalSets": 6,
+  "totalWords": 30,
   "sets": [
     {
       "id": "vc-2026-12-21-1",
@@ -376,6 +376,81 @@
           "exampleTh": "ตรงไปแล้วเลี้ยวขวาตรงนี้",
           "blankSent": "Go straight and turn ____ here.",
           "tip": "ทำปากจู๋ก่อนออกเสียงตัว R ไม่สับสนกับ Light"
+        }
+      ]
+    },
+    {
+      "id": "vc-2026-12-25-1",
+      "level": "A1",
+      "icon": "🛒",
+      "addedDate": "2026-12-25",
+      "title": "Shopping & Money",
+      "titleTh": "ศัพท์ซื้อของ ราคา ส่วนลด และการจ่ายเงิน",
+      "words": [
+        {
+          "word": "price",
+          "pos": "n.",
+          "ipa": "/praɪs/",
+          "thaiRead": "ไพรส์",
+          "meaning": "ราคา",
+          "chunk": "good price",
+          "chunkTh": "ราคากดดี",
+          "example": "The price of this shirt is very cheap.",
+          "exampleTh": "ราคาเสื้อตัวนี้ถูกมาก",
+          "blankSent": "The ____ of this shirt is very cheap.",
+          "tip": "จำง่ายๆ ไพรส์ แปลว่า ราคา ลองถามพนักงานว่า What is the price?"
+        },
+        {
+          "word": "cheap",
+          "pos": "adj.",
+          "ipa": "C/tʃiːp/",
+          "thaiRead": "ชีพ",
+          "meaning": "ราคาถูก",
+          "chunk": "so cheap",
+          "chunkTh": "ถูกมาก",
+          "example": "This red bag is cheap today.",
+          "exampleTh": "กระเป๋าแดงใบนี้ราคาถูกวันนี้",
+          "blankSent": "This red bag is ____ today.",
+          "tip": "เสียง ชีพ คล้ายคำว่า ชีพ (ชีวิต) ซื้อของถูกเหมือนได้ชีวิตใหม่"
+        },
+        {
+          "word": "expensive",
+          "pos": "adj.",
+          "ipa": "/ɪkˈspensɪv/",
+          "thaiRead": "อิค-*สเปน*-ซิฟ",
+          "meaning": "ราคาแพง",
+          "chunk": "too expensive",
+          "chunkTh": "แพงเกินไป",
+          "example": "That gold watch is too expensive for me.",
+          "exampleTh": "นาฬิกาทองเรือนนั้นแพงเกินไปสำหรับฉัน",
+          "blankSent": "That gold watch is too ____ for me.",
+          "tip": "นึกถึงเวลาไปเที่ยวสเปนแล้วเงินหมด เพราะของแพง"
+        },
+        {
+          "word": "sale",
+          "pos": "n.",
+          "ipa": "/seɪl/",
+          "thaiRead": "เซล",
+          "meaning": "การลดราคา",
+          "chunk": "on sale",
+          "chunkTh": "ลดราคาอยู่",
+          "example": "These shoes are on sale this week.",
+          "exampleTh": "รองเท้าเหล่านี้กำลังลดราคาอยู่สัปดาห์นี้",
+          "blankSent": "These shoes are on ____ this week.",
+          "tip": "คำฮิตติดปากคนไทย เซล แปลว่า ลดราคา รีบพุ่งตัวไปซื้อ"
+        },
+        {
+          "word": "pay",
+          "pos": "v.",
+          "ipa": "/peɪ/",
+          "thaiRead": "เพย์",
+          "meaning": "จ่ายเงิน",
+          "chunk": "pay cash",
+          "chunkTh": "จ่ายเงินสด",
+          "example": "I will pay for the coffee now.",
+          "exampleTh": "ฉันจะจ่ายเงินค่ากาแฟตอนนี้เลย",
+          "blankSent": "I will ____ for the coffee now.",
+          "tip": "เพย์ คล้ายระบบจ่ายเงินยอดฮิต สะดวกและจำง่าย"
         }
       ]
     }

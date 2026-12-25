@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-24",
-  "updatedAtIso": "2026-12-24T09:59:53+07:00",
-  "totalCount": 5,
+  "updatedAt": "2026-12-25",
+  "updatedAtIso": "2026-12-25T09:53:32+07:00",
+  "totalCount": 6,
   "lessons": [
     {
       "id": "fd-2026-12-21-1",
@@ -355,6 +355,77 @@
           "structureHint": "[ประธาน] + [works] + [in] + [สถานที่]",
           "firstLetterHint": "H_ w____ i_ B______.",
           "tip": "เชื่อมเสียง 'works in' เป็น เวิร์ค-ซิน"
+        }
+      ]
+    },
+    {
+      "id": "fd-2026-12-25-1",
+      "step": 10,
+      "level": "A2",
+      "icon": "🔄",
+      "addedDate": "2026-12-25",
+      "title": "PAST TENSE STORYTELLING",
+      "titleTh": "เล่าเรื่องที่เกิดขึ้นเมื่อวานหรือสัปดาห์ก่อนให้คล่อง",
+      "formula": "Subject + V.2 (went/saw/ate) + Yesterday/Last night",
+      "wrongEx": "Yesterday I go to market and buy some food.",
+      "rightEx": "Yesterday I went to the market and bought some food.",
+      "ruleTip": "เวลาเล่าเรื่องในอดีต อย่าลืมเปลี่ยนกริยาเป็นช่องที่ 2 และฝรั่งมักจะเชื่อมเสียงคำว่า went to เป็น เว็น-ทู แบบรวบเสียงสั้นๆ",
+      "blindTasks": [
+        {
+          "sentence": "I woke up early and drank hot coffee this morning.",
+          "thai": "ฉันตื่นนอนแต่เช้าและดื่มกาแฟร้อนเช้านี้",
+          "options": [
+            "ฉันตื่นนอนแต่เช้าและดื่มกาแฟร้อนเช้านี้",
+            "ฉันนอนตื่นสายและไม่ได้ดื่มกาแฟ",
+            "ฉันชอบดื่มกาแฟร้อนในตอนเช้า",
+            "ฉันกำลังจะตื่นนอนและดื่มกาแฟ"
+          ],
+          "note": "ระวังคำว่า woke up ฝรั่งจะเชื่อมเสียงเป็น โว-คัป และ drank hot จะออกเสียงควบกันเป็น แดร็งค็อท"
+        },
+        {
+          "sentence": "She bought a new dress at the mall yesterday.",
+          "thai": "เธอซื้อชุดเดรสตัวใหม่ที่ห้างสรรพสินค้าเมื่อวานนี้",
+          "options": [
+            "เธอกำลังหาซื้อชุดเดรสใหม่ที่ห้าง",
+            "เธอขายชุดเดรสเก่าที่ห้างเมื่อวานนี้",
+            "เธอจะไปซื้อชุดเดรสใหม่สัปดาห์หน้า",
+            "เธอซื้อชุดเดรสตัวใหม่ที่ห้างสรรพสินค้าเมื่อวานนี้"
+          ],
+          "note": "คำว่า bought ออกเสียงเหมือน บ็อท และ at the จะออกเสียงรวบเป็น แอท-เดอะ แบบเร็วๆ"
+        },
+        {
+          "sentence": "We watched a funny movie with friends last night.",
+          "thai": "พวกเราดูหนังตลกกับเพื่อนๆ เมื่อคืนนี้",
+          "options": [
+            "พวกเรากำลังดูหนังตลกในคืนนี้",
+            "พวกเราชอบดูหนังตลกตอนกลางคืน",
+            "พวกเราดูหนังตลกกับเพื่อนๆ เมื่อคืนนี้",
+            "พวกเราจะไปดูหนังตลกกับเพื่อนพรุ่งนี้"
+          ],
+          "note": "คำว่า watched ลงท้ายด้วยเสียง /t/ และเชื่อมเข้ากับคำว่า a เป็น ว็อท-ช์ทะ"
+        }
+      ],
+      "recallTasks": [
+        {
+          "thai": "ฉันกินข้าวเหนียวมะม่วงเมื่อวานซืนนี้",
+          "sentence": "I ate mango sticky rice the day before yesterday.",
+          "structureHint": "[I ate] + [___]",
+          "firstLetterHint": "I a__ m____ s_____ r____?",
+          "tip": "คำว่า ate ออกเสียงว่า เอท และเชื่อมเสียงกับ mango เป็น เอท-แมงโก"
+        },
+        {
+          "thai": "พวกเขาไปเที่ยวทะเลเมื่อสัปดาห์ที่แล้ว",
+          "sentence": "They went to the beach last week.",
+          "structureHint": "[They went] + [___]",
+          "firstLetterHint": "T___ w___ t__ b____ l___ w____.",
+          "tip": "ออกเสียง went to ให้ติดกันเป็น เว็น-ทู อย่าเว้นวรรคหายใจ"
+        },
+        {
+          "thai": "ฉันเจอเพื่อนเก่าตอนเดินทางไปทำงาน",
+          "sentence": "I met an old friend on the way to work.",
+          "structureHint": "[I met] + [___]",
+          "firstLetterHint": "I m__ a_ o__ f_____ o_ t__ w__.",
+          "tip": "met an ออกเสียงเชื่อมเสียงเป็น เม็ท-ทัน ฟังให้ดีจะเหมือนพยางค์เดียวกัน"
         }
       ]
     }
