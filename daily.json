@@ -1,355 +1,355 @@
 {
-  "updatedAt": "2026-12-25",
-  "updatedAtIso": "2026-12-25T09:53:32+07:00",
+  "updatedAt": "2026-12-26",
+  "updatedAtIso": "2026-12-26T09:44:30+07:00",
   "generator": "rss-gemini",
   "lessons": [
     {
-      "id": "daily-2026-12-25-1",
+      "id": "daily-2026-12-26-1",
       "category": "daily",
       "categoryLabel": "ข่าวรายวัน",
       "isDaily": true,
       "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-      "publishedDate": "2026-12-25",
-      "addedDate": "2026-12-25",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "publishedDate": "2026-12-26",
+      "addedDate": "2026-12-26",
       "level": "B1",
-      "topic": "Ukraine Truce Largely Holds",
-      "topicTh": "การหยุดยิงในยูเครนยังคงดำเนินอยู่",
-      "root": "TRUCE",
-      "icon": "🕊️",
-      "imageQuery": "peace treaty flag",
-      "rootMeaning": "การพักรบชั่วคราว",
-      "newsSummary": "Leaders of Ukraine and Russia reported that the temporary truce is mostly holding. Both sides reported only minor violations, and allies hope to extend the peace.",
-      "newsSummaryTh": "ผู้นำยูเครนและรัสเซียรายงานว่าการพักรบชั่วคราวส่วนใหญ่ยังคงมีผล ทั้งสองฝ่ายระบุว่ามีการละเมิดข้อตกลงเพียงเล็กน้อย และชาติพันธมิตรหวังว่าจะขยายเวลาพักรบออกไป",
-      "rootTip": "คำว่า truce หมายถึงการตกลงหยุดสู้รบกันชั่วคราว ออกเสียงคล้าย 'ทรูส' ลงท้ายด้วยเสียงลมสั้นๆ",
+      "topic": "Missile Attack On Kyiv",
+      "topicTh": "รัสเซียโจมตีขีปนาวุธใส่เคียฟ",
+      "root": "ATTACK",
+      "icon": "📰",
+      "imageQuery": "city explosion smoke destruction",
+      "rootMeaning": "การโจมตี",
+      "newsSummary": "Russia launched a missile attack on Kyiv after a Christmas ceasefire ended. The mayor reported loud explosions and told people to stay in shelters.",
+      "newsSummaryTh": "รัสเซียยิงขีปนาวุธโจมตีเมืองเคียฟหลังสิ้นสุดการหยุดยิงช่วงคริสต์มาส นายกเทศมนตรีรายงานว่ามีเสียงระเบิดดังขึ้นและบอกให้ประชาชนหลบอยู่ในที่พักพิง",
+      "rootTip": "คำว่า attack ใช้ได้ทั้งเป็นคำนาม (การโจมตี) และคำกริยา (โจมตี) ในข่าวภาษาอังกฤษมักเจอเกี่ยวกับการปะทะหรือภัยพิบัติ",
       "family": [
         {
-          "word": "truce",
+          "word": "attack",
           "pos": "n.",
-          "ipa": "/truːs/",
-          "thaiRead": "*ทรูส*",
-          "meaning": "การพักรบชั่วคราว",
-          "example": "Both sides agreed to a temporary truce for the holidays.",
-          "exampleTh": "ทั้งสองฝ่ายตกลงที่จะพักรบชั่วคราวในช่วงวันหยุด",
-          "tip": "ลงท้ายด้วยเสียง /s/ พ่นลมเบาๆ ที่ปลายลิ้น"
+          "ipa": "/əˈtæk/",
+          "thaiRead": "อะ-*แท็ค*",
+          "meaning": "การโจมตี",
+          "example": "The city experienced a sudden missile attack late last night.",
+          "exampleTh": "เมืองดังกล่าวเผชิญกับการโจมตีด้วยขีปนาวุธกะทันหันเมื่อดึกวานนี้",
+          "tip": "เน้นเสียงหนักที่พยางค์หลัง taCK ออกเสียง t ท้ายคำให้ชัด"
         },
         {
-          "word": "calm",
-          "pos": "adj.",
-          "ipa": "/kɑːm/",
-          "thaiRead": "*คาม*",
-          "meaning": "สงบ, ไร้ความวุ่นวาย",
-          "example": "The sea was very calm early this morning.",
-          "exampleTh": "ทะเลสงบเงียบมากเมื่อช่วงเช้าตรู่วันนี้",
-          "tip": "ตัว l ไม่ออกเสียง ให้ออกเสียงเป็น 'คาม' ลากเสียงยาวนิดหน่อย"
+          "word": "ceasefire",
+          "pos": "n.",
+          "ipa": "/ˈsiːs.faɪər/",
+          "thaiRead": "*ซีส*-ไฟเออร์",
+          "meaning": "การหยุดยิง",
+          "example": "Both countries agreed to a short ceasefire during the holiday.",
+          "exampleTh": "ทั้งสองประเทศตกลงที่จะหยุดยิงระยะสั้นในช่วงวันหยุด",
+          "tip": "เกิดจากคำว่า cease (หยุด) รวมกับ fire (ไฟ/การยิง)"
         },
         {
-          "word": "minor",
-          "pos": "adj.",
-          "ipa": "/ˈmaɪ.nər/",
-          "thaiRead": "*มาย*-เนอะร",
-          "meaning": "เล็กน้อย, ไม่ร้ายแรง",
-          "example": "There were only a few minor problems during the event.",
-          "exampleTh": "มีปัญหาเพียงเล็กน้อยเกิดขึ้นระหว่างการจัดงาน",
-          "tip": "เน้นเสียงหนักที่พยางค์แรก 'มาย' ชัดๆ"
-        },
-        {
-          "word": "extend",
+          "word": "shelter",
           "pos": "v.",
-          "ipa": "/ɪkˈstend/",
-          "thaiRead": "อิค-*สเตนด์*",
-          "meaning": "ขยายเวลา, ยืดออกไป",
-          "example": "We decided to extend our trip by two days.",
-          "exampleTh": "พวกเราตัดสินใจขยายเวลาการเดินทางออกไปอีกสองวัน",
-          "tip": "เน้นเสียงหนักที่พยางค์หลัง 'สเตนด์' และมีเสียง /d/ ท้ายคำเบาๆ"
+          "ipa": "/ˈʃel.tər/",
+          "thaiRead": "*เชล*-เทอร์",
+          "meaning": "หลบภัย, ที่พักพิง",
+          "example": "Residents were told to shelter safely in underground stations.",
+          "exampleTh": "ประชาชนถูกบอกให้หลบภัยอย่างปลอดภัยในสถานีใต้ดิน",
+          "tip": "จำง่ายๆ ว่า shelter คือที่ที่เราอยู่แล้วรู้สึกปลอดภัยจากอันตราย"
+        },
+        {
+          "word": "explosion",
+          "pos": "n.",
+          "ipa": "/ɪkˈsploʊ.ʒən/",
+          "thaiRead": "อิค-*สโปล*-เจิ่น",
+          "meaning": "การระเบิด",
+          "example": "A loud explosion shook the buildings in the capital city.",
+          "exampleTh": "เสียงระเบิดดังสนั่นทำให้ตึกต่างๆ ในเมืองหลวงสั่นสะเทือน",
+          "tip": "ลงเสียงหนักที่พยางค์กลาง ploard และระวังเสียง s และ pl ควบกล้ำ"
         }
       ],
       "listenTasks": [
         {
-          "sentence": "Both nations agreed to maintain the temporary truce.",
-          "blankWord": "truce",
-          "thai": "ทั้งสองประเทศตกลงที่จะรักษาการพักรบชั่วคราวเอาไว้",
+          "sentence": "Russia launched a missile attack on the capital city.",
+          "blankWord": "attack",
+          "thai": "รัสเซียเปิดฉากโจมตีด้วยขีปนาวุธใส่เมืองหลวง",
           "options": [
-            "truce",
-            "minor",
-            "calm",
-            "extend"
+            "ceasefire",
+            "shelter",
+            "attack",
+            "explosion"
           ]
         },
         {
-          "sentence": "The room remained calm despite the sudden news.",
-          "blankWord": "calm",
-          "thai": "ห้องนั้นยังคงสงบแม้จะมีข่าวด่วนเข้ามา",
+          "sentence": "The temporary ceasefire ended after only two days.",
+          "blankWord": "ceasefire",
+          "thai": "การหยุดยิงชั่วคราวสิ้นสุดลงหลังจากผ่านไปเพียงสองวัน",
           "options": [
-            "calm",
-            "extend",
-            "truce",
-            "minor"
+            "explosion",
+            "shelter",
+            "ceasefire",
+            "attack"
           ]
         },
         {
-          "sentence": "They plan to extend the contract next month.",
-          "blankWord": "extend",
-          "thai": "พวกเขาวางแผนที่จะขยายสัญญาในเดือนหน้า",
+          "sentence": "People need to find a safe shelter right now.",
+          "blankWord": "shelter",
+          "thai": "ผู้คนจำเป็นต้องหาที่หลบภัยที่ปลอดภัยเดี๋ยวนี้",
           "options": [
-            "calm",
-            "truce",
-            "minor",
-            "extend"
+            "explosion",
+            "attack",
+            "ceasefire",
+            "shelter"
           ]
         }
       ],
       "speakTasks": [
         {
-          "sentence": "The temporary truce is holding quite well.",
-          "thai": "การพักรบชั่วคราวยังคงดำเนินไปด้วยดี",
-          "pronounceTip": "อย่าลืมออกเสียงลม /s/ ท้ายคำว่า truce ให้ชัดเจน"
+          "sentence": "Russia launched a missile attack on Kyiv.",
+          "thai": "รัสเซียโจมตีด้วยขีปนาวุธใส่เคียฟ",
+          "pronounceTip": "ออกเสียงเชื่อมคำว่า launched a เป็น ลอนช์-ทา"
         },
         {
-          "sentence": "The situation was calm in most areas.",
-          "thai": "สถานการณ์สงบลงในพื้นที่ส่วนใหญ่",
-          "pronounceTip": "คำว่า calm ไม่ออกเสียงตัว L ให้ออกเสียงว่า คาม สั้นๆ สบายๆ"
+          "sentence": "The mayor told residents to stay in shelters.",
+          "thai": "นายกเทศมนตรีบอกให้ประชาชนอยู่ในที่พักพิง",
+          "pronounceTip": "ออกเสียงพยางค์ท้าย shelter ให้เบาและสั้น"
         },
         {
-          "sentence": "Allies want to extend the peace deal.",
-          "thai": "กลุ่มพันธมิตรต้องการขยายเวลาข้อตกลงสันติภาพ",
-          "pronounceTip": "เน้นเสียงหนักที่พยางค์หลังของคำว่า ex-TEND"
+          "sentence": "Loud explosions were reported across the city.",
+          "thai": "มีรายงานเสียงระเบิดดังทั่วเมือง",
+          "pronounceTip": "เน้นเสียงหนักที่คำว่า explosions ให้ชัดเจน"
         }
       ],
-      "imageUrl": "https://api.openverse.org/v1/images/1aefd0ca-7246-4df7-8d29-22a5fbf995da/thumb/",
-      "imageCredit": "Photo: archer10 (Dennis) (BY-SA)"
+      "imageUrl": "https://api.openverse.org/v1/images/6d729e67-d349-45b3-8347-3524ac9ac236/thumb/",
+      "imageCredit": "Photo: smlp.co.uk (BY)"
     },
     {
-      "id": "daily-2026-12-25-2",
+      "id": "daily-2026-12-26-2",
       "category": "daily",
       "categoryLabel": "ข่าวรายวัน",
       "isDaily": true,
       "source": "BBC Tech",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "publishedDate": "2026-12-25",
-      "addedDate": "2026-12-25",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+      "publishedDate": "2026-12-26",
+      "addedDate": "2026-12-26",
       "level": "B1",
-      "topic": "Smart Glasses Sales Banned",
-      "topicTh": "เนเธอร์แลนด์สั่งแบนแว่นตาอัจฉริยะของ Meta",
-      "root": "BAN",
+      "topic": "AI vs Voice Actors",
+      "topicTh": "นักพากย์เสียงกับเอไอ",
+      "root": "ARTIFICIAL",
       "icon": "📰",
-      "imageQuery": "smart glasses tech",
-      "rootMeaning": "สั่งห้าม / แบน",
-      "newsSummary": "The Netherlands has banned the sale of Meta smart glasses over privacy concerns. Meta announced it will appeal the decision, arguing that officials made an incorrect assessment.",
-      "newsSummaryTh": "เนเธอร์แลนด์สั่งห้ามขายแว่นตาอัจฉริยะของ Meta เนื่องจากความกังวลเรื่องความเป็นส่วนตัว ด้าน Meta ประกาศว่าจะยื่นอุทธรณ์คำตัดสิน โดยอ้างว่าเจ้าหน้าที่ประเมินข้อมูลไม่ถูกต้อง",
-      "rootTip": "คำว่า 'ban' แปลว่า 'สั่งห้าม' มักพบบ่อยในพาดหัวข่าวเมื่อสินค้าหรือบริการถูกระงับใช้ตามกฎหมาย",
+      "imageQuery": "microphone recording studio actor",
+      "rootMeaning": "ปัญญาประดิษฐ์",
+      "newsSummary": "German voice actors are worried about new contracts. They fear artificial intelligence might replace them in the future.",
+      "newsSummaryTh": "นักพากย์ชาวเยอรมันกังวลเกี่ยวกับสัญญาฉบับใหม่ พวกเขาเกรงว่าปัญญาประดิษฐ์อาจมาแทนที่พวกเขาในอนาคต",
+      "rootTip": "คำว่า Artificial Intelligence มักย่อว่า AI ซึ่งเป็นเทรนด์ข่าวเทคโนโลยีที่พบได้บ่อยในปัจจุบัน",
       "family": [
         {
-          "word": "ban",
-          "pos": "v.",
-          "ipa": "/bæn/",
-          "thaiRead": "*แบน*",
-          "meaning": "สั่งห้าม, แบน",
-          "example": "The school decided to ban mobile phones in class.",
-          "exampleTh": "โรงเรียนตัดสินใจสั่งห้ามใช้โทรศัพท์มือถือในห้องเรียน",
-          "tip": "ออกเสียงสระแอให้ชัดเจนและจบด้วยเสียง /n/"
-        },
-        {
-          "word": "privacy",
+          "word": "contract",
           "pos": "n.",
-          "ipa": "/ˈpraɪ.və.si/",
-          "thaiRead": "*ไพร้*-เวอะ-ซี",
-          "meaning": "ความเป็นส่วนตัว",
-          "example": "Smart cameras can create serious problems for personal privacy.",
-          "exampleTh": "กล้องอัจฉริยะอาจสร้างปัญหาร้ายแรงต่อความเป็นส่วนตัว",
-          "tip": "เน้นเสียงหนักที่พยางค์แรก และใช้ฟันบนแตะริมฝีปากล่างเพื่อออกเสียง v"
+          "ipa": "/ˈkɒntrækt/",
+          "thaiRead": "คอน-*แทรค*",
+          "meaning": "สัญญาจ้าง",
+          "example": "The actors refused to sign the unfair work contract.",
+          "exampleTh": "เหล่านักพากย์ปฏิเสธที่จะเซ็นสัญญาจ้างงานที่ไม่ยุติธรรม",
+          "tip": "เน้นเสียงหนักที่พยางค์แรก คอน-แทรค"
         },
         {
-          "word": "appeal",
+          "word": "replace",
           "pos": "v.",
-          "ipa": "/əˈpiːl/",
-          "thaiRead": "เออะ-*พีล*",
-          "meaning": "ยื่นอุทธรณ์, ร้องเรียน",
-          "example": "The company will appeal against the new government rule.",
-          "exampleTh": "บริษัทจะยื่นอุทธรณ์ต่อกฎระเบียบใหม่ของรัฐบาล",
-          "tip": "เน้นเสียงหนักที่พยางค์หลัง และแตะปลายลิ้นที่เพดานปากตรงเสียงท้าย /l/"
+          "ipa": "/rɪˈpleɪs/",
+          "thaiRead": "ริ-*เพลส*",
+          "meaning": "แทนที่",
+          "example": "Many workers worry that machines will replace human jobs.",
+          "exampleTh": "คนงานหลายคนกังวลว่าเครื่องจักรจะเข้ามาแทนที่งานของมนุษย์",
+          "tip": "ออกเสียง pl ควบกล้ำให้ชัดเจน"
         },
         {
-          "word": "decision",
-          "pos": "n.",
-          "ipa": "/dɪˈsɪʒ.ən/",
-          "thaiRead": "ดิ-*ซิ้ฉ*-เจิ่น",
-          "meaning": "การตัดสินใจ, คำตัดสิน",
-          "example": "It was a difficult decision, but they accepted it.",
-          "exampleTh": "มันเป็นการตัดสินใจที่ยาก แต่พวกเขาก็ยอมรับมัน",
-          "tip": "เสียง /ʒ/ ตรงกลางคล้ายเสียง ฌ กึ่งสั่นในลำคอ"
+          "word": "fear",
+          "pos": "v.",
+          "ipa": "/fɪə(r)/",
+          "thaiRead": "ฟีร์",
+          "meaning": "กลัว, เกรงว่า",
+          "example": "She has a great fear of losing her job.",
+          "exampleTh": "เธอมีความกลัวอย่างมากที่จะสูญเสียงานของเธอ",
+          "tip": "เสียงสระอีลากยาวและมีเสียง r เบาๆ ท้ายเสียง"
+        },
+        {
+          "word": "object",
+          "pos": "v.",
+          "ipa": "/əbˈdʒekt/",
+          "thaiRead": "อับ-*เจ็คท์*",
+          "meaning": "คัดค้าน",
+          "example": "Local residents strongly object to the new building project.",
+          "exampleTh": "ชาวบ้านในพื้นที่คัดค้านโครงการก่อสร้างใหม่อย่างรุนแรง",
+          "tip": "ระวังการออกเสียงต่างจากคำนาม object ที่แปลว่าวัตถุ"
         }
       ],
       "listenTasks": [
         {
-          "sentence": "The government decided to ban the sale of smart glasses.",
-          "blankWord": "ban",
-          "thai": "รัฐบาลตัดสินใจสั่งห้ามการขายแว่นตาอัจฉริยะ",
+          "sentence": "German dubbing actors object to the new contract.",
+          "blankWord": "contract",
+          "thai": "นักพากย์ชาวเยอรมันคัดค้านสัญญาฉบับใหม่",
           "options": [
-            "delay",
-            "ban",
-            "check",
-            "allow"
+            "contract",
+            "contact",
+            "project",
+            "product"
           ]
         },
         {
-          "sentence": "People are worried about personal privacy when using cameras.",
-          "blankWord": "privacy",
-          "thai": "ผู้คนกังวลเกี่ยวกับความเป็นส่วนตัวเมื่อใช้งานกล้อง",
+          "sentence": "They fear artificial intelligence will replace human workers.",
+          "blankWord": "replace",
+          "thai": "พวกเขาเกรงว่าปัญญาประดิษฐ์จะเข้ามาแทนที่คนงานที่เป็นมนุษย์",
           "options": [
-            "battery",
-            "privacy",
-            "screen",
-            "signal"
+            "replace",
+            "release",
+            "repair",
+            "report"
           ]
         },
         {
-          "sentence": "The company plans to appeal the unfair decision tomorrow.",
-          "blankWord": "appeal",
-          "thai": "บริษัทวางแผนที่จะยื่นอุทธรณ์คำตัดสินที่ไม่เป็นธรรมในวันพรุ่งนี้",
+          "sentence": "Many professional voice actors fear losing their jobs.",
+          "blankWord": "fear",
+          "thai": "นักพากย์มืออาชีพจำนวนมากกลัวว่าจะสูญเสียงานของพวกเขา",
           "options": [
-            "accept",
-            "forget",
-            "ignore",
-            "appeal"
+            "near",
+            "dear",
+            "fear",
+            "hear"
           ]
         }
       ],
       "speakTasks": [
         {
-          "sentence": "The country banned these smart glasses recently.",
-          "thai": "ประเทศนี้เพิ่งสั่งแบนแว่นตาอัจฉริยะเหล่านี้ไปเมื่อเร็วๆ นี้",
-          "pronounceTip": "คำว่า banned ออกเสียงว่า /bænd/ ให้ลงท้ายด้วยเสียง ดึ เบาๆ ในลำคอ"
+          "sentence": "AI might replace human voice actors soon.",
+          "thai": "เอไออาจจะมาแทนที่นักพากย์มนุษย์ในเร็วๆ นี้",
+          "pronounceTip": "เชื่อมเสียงคำว่า might กับ replace เข้าด้วยกันเล็กน้อย"
         },
         {
-          "sentence": "User privacy is very important for tech companies.",
-          "thai": "ความเป็นส่วนตัวของผู้ใช้สำคัญมากสำหรับบริษัทเทคโนโลยี",
-          "pronounceTip": "เน้นเสียงหนักที่พยางค์แรกของคำว่า privacy (ไพร้-เวอะ-ซี)"
+          "sentence": "Actors object to the unfair contract.",
+          "thai": "เหล่านักพากย์คัดค้านสัญญาที่ไม่ยุติธรรม",
+          "pronounceTip": "เน้นเสียงหนักที่คำว่า object ให้ชัดเจน"
         },
         {
-          "sentence": "Meta will appeal the recent court decision.",
-          "thai": "Meta จะยื่นอุทธรณ์คำตัดสินของศาลเมื่อเร็วๆ นี้",
-          "pronounceTip": "คำว่า appeal ให้ออกเสียงเน้นหนักที่พยางค์หลัง (เออะ-พีล)"
+          "sentence": "They fear losing their jobs to technology.",
+          "thai": "พวกเขากลัวที่จะสูญเสียงานให้กับเทคโนโลยี",
+          "pronounceTip": "ออกเสียงตัว t ท้ายคำว่า that หรือ to ให้กระชับ"
         }
       ],
-      "imageUrl": "https://api.openverse.org/v1/images/6c23c901-8887-447d-8eb3-0aabb5e804e8/thumb/",
-      "imageCredit": "Photo: freestocks.org (CC0)"
+      "imageUrl": "https://api.openverse.org/v1/images/a4bf70f1-f903-43e4-a49a-462a6e699047/thumb/",
+      "imageCredit": "Photo: AMagill (BY)"
     },
     {
-      "id": "daily-2026-12-25-3",
+      "id": "daily-2026-12-26-3",
       "category": "daily",
       "categoryLabel": "ข่าวรายวัน",
       "isDaily": true,
       "source": "NPR News",
-      "sourceUrl": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
-      "publishedDate": "2026-12-25",
-      "addedDate": "2026-12-25",
+      "sourceUrl": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+      "publishedDate": "2026-12-26",
+      "addedDate": "2026-12-26",
       "level": "B1",
-      "topic": "Busy Bus Hub in Kenya",
-      "topicTh": "สถานีรถบัสสุดคึกคักในเคนยา",
-      "root": "HUB",
+      "topic": "Faith Leaders Warn AI Rights",
+      "topicTh": "ผู้นำศาสนาเตือนเรื่องสิทธิ AI",
+      "root": "SOCIETY",
       "icon": "📰",
-      "imageQuery": "crowded bus station",
-      "rootMeaning": "ศูนย์กลางการเดินทาง",
-      "newsSummary": "Machakos Country Bus Station in Nairobi is extremely busy during holiday travel. Even though there are no airplanes, people nickname it the airport because of the lively crowd. Thousands of passengers gather here to journey back to their hometowns.",
-      "newsSummaryTh": "สถานีขนส่งมาชาคอสในกรุงไนโรบีเนืองแน่นไปด้วยผู้คนในช่วงวันหยุด แม้จะไม่มีเครื่องบิน แต่คนก็ตั้งฉายาให้ว่าเป็น 'สนามบิน' เพราะความคึกคักวุ่นวาย โดยมีผู้โดยสารหลายพันคนมารวมตัวกันที่นี่เพื่อเดินทางกลับบ้านเกิด",
-      "rootTip": "คำว่า hub มักใช้เปรียบเทียบจุดศูนย์กลางการเดินทางหรือการขนส่งที่สำคัญ เหมือนดุมตรงกลางล้อรถ",
+      "imageQuery": "robot computer technology society",
+      "rootMeaning": "สังคมมนุษย์",
+      "newsSummary": "Religious leaders warn that giving artificial intelligence legal rights would harm human society. They believe human identity and destiny are at risk.",
+      "newsSummaryTh": "ผู้นำทางศาสนาเตือนว่าการให้สิทธิทางกฎหมายแก่ปัญญาประดิษฐ์จะสร้างความเสียหายต่อสังคมมนุษย์ พวกเขาเชื่อว่าอัตลักษณ์และโชคชะตาของมนุษย์กำลังตกอยู่ในความเสี่ยง",
+      "rootTip": "คำว่า Society แปลว่าสังคม เป็นคำนามสำคัญที่มักเจอในข่าวเกี่ยวกับผู้คนและเทคโนโลยี",
       "family": [
         {
-          "word": "hub",
+          "word": "society",
           "pos": "n.",
-          "ipa": "/hʌb/",
-          "thaiRead": "*ฮับ*",
-          "meaning": "ศูนย์กลาง",
-          "example": "Bangkok is a major travel hub in Southeast Asia.",
-          "exampleTh": "กรุงเทพฯ เป็นศูนย์กลางการเดินทางที่สำคัญในเอเชียตะวันออกเฉียงใต้",
-          "tip": "ลงท้ายด้วยเสียง b ให้ประกบริมฝีปากเบาๆ ท้ายคำ"
+          "ipa": "/səˈsaɪ.ə.ti/",
+          "thaiRead": "ซะ-*ไซ*-เอะ-ทิ",
+          "meaning": "สังคม",
+          "example": "New technology brings big changes to modern society every day.",
+          "exampleTh": "เทคโนโลยีใหม่นำการเปลี่ยนแปลงครั้งใหญ่มาสู่สังคมสมัยใหม่ทุกวัน",
+          "tip": "ลงท้ายด้วย -ty ออกเสียงทิเบาๆ"
         },
         {
-          "word": "chaos",
+          "word": "leader",
           "pos": "n.",
-          "ipa": "/ˈkeɪ.ɒs/",
-          "thaiRead": "*เค*ออส",
-          "meaning": "ความวุ่นวาย, ความสับสน",
-          "example": "The heavy rain caused total chaos at the station.",
-          "exampleTh": "ฝนที่ตกหนักทำให้เกิดความวุ่นวายอย่างมากที่สถานี",
-          "tip": "ตัว ch ออกเสียงเป็น /k/ (ค) ไม่ใช่เสียง ช ช้าง"
+          "ipa": "/ˈliː.dɚ/",
+          "thaiRead": "ลี-*ดอร์*",
+          "meaning": "ผู้นำ",
+          "example": "Faith leaders share their important thoughts about new technology.",
+          "exampleTh": "ผู้นำทางศาสนาแบ่งปันความคิดสำคัญเกี่ยวกับเทคโนโลยีใหม่",
+          "tip": "มาจาก lead (นำ) เติม -er กลายเป็นผู้(นำ)"
         },
         {
-          "word": "station",
-          "pos": "n.",
-          "ipa": "/ˈsteɪ.ʃən/",
-          "thaiRead": "*สเต*เชิน",
-          "meaning": "สถานี",
-          "example": "We will meet at the bus station tomorrow morning.",
-          "exampleTh": "พวกเราจะพบกันที่สถานีรถบัสในเช้าวันพรุ่งนี้",
-          "tip": "ลงน้ำหนักเสียงที่พยางค์แรก และออกเสียง tion เป็น เชิน"
-        },
-        {
-          "word": "travel",
+          "word": "warn",
           "pos": "v.",
-          "ipa": "/ˈtræv.əl/",
-          "thaiRead": "*แทรฟ*เวิล",
-          "meaning": "เดินทาง",
-          "example": "Many people travel back home during the long holiday.",
-          "exampleTh": "ผู้คนจำนวนมากเดินทางกลับบ้านในช่วงวันหยุดยาว",
-          "tip": "เสียง v ต้องใช้ฟันบนแตะริมฝีปากล่างแล้วสั่นเส้นเสียง"
+          "ipa": "/wɔːrn/",
+          "thaiRead": "วอน",
+          "meaning": "เตือน",
+          "example": "Experts warn people about the risks of using too much AI.",
+          "exampleTh": "ผู้เชี่ยวชาญเตือนผู้คนเกี่ยวกับความเสี่ยงของการใช้ AI มากเกินไป",
+          "tip": "ออกเสียงสระออและตัว n สะกดชัดเจน"
+        },
+        {
+          "word": "rights",
+          "pos": "n.",
+          "ipa": "/raɪts/",
+          "thaiRead": "ไรทส์",
+          "meaning": "สิทธิ",
+          "example": "Everyone should understand their legal rights in the digital age.",
+          "exampleTh": "ทุกคนควรเข้าใจสิทธิทางกฎหมายของตนเองในยุคดิจิทัล",
+          "tip": "ออกเสียง s ปลายคำให้ชัดเพราะเป็นพหูพจน์"
         }
       ],
       "listenTasks": [
         {
-          "sentence": "This bus station is a busy travel hub for holidays.",
-          "blankWord": "hub",
-          "thai": "สถานีรถบัสแห่งนี้เป็นศูนย์กลางการเดินทางที่คึกคักช่วงวันหยุด",
+          "sentence": "Faith leaders warn that AI rights could harm society.",
+          "blankWord": "society",
+          "thai": "ผู้นำทางศาสนาเตือนว่าสิทธิ AI อาจเป็นอันตรายต่อสังคม",
           "options": [
-            "hub",
-            "station",
-            "chaos",
-            "travel"
+            "society",
+            "leader",
+            "rights",
+            "warn"
           ]
         },
         {
-          "sentence": "There was a lot of chaos before the bus departed.",
-          "blankWord": "chaos",
-          "thai": "มีความวุ่นวายเกิดขึ้นมากมายก่อนที่รถบัสจะออกเดินทาง",
+          "sentence": "Religious leaders share their opinions about technology.",
+          "blankWord": "leaders",
+          "thai": "ผู้นำทางศาสนาแบ่งปันความคิดเห็นเกี่ยวกับเทคโนโลยี",
           "options": [
-            "station",
-            "chaos",
-            "hub",
-            "travel"
+            "leaders",
+            "society",
+            "rights",
+            "warn"
           ]
         },
         {
-          "sentence": "Passengers wait at the crowded station to buy tickets.",
-          "blankWord": "station",
-          "thai": "ผู้โดยสารรออยู่ที่สถานีอันแออัดเพื่อซื้อตั๋ว",
+          "sentence": "Experts warn people about the future of technology.",
+          "blankWord": "warn",
+          "thai": "ผู้เชี่ยวชาญเตือนผู้คนเกี่ยวกับอนาคตของเทคโนโลยี",
           "options": [
-            "travel",
-            "chaos",
-            "hub",
-            "station"
+            "rights",
+            "leaders",
+            "warn",
+            "society"
           ]
         }
       ],
       "speakTasks": [
         {
-          "sentence": "The bus station is very busy this week.",
-          "thai": "สถานีรถบัสคนแน่นมากในสัปดาห์นี้",
-          "pronounceTip": "ออกเสียงตัว s ในคำว่า bus และ busy ให้ชัดเจน"
+          "sentence": "Faith leaders warn society about artificial intelligence.",
+          "thai": "ผู้นำศาสนาเตือนสังคมเกี่ยวกับปัญญาประดิษฐ์",
+          "pronounceTip": "เน้นเสียงหนักที่คำว่า warn และ society ให้ชัดเจน"
         },
         {
-          "sentence": "People call this bus terminal an airport.",
-          "thai": "ผู้คนเรียกสถานีขนส่งแห่งนี้ว่าสนามบิน",
-          "pronounceTip": "คำว่า terminal ให้ออกเสียงเน้นหนักที่พยางค์แรก"
+          "sentence": "AI should not have legal human rights.",
+          "thai": "AI ไม่ควรมีสิทธิทางกฎหมายเหมือนมนุษย์",
+          "pronounceTip": "ออกเสียง s ท้ายคำว่า rights เบาๆ"
         },
         {
-          "sentence": "Many families travel together during the holidays.",
-          "thai": "หลายครอบครัวเดินทางด้วยกันในช่วงวันหยุด",
-          "pronounceTip": "ควบกล้ำเสียง tr ในคำว่า travel ให้กระชับ ไม่แยกเป็น ทะ-รา"
+          "sentence": "Human identity is at risk today.",
+          "thai": "อัตลักษณ์ของมนุษย์กำลังตกอยู่ในความเสี่ยงในวันนี้",
+          "pronounceTip": "เชื่อมเสียงคำว่า is กับ at เป็น is-at"
         }
       ],
-      "imageUrl": "https://api.openverse.org/v1/images/9009dbe2-0400-48dc-abec-6ebba6cc1364/thumb/",
-      "imageCredit": "Photo: jepoirrier (BY-SA)"
+      "imageUrl": "https://api.openverse.org/v1/images/bad13e8b-8682-4fa3-a136-64b9d08954a6/thumb/",
+      "imageCredit": "Photo: yumikrum (BY)"
     }
   ]
 }

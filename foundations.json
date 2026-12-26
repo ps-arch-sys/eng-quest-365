@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-25",
-  "updatedAtIso": "2026-12-25T09:53:32+07:00",
-  "totalCount": 6,
+  "updatedAt": "2026-12-26",
+  "updatedAtIso": "2026-12-26T09:44:30+07:00",
+  "totalCount": 7,
   "lessons": [
     {
       "id": "fd-2026-12-21-1",
@@ -426,6 +426,77 @@
           "structureHint": "[I met] + [___]",
           "firstLetterHint": "I m__ a_ o__ f_____ o_ t__ w__.",
           "tip": "met an ออกเสียงเชื่อมเสียงเป็น เม็ท-ทัน ฟังให้ดีจะเหมือนพยางค์เดียวกัน"
+        }
+      ]
+    },
+    {
+      "id": "fd-2026-12-26-1",
+      "step": 11,
+      "level": "A2",
+      "icon": "⚖️",
+      "addedDate": "2026-12-26",
+      "title": "COMPARING THINGS (-ER / MORE)",
+      "titleTh": "เปรียบเทียบตัวเลือก ราคา และความสะดวก",
+      "formula": "คำสั้นเติม -er / คำยาวใช้ more + คำคุณศัพท์ + than",
+      "wrongEx": "This one is more cheap than that one.",
+      "rightEx": "This one is cheaper than that one.",
+      "ruleTip": "จำง่ายๆ ว่าคำสั้นพยางค์เดียวเติม -er ต่อท้ายได้เลย ไม่ต้องใช้ more ซ้ำซ้อน และอย่าลืมเชื่อมเสียง cheaper than เป็น 'ชี-เพอร์-แดน'",
+      "blindTasks": [
+        {
+          "sentence": "This shirt is cheaper than that one.",
+          "thai": "เสื้อตัวนี้ราคาถูกกว่าตัวโน้น",
+          "options": [
+            "เสื้อตัวนี้ราคาแพงกว่าตัวโน้น",
+            "เสื้อตัวนี้สวยกว่าตัวโน้น",
+            "เสื้อตัวนี้ราคาถูกกว่าตัวโน้น",
+            "เสื้อตัวโน้นราคาถูกกว่าตัวนี้"
+          ],
+          "note": "คนไทยมักฟังคำว่า cheaper than รวบเสียงเป็น 'ชี-เพอร์-แดน' ทำให้พลาดคำเชื่อม"
+        },
+        {
+          "sentence": "This phone is more expensive than mine.",
+          "thai": "โทรศัพท์เครื่องนี้แพงกว่าของฉัน",
+          "options": [
+            "โทรศัพท์เครื่องนั้นใหม่กว่าของฉัน",
+            "โทรศัพท์เครื่องนี้ดีกว่าของฉัน",
+            "โทรศัพท์เครื่องนี้ถูกกว่าของฉัน",
+            "โทรศัพท์เครื่องนี้แพงกว่าของฉัน"
+          ],
+          "note": "ระวังการออกเสียง more expensive เชื่อมเสียงเป็น 'มอร์-เร็กซ์-เปน-ซิฟ'"
+        },
+        {
+          "sentence": "Taking the train is faster than driving.",
+          "thai": "การนั่งรถไฟเร็วกว่าการขับรถ",
+          "options": [
+            "การขับรถเร็วกว่าการนั่งรถไฟ",
+            "การนั่งรถไฟเร็วกว่าการขับรถ",
+            "การนั่งรถไฟสะดวกกว่าการขับรถ",
+            "การนั่งรถไฟถูกกว่าการขับรถ"
+          ],
+          "note": "ระวังการออกเสียง faster than รวบเป็น 'ฟาส-เทอร์-แดน'"
+        }
+      ],
+      "recallTasks": [
+        {
+          "thai": "อันนี้ใหญ่กว่าอันนั้น",
+          "sentence": "This one is bigger than that one.",
+          "structureHint": "This one + is + [___] + than that one.",
+          "firstLetterHint": "T___ o___ i__ b_____ t____ t___ o___.",
+          "tip": "ออกเสียง bigger than เป็น 'บิ๊ก-เกอร์-แดน' ให้ราบรื่น"
+        },
+        {
+          "thai": "ห้องนี้สะดวกสบายกว่าห้องนั้น",
+          "sentence": "This room is more comfortable than that room.",
+          "structureHint": "This room + is + [___] + than that room.",
+          "firstLetterHint": "T___ r____ i__ m___ c__________ t____ t___ r____.",
+          "tip": "comfortable ออกเสียงว่า 'คอม-ฟอร์-ทะ-เบิล' ไม่ใช่ คัม-ฟอร์-ทา-เบิล"
+        },
+        {
+          "thai": "กาแฟแก้วนี้ดีกว่าแก้วนั้น",
+          "sentence": "This coffee is better than that one.",
+          "structureHint": "This coffee + is + [___] + than that one.",
+          "firstLetterHint": "T___ c_____ i__ b_____ t____ t___ o___.",
+          "tip": "better เปลี่ยนรูปมาจาก good ไม่ใช่ gooder"
         }
       ]
     }

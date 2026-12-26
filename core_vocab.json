@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-25",
-  "updatedAtIso": "2026-12-25T09:53:32+07:00",
-  "totalSets": 6,
-  "totalWords": 30,
+  "updatedAt": "2026-12-26",
+  "updatedAtIso": "2026-12-26T09:44:30+07:00",
+  "totalSets": 7,
+  "totalWords": 35,
   "sets": [
     {
       "id": "vc-2026-12-21-1",
@@ -451,6 +451,81 @@
           "exampleTh": "ฉันจะจ่ายเงินค่ากาแฟตอนนี้เลย",
           "blankSent": "I will ____ for the coffee now.",
           "tip": "เพย์ คล้ายระบบจ่ายเงินยอดฮิต สะดวกและจำง่าย"
+        }
+      ]
+    },
+    {
+      "id": "vc-2026-12-26-1",
+      "level": "A1",
+      "icon": "👥",
+      "addedDate": "2026-12-26",
+      "title": "People & Descriptions",
+      "titleTh": "คำคุณศัพท์อธิบายลักษณะคนและสิ่งของ",
+      "words": [
+        {
+          "word": "tall",
+          "pos": "adj.",
+          "ipa": "/tɔːl/",
+          "thaiRead": "ทอล",
+          "meaning": "สูง",
+          "chunk": "a tall man",
+          "chunkTh": "ผู้ชายตัวสูง",
+          "example": "He is a very tall man.",
+          "exampleTh": "เขาเป็นผู้ชายที่ตัวสูงมาก",
+          "blankSent": "He is a very ____ man.",
+          "tip": "จำง่ายๆ ว่าทอล (tall) คือสูง เหมือนตึกสูง"
+        },
+        {
+          "word": "short",
+          "pos": "adj.",
+          "ipa": "/ʃɔːrt/",
+          "thaiRead": "ช็อต",
+          "meaning": "เตี้ย",
+          "chunk": "a short woman",
+          "chunkTh": "ผู้หญิงตัวเตี้ย",
+          "example": "She is a short girl.",
+          "exampleTh": "เธอเป็นเด็กผู้หญิงตัวเตี้ย",
+          "blankSent": "She is a ____ girl.",
+          "tip": "ออกเสียง ช็อต (short) ให้สั้นๆ เหมือนความสูงของคำ"
+        },
+        {
+          "word": "young",
+          "pos": "adj.",
+          "ipa": "/jʌŋ/",
+          "thaiRead": "ยัง",
+          "meaning": "อายุน้อย",
+          "chunk": "a young boy",
+          "chunkTh": "เด็กชายอายุน้อย",
+          "example": "He is a young student.",
+          "exampleTh": "เขาเป็นนักเรียนอายุน้อย",
+          "blankSent": "He is a ____ student.",
+          "tip": "เสียงเหมือนคำว่า 'ยัง' (young) ที่แปลว่ายังเด็กอยู่"
+        },
+        {
+          "word": "old",
+          "pos": "adj.",
+          "ipa": "/oʊld/",
+          "thaiRead": "โอลด์",
+          "meaning": "แก่",
+          "chunk": "an old man",
+          "chunkTh": "ชายแก่",
+          "example": "He is an old man.",
+          "exampleTh": "เขาเป็นชายแก่",
+          "blankSent": "He is an ____ man.",
+          "tip": "โอลด์ (old) ใช้บอกอายุมากหรือของเก่าก็ได้"
+        },
+        {
+          "word": "thin",
+          "pos": "adj.",
+          "ipa": "/θɪn/",
+          "thaiRead": "ธิน",
+          "meaning": "ผอม",
+          "chunk": "a thin cat",
+          "chunkTh": "แมวผอม",
+          "example": "The cat is very thin.",
+          "exampleTh": "แมวตัวนั้นผอมมาก",
+          "blankSent": "The cat is very ____.",
+          "tip": "ออกเสียง ธิน (thin) โดยเอาลิ้นแตะฟันบนเล็กน้อย"
         }
       ]
     }

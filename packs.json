@@ -1,8 +1,236 @@
 {
-  "updatedAt": "2026-12-25",
-  "updatedAtIso": "2026-12-25T09:53:32+07:00",
-  "totalCount": 11,
+  "updatedAt": "2026-12-26",
+  "updatedAtIso": "2026-12-26T09:44:30+07:00",
+  "totalCount": 13,
   "lessons": [
+    {
+      "id": "life-2026-12-26-1",
+      "category": "life",
+      "categoryLabel": "ชีวิตประจำวัน & งาน",
+      "isDaily": false,
+      "source": "Real-Life & Work",
+      "addedDate": "2026-12-26",
+      "level": "A2-B1",
+      "topic": "Great job, team!",
+      "topicTh": "ขอบคุณ ชมเชย และให้กำลังใจเพื่อนร่วมงาน",
+      "root": "YOU ROCK",
+      "icon": "💬",
+      "imageQuery": "office team high five smiling",
+      "rootMeaning": "คุณเก่งมาก / เจ๋งสุดๆ ไปเลย",
+      "newsSummary": "Boss: 'The client loved our presentation!' Sarah: 'Thanks to Mark for the amazing slides.' Boss: 'Totally agree, you guys rock!'",
+      "newsSummaryTh": "หัวหน้าบอกว่าลูกค้ารักพรีเซนเทชันของเรามาก ซาร่าจึงขอบคุณมาร์คสำหรับสไลด์สุดเจ๋ง และหัวหน้าก็เห็นพ้องว่าทุกคนสุดยอดมาก เป็นสถานการณ์ชมเชยและให้กำลังใจกันในที่ทำงาน",
+      "rootTip": "ในวัฒนธรรมทำงานสากล การกล่าวชมและขอบคุณเพื่อนร่วมงานช่วยสร้างบรรยากาศที่ดีและแสดงถึงความเป็นมืออาชีพ ลองใช้คำพูดสั้นๆ เหล่านี้ทักทายหรือส่งท้ายประชุม",
+      "family": [
+        {
+          "word": "Good catch",
+          "pos": "phrase",
+          "ipa": "/ɡʊd kætʃ/",
+          "thaiRead": "กุด *แคทช*",
+          "meaning": "ตาแหลมมาก / ขอบคุณที่ช่วยดูข้อผิดพลาดให้ทัน",
+          "example": "Good catch on that spelling mistake in the report.",
+          "exampleTh": "ขอบคุณที่ช่วยตาไวเห็นคำผิดในรายงานนั้นนะ",
+          "tip": "ใช้ชมเมื่อมีคนช่วยตรวจงานแล้วเจอจุดที่เกือบพลาด"
+        },
+        {
+          "word": "You rock",
+          "pos": "phrase",
+          "ipa": "/juː rɒk/",
+          "thaiRead": "ยู *ร็อค*",
+          "meaning": "คุณเจ๋งมาก / สุดยอดไปเลย",
+          "example": "Thanks for finishing the report early, you rock!",
+          "exampleTh": "ขอบคุณที่ปั่นรายงานเสร็จเร็ว นายสุดยอดมาก!",
+          "tip": "เป็นกันเอง ใช้พูดกับเพื่อนร่วมงานสนิทหรือในทีม"
+        },
+        {
+          "word": "Keep it up",
+          "pos": "phrase",
+          "ipa": "/kiːp ɪt ʌp/",
+          "thaiRead": "คีพ อิท *อัพ*",
+          "meaning": "ทำต่อไปนะ / รักษามาตรฐานนี้ไว้นะ",
+          "example": "Great sales numbers this month, keep it up!",
+          "exampleTh": "ยอดขายเดือนนี้ดีเยี่ยม ทำผลงานแบบนี้ต่อไปนะ!",
+          "tip": "ใช้ให้กำลังใจเมื่อใครทำผลงานได้ดีและอยากให้รักษาความตั้งใจ"
+        },
+        {
+          "word": "I appreciate it",
+          "pos": "phrase",
+          "ipa": "/aɪ əˈpriːʃieɪt ɪt/",
+          "thaiRead": "ไอ อะ*พรี๊ช-เชียท* อิท",
+          "meaning": "ฉันซาบซึ้ง/ขอบคุณมากๆ เลย",
+          "example": "Thanks for helping me with this task, I appreciate it.",
+          "exampleTh": "ขอบคุณที่ช่วยงานนี้นะ ฉันซาบซึ้งใจจริงๆ",
+          "tip": "ใช้กล่าวขอบคุณด้วยความจริงใจ ทั้งในเรื่องเล็กและเรื่องใหญ่"
+        }
+      ],
+      "listenTasks": [
+        {
+          "sentence": "Good catch on that budget error, you rock!",
+          "blankWord": "Good catch",
+          "thai": "ตาแหลมมากที่เจอข้อผิดพลาดเรื่องงบประมาณ นายสุดยอดไปเลย!",
+          "options": [
+            "Good job",
+            "Good catch",
+            "Good morning",
+            "Good luck"
+          ]
+        },
+        {
+          "sentence": "Thanks for covering my shift, I really appreciate it.",
+          "blankWord": "appreciate it",
+          "thai": "ขอบคุณที่ช่วยเข้าเวรแทนฉันนะ ฉันซาบซึ้งใจจริงๆ",
+          "options": [
+            "hate it",
+            "forget it",
+            "make it",
+            "appreciate it"
+          ]
+        },
+        {
+          "sentence": "You did an amazing job today, keep it up!",
+          "blankWord": "keep it up",
+          "thai": "วันนี้คุณทำผลงานได้น่าทึ่งมาก ทำแบบนี้ต่อไปนะ!",
+          "options": [
+            "shut it down",
+            "slow down",
+            "keep it up",
+            "give it up"
+          ]
+        }
+      ],
+      "speakTasks": [
+        {
+          "sentence": "Thanks for your hard work today, you rock!",
+          "thai": "ขอบคุณสำหรับการทำงานหนักวันนี้ คุณสุดยอดมาก!",
+          "pronounceTip": "เชื่อมเสียง 'work' กับ 'today' และเน้นเสียงหนักที่คำว่า 'rock'"
+        },
+        {
+          "sentence": "I really appreciate your help with this project.",
+          "thai": "ฉันซาบซึ้งใจจริงๆ สำหรับความช่วยเหลือในโปรเจกต์นี้",
+          "pronounceTip": "ออกเสียงคำว่า 'appreciate' ให้ชัดเจนและทอดเสียงลงท้ายอย่างเป็นกันเอง"
+        },
+        {
+          "sentence": "Great presentation! Keep up the good work.",
+          "thai": "พรีเซนเทชันยอดเยี่ยมมาก! รักษาผลงานที่ดีแบบนี้ไว้เสมอนะ",
+          "pronounceTip": "เว้นจังหวะสั้นๆ หลังเครื่องหมายอัศเจรีย์เพื่อเน้นคำชมให้ดูจริงใจ"
+        }
+      ],
+      "imageUrl": "https://api.openverse.org/v1/images/d5913529-7daa-4ae2-96c6-5f0f9104951a/thumb/",
+      "imageCredit": "Photo: Archives New Zealand (BY)"
+    },
+    {
+      "id": "media-2026-12-26-1",
+      "category": "media",
+      "categoryLabel": "หนัง & เพลง",
+      "isDaily": false,
+      "source": "Movies & Songs",
+      "addedDate": "2026-12-26",
+      "level": "A2-B1",
+      "topic": "Adventure Awaits Let's Go",
+      "topicTh": "ออกเดินทางสู่การผจญภัยและเสี่ยงโชคแบบในหนังฟีลกู๊ด",
+      "root": "LET THE ADVENTURE BEGIN",
+      "icon": "🎬",
+      "imageQuery": "backpack map passport mountains",
+      "rootMeaning": "เริ่มต้นการผจญภัยกันเลย",
+      "newsSummary": "Friend 1: My backpack is packed and the tickets are booked! Friend 2: Let the adventure begin, let's explore the world!",
+      "newsSummaryTh": "เพื่อนคนแรกบอกว่าจัดกระเป๋าเสร็จและจองตั๋วแล้ว เพื่อนคนที่สองเลยพูดประโยคนี้เพื่อฉลองจุดเริ่มต้นทริปท่องเที่ยวสุดมันส์ แบบในหนังแนว Road trip หรือ Up",
+      "rootTip": "ใช้พูดเมื่อพร้อมออกเดินทาง ทริปเที่ยวต่างจังหวัด หรือเริ่มทำอะไรใหม่ๆ ที่ตื่นเต้นเร้าใจ",
+      "family": [
+        {
+          "word": "step out of line",
+          "pos": "phrase",
+          "ipa": "/stɛp aʊt ɒv laɪn/",
+          "thaiRead": "*สเต็ป* เอาท์ ออฟ *ไลน์*",
+          "meaning": "ทำนอกกรอบ หรือกล้าทำสิ่งที่แตกต่าง",
+          "example": "Sometimes you need to step out of line to find real fun.",
+          "exampleTh": "บางครั้งคุณก็ต้องกล้าทำนอกกรอบเพื่อหาความสนุกที่แท้จริง",
+          "tip": "ระวังการออกเสียงเชื่อมคำ out of เป็น เอาท์-ทอฟ"
+        },
+        {
+          "word": "take a leap",
+          "pos": "phrase",
+          "ipa": "/teɪk ə liːp/",
+          "thaiRead": "*เทค* อะ *ลีพ*",
+          "meaning": "ตัดสินใจเสี่ยงทำอะไรบางอย่าง",
+          "example": "Take a leap and book that one-way ticket to paradise.",
+          "exampleTh": "ลองเสี่ยงดูสแล้วจองตั๋วเที่ยวเดียวไปดินแดนสวรรค์นั้นซะ",
+          "tip": "เป็นวลีฮิตจากหนังแนวสร้างแรงบันดาลใจ แปลว่ากล้ากระโดดรับความท้าทาย"
+        },
+        {
+          "word": "unknown path",
+          "pos": "n.",
+          "ipa": "/ʌnˈnoʊn pæθ/",
+          "thaiRead": "อัน-*โนว์* *พัท*.",
+          "meaning": "เส้นทางที่ไม่คุ้นเคยหรือทางที่ไม่เคยไป",
+          "example": "We love walking down an unknown path during our road trips.",
+          "exampleTh": "พวกเราชอบเดินไปตามเส้นทางที่ไม่เคยรู้จักระหว่างขับรถเที่ยว",
+          "tip": "เสียง th ใน path ให้เอาลิ้นแตะฟันบนเบาๆ"
+        },
+        {
+          "word": "go with the flow",
+          "pos": "phrase",
+          "ipa": "/ɡoʊ wɪð ðə floʊ/",
+          "thaiRead": "*โก* วิธ เดอะ *โฟลว์*",
+          "meaning": "ทำตามสถานการณ์ ปล่อยไหลไปตามน้ำ",
+          "example": "Don't plan too much, just go with the flow on this trip.",
+          "exampleTh": "ไม่ต้องวางแผนเยอะหรอก ปล่อยตัวปล่อยใจตามสถานการณ์ในทริปนี้เลย",
+          "tip": "ใช้บ่อยมากเวลาเจอแผนเที่ยวเปลี่ยนกะทันหันแต่ยังสนุกได้"
+        }
+      ],
+      "listenTasks": [
+        {
+          "sentence": "Pack your bags because let the adventure begin right now.",
+          "blankWord": "let the adventure begin",
+          "thai": "แพ็กกระเป๋าซะเพราะการผจญภัยได้เริ่มต้นขึ้นแล้วตอนนี้",
+          "options": [
+            "stop the car now",
+            "time to go home",
+            "pack your old bags",
+            "let the adventure begin"
+          ]
+        },
+        {
+          "sentence": "You have to take a leap if you want true excitement.",
+          "blankWord": "take a leap",
+          "thai": "คุณต้องกล้าเสี่ยงถ้าอยากเจอความตื่นเต้นที่แท้จริง",
+          "options": [
+            "walk very slow",
+            "run away fast",
+            "take a leap",
+            "take a rest"
+          ]
+        },
+        {
+          "sentence": "Let us just go with the flow and enjoy the view.",
+          "blankWord": "go with the flow",
+          "thai": "พวกเราปล่อยตัวตามสบายแล้วเพลิดเพลินกับวิวกันเถอะ",
+          "options": [
+            "stop right there",
+            "change the plan",
+            "find a map",
+            "go with the flow"
+          ]
+        }
+      ],
+      "speakTasks": [
+        {
+          "sentence": "Let the adventure begin with my best friends.",
+          "thai": "เริ่มต้นการผจญภัยกับเพื่อนซี้ของฉันกันเลย",
+          "pronounceTip": "เน้นเสียงหนักที่คำว่า *เว็น*-เชอร์ (venture) และเชื่อมคำว่า begin กับ with เล็กน้อย"
+        },
+        {
+          "sentence": "Sometimes we just need to take a leap.",
+          "thai": "บางครั้งพวกเราก็แค่ต้องกล้าเสี่ยงดูบ้าง",
+          "pronounceTip": "ออกเสียง take และ leap ให้ชัดเจนโดยไม่มีเสียงเออออคั่นกลาง"
+        },
+        {
+          "sentence": "Relax and go with the flow today.",
+          "thai": "ทำตัวสบายๆ แล้วปล่อยไปตามสถานการณ์ในวันนี้เถอะ",
+          "pronounceTip": "รวบเสียง with the เป็น วิธ-เดอะ แบบเร็วๆ เป็นธรรมชาติ"
+        }
+      ],
+      "imageUrl": "",
+      "imageCredit": ""
+    },
     {
       "id": "life-2026-12-25-1",
       "category": "life",
