@@ -1,355 +1,355 @@
 {
-  "updatedAt": "2026-12-26",
-  "updatedAtIso": "2026-12-26T09:44:30+07:00",
+  "updatedAt": "2026-12-27",
+  "updatedAtIso": "2026-12-27T09:14:34+07:00",
   "generator": "rss-gemini",
   "lessons": [
     {
-      "id": "daily-2026-12-26-1",
+      "id": "daily-2026-12-27-1",
       "category": "daily",
       "categoryLabel": "ข่าวรายวัน",
       "isDaily": true,
       "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "publishedDate": "2026-12-26",
-      "addedDate": "2026-12-26",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "publishedDate": "2026-12-27",
+      "addedDate": "2026-12-27",
       "level": "B1",
-      "topic": "Missile Attack On Kyiv",
-      "topicTh": "รัสเซียโจมตีขีปนาวุธใส่เคียฟ",
-      "root": "ATTACK",
+      "topic": "Military Strike in Lebanon",
+      "topicTh": "การโจมตีทางอากาศต่อผู้นำทางทหาร",
+      "root": "STRIKE",
       "icon": "📰",
-      "imageQuery": "city explosion smoke destruction",
+      "imageQuery": "military jet city smoke",
       "rootMeaning": "การโจมตี",
-      "newsSummary": "Russia launched a missile attack on Kyiv after a Christmas ceasefire ended. The mayor reported loud explosions and told people to stay in shelters.",
-      "newsSummaryTh": "รัสเซียยิงขีปนาวุธโจมตีเมืองเคียฟหลังสิ้นสุดการหยุดยิงช่วงคริสต์มาส นายกเทศมนตรีรายงานว่ามีเสียงระเบิดดังขึ้นและบอกให้ประชาชนหลบอยู่ในที่พักพิง",
-      "rootTip": "คำว่า attack ใช้ได้ทั้งเป็นคำนาม (การโจมตี) และคำกริยา (โจมตี) ในข่าวภาษาอังกฤษมักเจอเกี่ยวกับการปะทะหรือภัยพิบัติ",
+      "newsSummary": "Israel launched an air strike targeting a top Hezbollah commander. This is the most significant attack since the new prime minister took office.",
+      "newsSummaryTh": "อิสราเอลเปิดฉากโจมตีทางอากาศมุ่งเป้าไปที่ผู้บัญชาการทหารระดับสูงของกลุ่มฮิซบอลเลาะห์ ซึ่งเป็นการโจมตีครั้งใหญ่ที่สุดนับตั้งแต่มีนายกรัฐมนตรีคนใหม่",
+      "rootTip": "คำว่า strike ในข่าวหมายถึงการโจมตีหรือการจู่โจมอย่างรวดเร็ว",
       "family": [
+        {
+          "word": "target",
+          "pos": "v.",
+          "ipa": "/ˈtɑːɡɪt/",
+          "thaiRead": "ทาร์-*กิท*",
+          "meaning": "มุ่งเป้า, โจมตีเป้าหมาย",
+          "example": "The police always target bad criminals in the city.",
+          "exampleTh": "ตำรวจมุ่งเป้าไปที่อาชญากรตัวร้ายในเมืองเสมอ",
+          "tip": "ออกเสียงตัว t ท้ายคำให้ชัดเจนเบาๆ"
+        },
         {
           "word": "attack",
           "pos": "n.",
           "ipa": "/əˈtæk/",
           "thaiRead": "อะ-*แท็ค*",
           "meaning": "การโจมตี",
-          "example": "The city experienced a sudden missile attack late last night.",
-          "exampleTh": "เมืองดังกล่าวเผชิญกับการโจมตีด้วยขีปนาวุธกะทันหันเมื่อดึกวานนี้",
-          "tip": "เน้นเสียงหนักที่พยางค์หลัง taCK ออกเสียง t ท้ายคำให้ชัด"
+          "example": "That sudden attack shocked many people around the world.",
+          "exampleTh": "การโจมตีอย่างกะทันหันนั้นทำให้ผู้คนทั่วโลกตกใจ",
+          "tip": "เน้นเสียงหนักที่พยางค์หลัง tack"
         },
         {
-          "word": "ceasefire",
+          "word": "commander",
           "pos": "n.",
-          "ipa": "/ˈsiːs.faɪər/",
-          "thaiRead": "*ซีส*-ไฟเออร์",
-          "meaning": "การหยุดยิง",
-          "example": "Both countries agreed to a short ceasefire during the holiday.",
-          "exampleTh": "ทั้งสองประเทศตกลงที่จะหยุดยิงระยะสั้นในช่วงวันหยุด",
-          "tip": "เกิดจากคำว่า cease (หยุด) รวมกับ fire (ไฟ/การยิง)"
+          "ipa": "/kəˈmɑːndər/",
+          "thaiRead": "เคอะ-*มาน*-เดอร์",
+          "meaning": "ผู้บัญชาการ",
+          "example": "The military commander gave a new order to soldiers.",
+          "exampleTh": "ผู้บัญชาการทหารให้คำสั่งใหม่แก่เหล่าทหาร",
+          "tip": "ลงเสียงหนักที่พยางค์กลาง mand"
         },
         {
-          "word": "shelter",
-          "pos": "v.",
-          "ipa": "/ˈʃel.tər/",
-          "thaiRead": "*เชล*-เทอร์",
-          "meaning": "หลบภัย, ที่พักพิง",
-          "example": "Residents were told to shelter safely in underground stations.",
-          "exampleTh": "ประชาชนถูกบอกให้หลบภัยอย่างปลอดภัยในสถานีใต้ดิน",
-          "tip": "จำง่ายๆ ว่า shelter คือที่ที่เราอยู่แล้วรู้สึกปลอดภัยจากอันตราย"
-        },
-        {
-          "word": "explosion",
-          "pos": "n.",
-          "ipa": "/ɪkˈsploʊ.ʒən/",
-          "thaiRead": "อิค-*สโปล*-เจิ่น",
-          "meaning": "การระเบิด",
-          "example": "A loud explosion shook the buildings in the capital city.",
-          "exampleTh": "เสียงระเบิดดังสนั่นทำให้ตึกต่างๆ ในเมืองหลวงสั่นสะเทือน",
-          "tip": "ลงเสียงหนักที่พยางค์กลาง ploard และระวังเสียง s และ pl ควบกล้ำ"
+          "word": "significant",
+          "pos": "adj.",
+          "ipa": "/sɪɡˈnɪfɪkənt/",
+          "thaiRead": "ซิก-*นิฟ*-ฟิ-เคินท์",
+          "meaning": "สำคัญ, มีนัยสำคัญ",
+          "example": "This is a significant change in the political situation.",
+          "exampleTh": "นี่คือการเปลี่ยนแปลงครั้งสำคัญในสถานการณ์การเมือง",
+          "tip": "เป็นคำยาว ค่อยๆ แบ่งอ่านทีละพยางค์ให้ถูกต้อง"
         }
       ],
       "listenTasks": [
         {
-          "sentence": "Russia launched a missile attack on the capital city.",
-          "blankWord": "attack",
-          "thai": "รัสเซียเปิดฉากโจมตีด้วยขีปนาวุธใส่เมืองหลวง",
+          "sentence": "Israel launched a big air strike against the military leader.",
+          "blankWord": "strike",
+          "thai": "อิสราเอลเปิดฉากการโจมตีทางอากาศครั้งใหญ่ใส่ผู้นำทางทหาร",
           "options": [
-            "ceasefire",
-            "shelter",
+            "commander",
             "attack",
-            "explosion"
+            "strike",
+            "target"
           ]
         },
         {
-          "sentence": "The temporary ceasefire ended after only two days.",
-          "blankWord": "ceasefire",
-          "thai": "การหยุดยิงชั่วคราวสิ้นสุดลงหลังจากผ่านไปเพียงสองวัน",
+          "sentence": "The army plans to target the enemy base tonight.",
+          "blankWord": "target",
+          "thai": "กองทัพวางแผนที่จะโจมตีฐานที่มั่นของศัตรูในคืนนี้",
           "options": [
-            "explosion",
-            "shelter",
-            "ceasefire",
-            "attack"
+            "attack",
+            "significant",
+            "target",
+            "strike"
           ]
         },
         {
-          "sentence": "People need to find a safe shelter right now.",
-          "blankWord": "shelter",
-          "thai": "ผู้คนจำเป็นต้องหาที่หลบภัยที่ปลอดภัยเดี๋ยวนี้",
+          "sentence": "Everyone talked about this significant event in the morning.",
+          "blankWord": "significant",
+          "thai": "ทุกคนพูดคุยเกี่ยวกับเหตุการณ์สำคัญนี้ในตอนเช้า",
           "options": [
-            "explosion",
+            "commander",
             "attack",
-            "ceasefire",
-            "shelter"
+            "strike",
+            "significant"
           ]
         }
       ],
       "speakTasks": [
         {
-          "sentence": "Russia launched a missile attack on Kyiv.",
-          "thai": "รัสเซียโจมตีด้วยขีปนาวุธใส่เคียฟ",
-          "pronounceTip": "ออกเสียงเชื่อมคำว่า launched a เป็น ลอนช์-ทา"
+          "sentence": "Israel launched an air strike in Lebanon.",
+          "thai": "อิสราเอลเปิดฉากโจมตีทางอากาศในเลบานอน",
+          "pronounceTip": "ออกเสียงเชื่อมเสียงระหว่าง launched กับ an เป็น 'ลอนช์-ทัณ'"
         },
         {
-          "sentence": "The mayor told residents to stay in shelters.",
-          "thai": "นายกเทศมนตรีบอกให้ประชาชนอยู่ในที่พักพิง",
-          "pronounceTip": "ออกเสียงพยางค์ท้าย shelter ให้เบาและสั้น"
+          "sentence": "The military commander was targeted.",
+          "thai": "ผู้บัญชาการทางทหารตกเป็นเป้าหมายการโจมตี",
+          "pronounceTip": "เน้นเสียงที่คำว่า tar-get ให้ชัดเจน"
         },
         {
-          "sentence": "Loud explosions were reported across the city.",
-          "thai": "มีรายงานเสียงระเบิดดังทั่วเมือง",
-          "pronounceTip": "เน้นเสียงหนักที่คำว่า explosions ให้ชัดเจน"
+          "sentence": "This is a significant attack.",
+          "thai": "นี่คือการโจมตีครั้งสำคัญ",
+          "pronounceTip": "ออกเสียง t ท้ายคำว่า attack และ significant ให้สั้นกระชับ"
         }
       ],
-      "imageUrl": "https://api.openverse.org/v1/images/6d729e67-d349-45b3-8347-3524ac9ac236/thumb/",
-      "imageCredit": "Photo: smlp.co.uk (BY)"
+      "imageUrl": "https://api.openverse.org/v1/images/88c1130d-68f7-4470-b2ce-5ed808bb8e35/thumb/",
+      "imageCredit": "Photo: Fraser Mummery (BY)"
     },
     {
-      "id": "daily-2026-12-26-2",
+      "id": "daily-2026-12-27-2",
       "category": "daily",
       "categoryLabel": "ข่าวรายวัน",
       "isDaily": true,
       "source": "BBC Tech",
       "sourceUrl": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
-      "publishedDate": "2026-12-26",
-      "addedDate": "2026-12-26",
+      "publishedDate": "2026-12-27",
+      "addedDate": "2026-12-27",
       "level": "B1",
-      "topic": "AI vs Voice Actors",
-      "topicTh": "นักพากย์เสียงกับเอไอ",
-      "root": "ARTIFICIAL",
+      "topic": "AI Threatens Voice Actors",
+      "topicTh": "AI คุกคามนักพากย์เสียง",
+      "root": "ARTIFICIAL INTELLIGENCE",
       "icon": "📰",
-      "imageQuery": "microphone recording studio actor",
+      "imageQuery": "microphone audio studio",
       "rootMeaning": "ปัญญาประดิษฐ์",
-      "newsSummary": "German voice actors are worried about new contracts. They fear artificial intelligence might replace them in the future.",
-      "newsSummaryTh": "นักพากย์ชาวเยอรมันกังวลเกี่ยวกับสัญญาฉบับใหม่ พวกเขาเกรงว่าปัญญาประดิษฐ์อาจมาแทนที่พวกเขาในอนาคต",
-      "rootTip": "คำว่า Artificial Intelligence มักย่อว่า AI ซึ่งเป็นเทรนด์ข่าวเทคโนโลยีที่พบได้บ่อยในปัจจุบัน",
+      "newsSummary": "German voice actors are worried about new contracts. They fear that artificial intelligence will replace their jobs.",
+      "newsSummaryTh": "นักพากย์เสียงชาวเยอรมันกำลังกังวลเรื่องสัญญาฉบับใหม่ พวกเขากลัวว่าปัญญาประดิษฐ์จะเข้ามาแทนที่งานของพวกเขา",
+      "rootTip": "คำว่า Voice actor หมายถึงนักพากย์เสียง ซึ่งเป็นอาชีพที่กำลังเผชิญกับการเปลี่ยนแปลงจากเทคโนโลยี AI",
       "family": [
         {
-          "word": "contract",
+          "word": "Actor",
           "pos": "n.",
-          "ipa": "/ˈkɒntrækt/",
-          "thaiRead": "คอน-*แทรค*",
-          "meaning": "สัญญาจ้าง",
-          "example": "The actors refused to sign the unfair work contract.",
-          "exampleTh": "เหล่านักพากย์ปฏิเสธที่จะเซ็นสัญญาจ้างงานที่ไม่ยุติธรรม",
-          "tip": "เน้นเสียงหนักที่พยางค์แรก คอน-แทรค"
+          "ipa": "/ˈæktər/",
+          "thaiRead": "แอค-*เทอร์*",
+          "meaning": "นักแสดง, นักพากย์",
+          "example": "Many voice actors are worried about losing their jobs.",
+          "exampleTh": "นักพากย์เสียงหลายคนกังวลเกี่ยวกับการสูญเสียงานของพวกเขา",
+          "tip": "ลงท้ายด้วยเสียง -tor ออกเสียงคล้าย เธอร์ เบาๆ"
         },
         {
-          "word": "replace",
+          "word": "Contract",
+          "pos": "n.",
+          "ipa": "/ˈkɒntrækt/",
+          "thaiRead": "คอน-*แทร็คท์*",
+          "meaning": "สัญญาจ้าง",
+          "example": "The actors refused to sign the unfair contract.",
+          "exampleTh": "เหล่านักแสดงปฏิเสธที่จะเซ็นสัญญาที่ไม่เป็นธรรม",
+          "tip": "เน้นเสียงหนักที่พยางค์แรก คอน-"
+        },
+        {
+          "word": "Replace",
           "pos": "v.",
           "ipa": "/rɪˈpleɪs/",
           "thaiRead": "ริ-*เพลส*",
           "meaning": "แทนที่",
-          "example": "Many workers worry that machines will replace human jobs.",
-          "exampleTh": "คนงานหลายคนกังวลว่าเครื่องจักรจะเข้ามาแทนที่งานของมนุษย์",
-          "tip": "ออกเสียง pl ควบกล้ำให้ชัดเจน"
+          "example": "New technology might replace human workers in the future.",
+          "exampleTh": "เทคโนโลยีใหม่อาจเข้ามาแทนที่คนงานมนุษย์ในอนาคต",
+          "tip": "ระวังออกเสียง s ปลายคำให้ชัดเจน"
         },
         {
-          "word": "fear",
-          "pos": "v.",
-          "ipa": "/fɪə(r)/",
-          "thaiRead": "ฟีร์",
-          "meaning": "กลัว, เกรงว่า",
-          "example": "She has a great fear of losing her job.",
-          "exampleTh": "เธอมีความกลัวอย่างมากที่จะสูญเสียงานของเธอ",
-          "tip": "เสียงสระอีลากยาวและมีเสียง r เบาๆ ท้ายเสียง"
-        },
-        {
-          "word": "object",
+          "word": "Object",
           "pos": "v.",
           "ipa": "/əbˈdʒekt/",
           "thaiRead": "อับ-*เจ็คท์*",
           "meaning": "คัดค้าน",
-          "example": "Local residents strongly object to the new building project.",
-          "exampleTh": "ชาวบ้านในพื้นที่คัดค้านโครงการก่อสร้างใหม่อย่างรุนแรง",
-          "tip": "ระวังการออกเสียงต่างจากคำนาม object ที่แปลว่าวัตถุ"
+          "example": "Workers object to the new rules made by the company.",
+          "exampleTh": "พนักงานคัดค้านกฎระเบียบใหม่ที่สร้างโดยบริษัท",
+          "tip": "คำนี้ถ้าเป็นคำนามแปลว่าวัตถุ (ออกเสียง *อับ*-เจ็คท์)"
         }
       ],
       "listenTasks": [
         {
-          "sentence": "German dubbing actors object to the new contract.",
+          "sentence": "German voice actors signed a new contract.",
           "blankWord": "contract",
-          "thai": "นักพากย์ชาวเยอรมันคัดค้านสัญญาฉบับใหม่",
+          "thai": "นักพากย์เสียงชาวเยอรมันเซ็นสัญญาฉบับใหม่",
           "options": [
             "contract",
+            "product",
             "contact",
-            "project",
-            "product"
+            "project"
           ]
         },
         {
-          "sentence": "They fear artificial intelligence will replace human workers.",
+          "sentence": "AI technology might replace human actors.",
           "blankWord": "replace",
-          "thai": "พวกเขาเกรงว่าปัญญาประดิษฐ์จะเข้ามาแทนที่คนงานที่เป็นมนุษย์",
+          "thai": "เทคโนโลยี AI อาจเข้ามาแทนที่นักแสดงมนุษย์",
           "options": [
             "replace",
-            "release",
+            "report",
             "repair",
-            "report"
+            "release"
           ]
         },
         {
-          "sentence": "Many professional voice actors fear losing their jobs.",
-          "blankWord": "fear",
-          "thai": "นักพากย์มืออาชีพจำนวนมากกลัวว่าจะสูญเสียงานของพวกเขา",
+          "sentence": "Many workers object to this unfair deal.",
+          "blankWord": "object",
+          "thai": "คนงานจำนวนมากคัดค้านข้อตกลงที่ไม่เป็นธรรมนี้",
           "options": [
-            "near",
-            "dear",
-            "fear",
-            "hear"
+            "subject",
+            "object",
+            "project",
+            "protect"
           ]
         }
       ],
       "speakTasks": [
         {
-          "sentence": "AI might replace human voice actors soon.",
-          "thai": "เอไออาจจะมาแทนที่นักพากย์มนุษย์ในเร็วๆ นี้",
-          "pronounceTip": "เชื่อมเสียงคำว่า might กับ replace เข้าด้วยกันเล็กน้อย"
+          "sentence": "Voice actors fear losing jobs to AI.",
+          "thai": "นักพากย์เสียงกลัวการสูญเสียงานให้กับ AI",
+          "pronounceTip": "เน้นเสียงหนักที่คำว่า *fear* และ *jobs*"
         },
         {
-          "sentence": "Actors object to the unfair contract.",
-          "thai": "เหล่านักพากย์คัดค้านสัญญาที่ไม่ยุติธรรม",
-          "pronounceTip": "เน้นเสียงหนักที่คำว่า object ให้ชัดเจน"
+          "sentence": "They objected to the new contract.",
+          "thai": "พวกเขาคัดค้านสัญญาฉบับใหม่นี้",
+          "pronounceTip": "ออกเสียง -ed ท้ายคำว่า objected ให้ชัดเจน"
         },
         {
-          "sentence": "They fear losing their jobs to technology.",
-          "thai": "พวกเขากลัวที่จะสูญเสียงานให้กับเทคโนโลยี",
-          "pronounceTip": "ออกเสียงตัว t ท้ายคำว่า that หรือ to ให้กระชับ"
+          "sentence": "Technology changes the entertainment industry.",
+          "thai": "เทคโนโลยีเปลี่ยนวงการบันเทิง",
+          "pronounceTip": "เชื่อมเสียงคำว่า changes กับ the เข้าด้วยกัน"
         }
       ],
-      "imageUrl": "https://api.openverse.org/v1/images/a4bf70f1-f903-43e4-a49a-462a6e699047/thumb/",
-      "imageCredit": "Photo: AMagill (BY)"
+      "imageUrl": "https://api.openverse.org/v1/images/67c552ac-8279-491c-97c3-aa61a1ffa1a8/thumb/",
+      "imageCredit": "Photo: www.ilmicrofono.it (BY)"
     },
     {
-      "id": "daily-2026-12-26-3",
+      "id": "daily-2026-12-27-3",
       "category": "daily",
       "categoryLabel": "ข่าวรายวัน",
       "isDaily": true,
       "source": "NPR News",
-      "sourceUrl": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
-      "publishedDate": "2026-12-26",
-      "addedDate": "2026-12-26",
+      "sourceUrl": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
+      "publishedDate": "2026-12-27",
+      "addedDate": "2026-12-27",
       "level": "B1",
-      "topic": "Faith Leaders Warn AI Rights",
-      "topicTh": "ผู้นำศาสนาเตือนเรื่องสิทธิ AI",
-      "root": "SOCIETY",
+      "topic": "Winter Storm Disrupts Travel",
+      "topicTh": "พายุฤดูหนาวกระทบการเดินทาง",
+      "root": "STORM",
       "icon": "📰",
-      "imageQuery": "robot computer technology society",
-      "rootMeaning": "สังคมมนุษย์",
-      "newsSummary": "Religious leaders warn that giving artificial intelligence legal rights would harm human society. They believe human identity and destiny are at risk.",
-      "newsSummaryTh": "ผู้นำทางศาสนาเตือนว่าการให้สิทธิทางกฎหมายแก่ปัญญาประดิษฐ์จะสร้างความเสียหายต่อสังคมมนุษย์ พวกเขาเชื่อว่าอัตลักษณ์และโชคชะตาของมนุษย์กำลังตกอยู่ในความเสี่ยง",
-      "rootTip": "คำว่า Society แปลว่าสังคม เป็นคำนามสำคัญที่มักเจอในข่าวเกี่ยวกับผู้คนและเทคโนโลยี",
+      "imageQuery": "winter snow storm travel highway",
+      "rootMeaning": "พายุ",
+      "newsSummary": "A powerful winter storm is coming to disrupt travel after Christmas. Millions of people are trying to head back home.",
+      "newsSummaryTh": "พายุฤดูหนาวลูกใหญ่กำลังจะเข้ามาขัดขวางการเดินทางหลังวันคริสต์มาส ผู้คนนับล้านกำลังพยายามเดินทางกลับบ้าน",
+      "rootTip": "คำว่า Storm มักใช้บ่อยในข่าวพายุฝนฟ้าคะนองหรือพายุหิมะ",
       "family": [
         {
-          "word": "society",
+          "word": "storm",
           "pos": "n.",
-          "ipa": "/səˈsaɪ.ə.ti/",
-          "thaiRead": "ซะ-*ไซ*-เอะ-ทิ",
-          "meaning": "สังคม",
-          "example": "New technology brings big changes to modern society every day.",
-          "exampleTh": "เทคโนโลยีใหม่นำการเปลี่ยนแปลงครั้งใหญ่มาสู่สังคมสมัยใหม่ทุกวัน",
-          "tip": "ลงท้ายด้วย -ty ออกเสียงทิเบาๆ"
+          "ipa": "/stɔːrm/",
+          "thaiRead": "สตอร์ม",
+          "meaning": "พายุ",
+          "example": "A big winter storm is coming to our city tomorrow.",
+          "exampleTh": "พายุฤดูหนาวลูกใหญ่กำลังจะมาถึงเมืองของเราพรุ่งนี้",
+          "tip": "ออกเสียงตัว t และ r ควบกันให้ชัดเจน"
         },
         {
-          "word": "leader",
-          "pos": "n.",
-          "ipa": "/ˈliː.dɚ/",
-          "thaiRead": "ลี-*ดอร์*",
-          "meaning": "ผู้นำ",
-          "example": "Faith leaders share their important thoughts about new technology.",
-          "exampleTh": "ผู้นำทางศาสนาแบ่งปันความคิดสำคัญเกี่ยวกับเทคโนโลยีใหม่",
-          "tip": "มาจาก lead (นำ) เติม -er กลายเป็นผู้(นำ)"
-        },
-        {
-          "word": "warn",
+          "word": "disrupt",
           "pos": "v.",
-          "ipa": "/wɔːrn/",
-          "thaiRead": "วอน",
-          "meaning": "เตือน",
-          "example": "Experts warn people about the risks of using too much AI.",
-          "exampleTh": "ผู้เชี่ยวชาญเตือนผู้คนเกี่ยวกับความเสี่ยงของการใช้ AI มากเกินไป",
-          "tip": "ออกเสียงสระออและตัว n สะกดชัดเจน"
+          "ipa": "/dɪsˈrʌpt/",
+          "thaiRead": "ดิส-*รัพ*ทึ",
+          "meaning": "ขัดขวาง, ทำให้หยุดชะงัก",
+          "example": "Heavy snow can disrupt public transportation and flights easily.",
+          "exampleTh": "หิมะตกหนักสามารถขัดขวางระบบขนส่งสาธารณะและเที่ยวบินได้อย่างง่ายดาย",
+          "tip": "เน้นเสียงหนักที่พยางค์หลัง รัปทึ"
         },
         {
-          "word": "rights",
-          "pos": "n.",
-          "ipa": "/raɪts/",
-          "thaiRead": "ไรทส์",
-          "meaning": "สิทธิ",
-          "example": "Everyone should understand their legal rights in the digital age.",
-          "exampleTh": "ทุกคนควรเข้าใจสิทธิทางกฎหมายของตนเองในยุคดิจิทัล",
-          "tip": "ออกเสียง s ปลายคำให้ชัดเพราะเป็นพหูพจน์"
+          "word": "travel",
+          "pos": "n./v.",
+          "ipa": "/ˈtrævəl/",
+          "thaiRead": "ทรี-เวิล",
+          "meaning": "การเดินทาง, เดินทาง",
+          "example": "Holiday travel is always very busy and crowded.",
+          "exampleTh": "การเดินทางช่วงวันหยุดมักจะวุ่นวายและผู้คนหนาแน่นเสมอ",
+          "tip": "สะกดด้วย e สองตัวแต่ไม่ออกเสียงยาวเกินไป"
+        },
+        {
+          "word": "arrive",
+          "pos": "v.",
+          "ipa": "/əˈraɪv/",
+          "thaiRead": "อะ-*ไร*ฟ์",
+          "meaning": "มาถึง",
+          "example": "The winter storm will arrive late tonight.",
+          "exampleTh": "พายุฤดูหนาวจะมาถึงช่วงดึกคืนนี้",
+          "tip": "ลงท้ายด้วยเสียง v กัดริมฝีปากล่างเล็กน้อย"
         }
       ],
       "listenTasks": [
         {
-          "sentence": "Faith leaders warn that AI rights could harm society.",
-          "blankWord": "society",
-          "thai": "ผู้นำทางศาสนาเตือนว่าสิทธิ AI อาจเป็นอันตรายต่อสังคม",
+          "sentence": "A powerful winter storm is coming to disrupt travel.",
+          "blankWord": "storm",
+          "thai": "พายุฤดูหนาวที่รุนแรงกำลังจะมาขัดขวางการเดินทาง",
           "options": [
-            "society",
-            "leader",
-            "rights",
-            "warn"
+            "arrive",
+            "storm",
+            "travel",
+            "disrupt"
           ]
         },
         {
-          "sentence": "Religious leaders share their opinions about technology.",
-          "blankWord": "leaders",
-          "thai": "ผู้นำทางศาสนาแบ่งปันความคิดเห็นเกี่ยวกับเทคโนโลยี",
+          "sentence": "Heavy snow will disrupt flights and holiday travel plans.",
+          "blankWord": "disrupt",
+          "thai": "หิมะตกหนักจะขัดขวางเที่ยวบินและแผนการเดินทางช่วงวันหยุด",
           "options": [
-            "leaders",
-            "society",
-            "rights",
-            "warn"
+            "storm",
+            "travel",
+            "arrive",
+            "disrupt"
           ]
         },
         {
-          "sentence": "Experts warn people about the future of technology.",
-          "blankWord": "warn",
-          "thai": "ผู้เชี่ยวชาญเตือนผู้คนเกี่ยวกับอนาคตของเทคโนโลยี",
+          "sentence": "Millions of people are trying to travel back home.",
+          "blankWord": "travel",
+          "thai": "ผู้คนนับล้านกำลังพยายามเดินทางกลับบ้าน",
           "options": [
-            "rights",
-            "leaders",
-            "warn",
-            "society"
+            "travel",
+            "arrive",
+            "disrupt",
+            "storm"
           ]
         }
       ],
       "speakTasks": [
         {
-          "sentence": "Faith leaders warn society about artificial intelligence.",
-          "thai": "ผู้นำศาสนาเตือนสังคมเกี่ยวกับปัญญาประดิษฐ์",
-          "pronounceTip": "เน้นเสียงหนักที่คำว่า warn และ society ให้ชัดเจน"
+          "sentence": "The big winter storm will disrupt travel today.",
+          "thai": "พายุฤดูหนาวลูกใหญ่จะขัดขวางการเดินทางในวันนี้",
+          "pronounceTip": "เน้นเสียงคำว่า storm และ disrupt ให้หนักแน่นชัดเจน"
         },
         {
-          "sentence": "AI should not have legal human rights.",
-          "thai": "AI ไม่ควรมีสิทธิทางกฎหมายเหมือนมนุษย์",
-          "pronounceTip": "ออกเสียง s ท้ายคำว่า rights เบาๆ"
+          "sentence": "Many families want to travel back home safely.",
+          "thai": "หลายครอบครัวต้องการเดินทางกลับบ้านอย่างปลอดภัย",
+          "pronounceTip": "เชื่อมเสียงคำว่า travel กับ back เข้าด้วยกันเล็กน้อย"
         },
         {
-          "sentence": "Human identity is at risk today.",
-          "thai": "อัตลักษณ์ของมนุษย์กำลังตกอยู่ในความเสี่ยงในวันนี้",
-          "pronounceTip": "เชื่อมเสียงคำว่า is กับ at เป็น is-at"
+          "sentence": "The heavy snow will arrive late tonight.",
+          "thai": "หิมะที่ตกหนักจะมาถึงในช่วงดึกของคืนนี้",
+          "pronounceTip": "ออกเสียง v ท้ายคำ arrive ให้ชัดเจน"
         }
       ],
-      "imageUrl": "https://api.openverse.org/v1/images/bad13e8b-8682-4fa3-a136-64b9d08954a6/thumb/",
-      "imageCredit": "Photo: yumikrum (BY)"
+      "imageUrl": "https://api.openverse.org/v1/images/e3449c24-8a78-451e-9fe1-21a77e756ede/thumb/",
+      "imageCredit": "Photo: NASA Goddard Photo and Video (BY)"
     }
   ]
 }

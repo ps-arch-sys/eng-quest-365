@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-26",
-  "updatedAtIso": "2026-12-26T09:44:30+07:00",
-  "totalCount": 7,
+  "updatedAt": "2026-12-27",
+  "updatedAtIso": "2026-12-27T09:14:34+07:00",
+  "totalCount": 8,
   "lessons": [
     {
       "id": "fd-2026-12-21-1",
@@ -497,6 +497,77 @@
           "structureHint": "This coffee + is + [___] + than that one.",
           "firstLetterHint": "T___ c_____ i__ b_____ t____ t___ o___.",
           "tip": "better เปลี่ยนรูปมาจาก good ไม่ใช่ gooder"
+        }
+      ]
+    },
+    {
+      "id": "fd-2026-12-27-1",
+      "step": 12,
+      "level": "A2",
+      "icon": "🤝",
+      "addedDate": "2026-12-27",
+      "title": "MAKING SUGGESTIONS (HOW ABOUT / LET'S)",
+      "titleTh": "ชวนคุยและเสนอไอเดียแบบไม่กดดัน",
+      "formula": "How about + [verb-ing] หรือ Let's + [verb ช่อง 1]",
+      "wrongEx": "Let's going to eat pizza.",
+      "rightEx": "Let's grab some pizza.",
+      "ruleTip": "คนไทยชอบใส่ to หรือ ing ผิดที่ หลัง Let's ให้ตามด้วยคำกริยาธรรมดา ไม่ต้องมี to และหลัง How about ให้ใช้ -ing เสมอเพื่อชวนทำกิจกรรม",
+      "blindTasks": [
+        {
+          "sentence": "How about grabbing a cup of coffee?",
+          "thai": "ไปดื่มกาแฟกันสักหน่อยไหม?",
+          "options": [
+            "มีกาแฟเหลืออยู่ไหม?",
+            "ไปดื่มกาแฟกันสักหน่อยไหม?",
+            "เราไปซื้อกาแฟกันเถอะ",
+            "คุณชอบดื่มกาแฟไหม?"
+          ],
+          "note": "เสียง How about มักจะรวบเป็น 'Hau-ba-out' และ grabbing a ออกเสียงเชื่อมเป็น 'grab-bi-nga'"
+        },
+        {
+          "sentence": "Let's take a break for ten minutes.",
+          "thai": "พักเบรกสักสิบนาทีกันเถอะ",
+          "options": [
+            "เราต้องพักสิบนาทีแล้ว",
+            "คุณอยากพักสิบนาทีไหม?",
+            "พักเบรกสักสิบนาทีกันเถอะ",
+            "เราพักไปสิบนาทีแล้วนะ"
+          ],
+          "note": "คำว่า Let's take จะเชื่อมเสียงเป็น 'Let-s-take' และ break for เป็น 'brea-kfor'"
+        },
+        {
+          "sentence": "How about watching a movie tonight?",
+          "thai": "คืนนี้ดูหนังกันดีไหม?",
+          "options": [
+            "หนังเรื่องนี้สนุกมากคืนนี้",
+            "คืนนี้ดูหนังกันดีไหม?",
+            "คุณจะไปดูหนังคืนนี้เหรอ?",
+            "คืนนี้เราไปดูหนังกันเถอะ"
+          ],
+          "note": "ระวังคำว่า watching a ที่มักจะควบเสียงเป็น 'wat-chi-nga' ทำให้ฟังยาก"
+        }
+      ],
+      "recallTasks": [
+        {
+          "thai": "ไปกินข้าวเที่ยงกันเถอะ",
+          "sentence": "Let's grab some lunch.",
+          "structureHint": "Let's + [verb] + [___]",
+          "firstLetterHint": "L___ g____ s___ l____.",
+          "tip": "ออกเสียง Let's ควบกับ grab เป็น 'Lets-grab' ไม่ต้องเน้นคำว่า some มาก"
+        },
+        {
+          "thai": "ไปเดินเล่นที่สวนสาธารณะกันไหม?",
+          "sentence": "How about walking in the park?",
+          "structureHint": "How about + [verb-ing] + [___]",
+          "firstLetterHint": "H___ a____ w______ i__ t__ p____?",
+          "tip": "How about ออกเสียงเร็วๆ ว่า 'ฮาว-เบ้าท์' แล้วตามด้วย walking ทันที"
+        },
+        {
+          "thai": "พรุ่งนี้เรามาเริ่มงานกันใหม่เถอะ",
+          "sentence": "Let's start fresh tomorrow.",
+          "structureHint": "Let's + [verb] + [___]",
+          "firstLetterHint": "L___ s____ f____ t_______.",
+          "tip": "คำว่า start fresh ให้รวบเสียงตัว t กับ f เข้าด้วยกัน"
         }
       ]
     }

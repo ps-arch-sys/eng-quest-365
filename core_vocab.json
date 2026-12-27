@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-26",
-  "updatedAtIso": "2026-12-26T09:44:30+07:00",
-  "totalSets": 7,
-  "totalWords": 35,
+  "updatedAt": "2026-12-27",
+  "updatedAtIso": "2026-12-27T09:14:34+07:00",
+  "totalSets": 8,
+  "totalWords": 40,
   "sets": [
     {
       "id": "vc-2026-12-21-1",
@@ -526,6 +526,81 @@
           "exampleTh": "แมวตัวนั้นผอมมาก",
           "blankSent": "The cat is very ____.",
           "tip": "ออกเสียง ธิน (thin) โดยเอาลิ้นแตะฟันบนเล็กน้อย"
+        }
+      ]
+    },
+    {
+      "id": "vc-2026-12-27-1",
+      "level": "A1",
+      "icon": "🌤️",
+      "addedDate": "2026-12-27",
+      "title": "Weather & Plans",
+      "titleTh": "ศัพท์สภาพอากาศและการนัดหมายทั่วไป",
+      "words": [
+        {
+          "word": "sunny",
+          "pos": "adj.",
+          "ipa": "/ˈsʌni/",
+          "thaiRead": "*ซัน*-นี",
+          "meaning": "แดดจัด",
+          "chunk": "sunny weather today",
+          "chunkTh": "อากาศมีแดดจัดวันนี้",
+          "example": "It is sunny outside so we can go out.",
+          "exampleTh": "ข้างนอกแดดออกพวกเราเลยออกไปข้างนอกได้",
+          "blankSent": "It is ____ outside so we can go out.",
+          "tip": "จำจากคำว่า sun (ดวงอาทิตย์) เติม ny กลายเป็นมีแดด"
+        },
+        {
+          "word": "rainy",
+          "pos": "adj.",
+          "ipa": "/ˈreɪni/",
+          "thaiRead": "*เรย์*-นี",
+          "meaning": "ฝนตก",
+          "chunk": "rainy season now",
+          "chunkTh": "ฤดูฝนตอนนี้",
+          "example": "This rainy morning makes me want to sleep.",
+          "exampleTh": "เช้าที่ฝนตกนี้ทำให้ฉันอยากนอนต่อ",
+          "blankSent": "This ____ morning makes me want to sleep.",
+          "tip": "มาจากฝน rain เติม y เป็นคำคุณศัพท์แปลว่ามีฝน"
+        },
+        {
+          "word": "cloudy",
+          "pos": "adj.",
+          "ipa": "/ˈklaʊdi/",
+          "thaiRead": "*เมาช*-ดี",
+          "meaning": "มีเมฆมาก",
+          "chunk": "cloudy sky today",
+          "chunkTh": "ท้องฟ้ามีเมฆวันนี้",
+          "example": "The sky is cloudy and looks like rain.",
+          "exampleTh": "ท้องฟ้ามีเมฆมากและดูเหมือนฝนจะตก",
+          "blankSent": "The sky is ____ and looks like rain.",
+          "tip": "เพี้ยนจาก cloud (เมฆ) เติม y เป็นมีเมฆเยอะ"
+        },
+        {
+          "word": "windy",
+          "pos": "adj.",
+          "ipa": "/ˈwɪndi/",
+          "thaiRead": "*วิน*-ดี",
+          "meaning": "ลมแรง",
+          "chunk": "windy afternoon",
+          "chunkTh": "ช่วงบ่ายลมแรง",
+          "example": "It is very windy here on the beach.",
+          "exampleTh": "ที่นี่ลมแรงมากบนชายหาด",
+          "blankSent": "It is very ____ here on the beach.",
+          "tip": "มาจาก wind (ลม) เติม y แปลว่าลมพัดแรง"
+        },
+        {
+          "word": "meet",
+          "pos": "v.",
+          "ipa": "/miːt/",
+          "thaiRead": "มีีท",
+          "meaning": "พบกัน",
+          "chunk": "meet my friend",
+          "chunkTh": "พบเพื่อนของฉัน",
+          "example": "Let us meet at the cafe at noon.",
+          "exampleTh": "พวกเราไปเจอกันที่คาเฟ่ตอนเที่ยงกันเถอะ",
+          "blankSent": "Let us ____ at the cafe at noon.",
+          "tip": "ออกเสียงอีสระยาว เสียง /อี/ ชัดเจน"
         }
       ]
     }
