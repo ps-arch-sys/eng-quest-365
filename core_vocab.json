@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-27",
-  "updatedAtIso": "2026-12-27T09:14:34+07:00",
-  "totalSets": 8,
-  "totalWords": 40,
+  "updatedAt": "2026-12-28",
+  "updatedAtIso": "2026-12-28T09:39:10+07:00",
+  "totalSets": 9,
+  "totalWords": 45,
   "sets": [
     {
       "id": "vc-2026-12-21-1",
@@ -601,6 +601,81 @@
           "exampleTh": "พวกเราไปเจอกันที่คาเฟ่ตอนเที่ยงกันเถอะ",
           "blankSent": "Let us ____ at the cafe at noon.",
           "tip": "ออกเสียงอีสระยาว เสียง /อี/ ชัดเจน"
+        }
+      ]
+    },
+    {
+      "id": "vc-2026-12-28-1",
+      "level": "A2",
+      "icon": "📱",
+      "addedDate": "2026-12-28",
+      "title": "Tech & Everyday Apps",
+      "titleTh": "ศัพท์มือถือ แอป อินเทอร์เน็ต และปัญหาเทคนิค",
+      "words": [
+        {
+          "word": "download",
+          "pos": "v.",
+          "ipa": "/ˈdaʊn.ləʊd/",
+          "thaiRead": "ดาว-*โหลด*",
+          "meaning": "ดาวน์โหลด, โหลดไฟล์",
+          "chunk": "download an app",
+          "chunkTh": "ดาวน์โหลดแอป",
+          "example": "You need to download this app for free.",
+          "exampleTh": "คุณต้องดาวน์โหลดแอปนี้ฟรี",
+          "blankSent": "You need to ____ this app for free.",
+          "tip": "down (ลง) + load (บรรทุก) = โหลดข้อมูลลงเครื่อง"
+        },
+        {
+          "word": "screen",
+          "pos": "n.",
+          "ipa": "/skriːn/",
+          "thaiRead": "สกรีน",
+          "meaning": "หน้าจอ",
+          "chunk": "touch the screen",
+          "chunkTh": "สัมผัสหน้าจอ",
+          "example": "Your phone screen is too dirty now.",
+          "exampleTh": "หน้าจอมือถือของคุณสกปรกเกินไปแล้ว",
+          "blankSent": "Your phone ____ is too dirty now.",
+          "tip": "จำว่าสกรีนมือถือ หรือหน้าจอทีวี"
+        },
+        {
+          "word": "password",
+          "pos": "n.",
+          "ipa": "/ˈpɑːs.wɜːd/",
+          "thaiRead": "*พาส*-เวิร์ด",
+          "meaning": "รหัสผ่าน",
+          "chunk": "enter your password",
+          "chunkTh": "ใส่รหัสผ่าน",
+          "example": "Please type your password to log in.",
+          "exampleTh": "โปรดพิมพ์รหัสผ่านของคุณเพื่อเข้าสู่ระบบ",
+          "blankSent": "Please type your ____ to log in.",
+          "tip": "pass (ผ่าน) + word (คำ) = คำผ่านทาง (รหัสผ่าน)"
+        },
+        {
+          "word": "delete",
+          "pos": "v.",
+          "ipa": "/dɪˈliːt/",
+          "thaiRead": "ดิ-*ลีท*",
+          "meaning": "ลบ",
+          "chunk": "delete old photos",
+          "chunkTh": "ลบรูปเก่า",
+          "example": "I want to delete this blurry photo.",
+          "exampleTh": "ฉันต้องการลบรูปที่เบลอนี้ออก",
+          "blankSent": "I want to ____ this blurry photo.",
+          "tip": "นึกถึงคำว่า Del บนคีย์บอร์ดคอมพิวเตอร์"
+        },
+        {
+          "word": "battery",
+          "pos": "n.",
+          "ipa": "/ˈbæt.ər.i/",
+          "thaiRead": "*แบต*-เทอ-รี",
+          "meaning": "แบตเตอรี่",
+          "chunk": "low battery",
+          "chunkTh": "แบตเตอรี่ต่ำ",
+          "example": "My phone battery is almost dead.",
+          "exampleTh": "แบตเตอรี่มือถือฉันใกล้จะหมดแล้ว",
+          "blankSent": "My phone ____ is almost dead.",
+          "tip": "เรียกสั้นๆ ว่าแบต แต่รูปเต็มคือแบตเตอรี่"
         }
       ]
     }

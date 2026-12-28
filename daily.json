@@ -1,355 +1,355 @@
 {
-  "updatedAt": "2026-12-27",
-  "updatedAtIso": "2026-12-27T09:14:34+07:00",
+  "updatedAt": "2026-12-28",
+  "updatedAtIso": "2026-12-28T09:39:10+07:00",
   "generator": "rss-gemini",
   "lessons": [
     {
-      "id": "daily-2026-12-27-1",
+      "id": "daily-2026-12-28-1",
       "category": "daily",
       "categoryLabel": "ข่าวรายวัน",
       "isDaily": true,
       "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "publishedDate": "2026-12-27",
-      "addedDate": "2026-12-27",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "publishedDate": "2026-12-28",
+      "addedDate": "2026-12-28",
       "level": "B1",
-      "topic": "Military Strike in Lebanon",
-      "topicTh": "การโจมตีทางอากาศต่อผู้นำทางทหาร",
-      "root": "STRIKE",
+      "topic": "AI Chip Export Limits",
+      "topicTh": "การจำกัดการส่งออกชิป AI",
+      "root": "EXPORT",
       "icon": "📰",
-      "imageQuery": "military jet city smoke",
-      "rootMeaning": "การโจมตี",
-      "newsSummary": "Israel launched an air strike targeting a top Hezbollah commander. This is the most significant attack since the new prime minister took office.",
-      "newsSummaryTh": "อิสราเอลเปิดฉากโจมตีทางอากาศมุ่งเป้าไปที่ผู้บัญชาการทหารระดับสูงของกลุ่มฮิซบอลเลาะห์ ซึ่งเป็นการโจมตีครั้งใหญ่ที่สุดนับตั้งแต่มีนายกรัฐมนตรีคนใหม่",
-      "rootTip": "คำว่า strike ในข่าวหมายถึงการโจมตีหรือการจู่โจมอย่างรวดเร็ว",
+      "imageQuery": "computer microchip technology",
+      "rootMeaning": "การส่งออกสินค้า",
+      "newsSummary": "Donald Trump said he will not sign a new bill limiting AI chip exports. He warned that it could damage relations with China. Still, he will allow the bill to pass without his signature.",
+      "newsSummaryTh": "โดนัลด์ ทรัมป์ ระบุว่าจะไม่ลงนามในร่างกฎหมายจำกัดการส่งออกชิป AI โดยเตือนว่าอาจกระทบความสัมพันธ์กับจีน แต่จะยอมให้กฎหมายผ่านได้โดยไม่ลงนาม",
+      "rootTip": "จำง่ายๆ export มีคำว่า ex- ที่แปลว่าออก จึงหมายถึงการส่งสินค้าออกนอกประเทศ",
       "family": [
         {
-          "word": "target",
+          "word": "export",
+          "pos": "n.",
+          "ipa": "/ˈek.spɔːt/",
+          "thaiRead": "*เอ็กซ์*-สปอร์ต",
+          "meaning": "การส่งออกสินค้า",
+          "example": "The company plans to increase the export of coffee next year.",
+          "exampleTh": "บริษัทวางแผนที่จะเพิ่มการส่งออกกาแฟในปีหน้า",
+          "tip": "ถ้าเป็นคำนามเน้นเสียงพยางค์แรก ถ้าเป็นกริยาเน้นพยางค์หลัง"
+        },
+        {
+          "word": "damage",
           "pos": "v.",
-          "ipa": "/ˈtɑːɡɪt/",
-          "thaiRead": "ทาร์-*กิท*",
-          "meaning": "มุ่งเป้า, โจมตีเป้าหมาย",
-          "example": "The police always target bad criminals in the city.",
-          "exampleTh": "ตำรวจมุ่งเป้าไปที่อาชญากรตัวร้ายในเมืองเสมอ",
-          "tip": "ออกเสียงตัว t ท้ายคำให้ชัดเจนเบาๆ"
+          "ipa": "/ˈdæm.ɪdʒ/",
+          "thaiRead": "*แด๊ม*-หมิดจ์",
+          "meaning": "สร้างความเสียหาย, ทำลาย",
+          "example": "Bad weather can easily damage the fresh crops in the field.",
+          "exampleTh": "สภาพอากาศเลวร้ายสามารถสร้างความเสียหายให้กับพืชผลสดในทุ่งได้ง่าย",
+          "tip": "ลงท้ายด้วยเสียง ge ให้ออกเสียงเป็นเสียง จ-เบาๆ ที่ท้ายคำ"
         },
         {
-          "word": "attack",
+          "word": "limit",
           "pos": "n.",
-          "ipa": "/əˈtæk/",
-          "thaiRead": "อะ-*แท็ค*",
-          "meaning": "การโจมตี",
-          "example": "That sudden attack shocked many people around the world.",
-          "exampleTh": "การโจมตีอย่างกะทันหันนั้นทำให้ผู้คนทั่วโลกตกใจ",
-          "tip": "เน้นเสียงหนักที่พยางค์หลัง tack"
+          "ipa": "/ˈlɪm.ɪt/",
+          "thaiRead": "*ลิ้ม*-หมิท",
+          "meaning": "ข้อจำกัด, ขีดจำกัด",
+          "example": "There is a strict speed limit on this busy road.",
+          "exampleTh": "มีการจำกัดความเร็วอย่างเข้มงวดบนถนนที่พลุกพล่านสายนี้",
+          "tip": "ออกเสียงสั้นทั้งสองพยางค์ ไม่ลากเสียงยาว"
         },
         {
-          "word": "commander",
+          "word": "signature",
           "pos": "n.",
-          "ipa": "/kəˈmɑːndər/",
-          "thaiRead": "เคอะ-*มาน*-เดอร์",
-          "meaning": "ผู้บัญชาการ",
-          "example": "The military commander gave a new order to soldiers.",
-          "exampleTh": "ผู้บัญชาการทหารให้คำสั่งใหม่แก่เหล่าทหาร",
-          "tip": "ลงเสียงหนักที่พยางค์กลาง mand"
-        },
-        {
-          "word": "significant",
-          "pos": "adj.",
-          "ipa": "/sɪɡˈnɪfɪkənt/",
-          "thaiRead": "ซิก-*นิฟ*-ฟิ-เคินท์",
-          "meaning": "สำคัญ, มีนัยสำคัญ",
-          "example": "This is a significant change in the political situation.",
-          "exampleTh": "นี่คือการเปลี่ยนแปลงครั้งสำคัญในสถานการณ์การเมือง",
-          "tip": "เป็นคำยาว ค่อยๆ แบ่งอ่านทีละพยางค์ให้ถูกต้อง"
+          "ipa": "/ˈsɪɡ.nə.tʃər/",
+          "thaiRead": "*ซิก*-เนอะ-เฉอะ",
+          "meaning": "ลายเซ็น, ลายมือชื่อ",
+          "example": "Please put your official signature at the bottom of the page.",
+          "exampleTh": "กรุณาลงลายมือชื่ออย่างเป็นทางการของคุณที่ด้านล่างของหน้านี้",
+          "tip": "ระวังไม่อ่าน ไซน์ ให้อ่านเป็นเสียง สั้น ซิก-เนอะ-เฉอะ"
         }
       ],
       "listenTasks": [
         {
-          "sentence": "Israel launched a big air strike against the military leader.",
-          "blankWord": "strike",
-          "thai": "อิสราเอลเปิดฉากการโจมตีทางอากาศครั้งใหญ่ใส่ผู้นำทางทหาร",
+          "sentence": "The government announced strict rules on technology export this week.",
+          "blankWord": "export",
+          "thai": "รัฐบาลได้ประกาศกฎระเบียบที่เข้มงวดเกี่ยวกับการส่งออกเทคโนโลยีในสัปดาห์นี้",
           "options": [
-            "commander",
-            "attack",
-            "strike",
-            "target"
+            "export",
+            "damage",
+            "limit",
+            "signature"
           ]
         },
         {
-          "sentence": "The army plans to target the enemy base tonight.",
-          "blankWord": "target",
-          "thai": "กองทัพวางแผนที่จะโจมตีฐานที่มั่นของศัตรูในคืนนี้",
+          "sentence": "Strong storms can damage electrical power lines in the city.",
+          "blankWord": "damage",
+          "thai": "พายุที่รุนแรงสามารถสร้างความเสียหายให้กับสายไฟฟ้าในเมืองได้",
           "options": [
-            "attack",
-            "significant",
-            "target",
-            "strike"
+            "signature",
+            "export",
+            "damage",
+            "limit"
           ]
         },
         {
-          "sentence": "Everyone talked about this significant event in the morning.",
-          "blankWord": "significant",
-          "thai": "ทุกคนพูดคุยเกี่ยวกับเหตุการณ์สำคัญนี้ในตอนเช้า",
+          "sentence": "The manager asked for my signature on the contract today.",
+          "blankWord": "signature",
+          "thai": "ผู้จัดการขอลายเซ็นของฉันในสัญญาในวันนี้",
           "options": [
-            "commander",
-            "attack",
-            "strike",
-            "significant"
+            "damage",
+            "signature",
+            "export",
+            "limit"
           ]
         }
       ],
       "speakTasks": [
         {
-          "sentence": "Israel launched an air strike in Lebanon.",
-          "thai": "อิสราเอลเปิดฉากโจมตีทางอากาศในเลบานอน",
-          "pronounceTip": "ออกเสียงเชื่อมเสียงระหว่าง launched กับ an เป็น 'ลอนช์-ทัณ'"
+          "sentence": "The new bill sets limits on exports.",
+          "thai": "ร่างกฎหมายใหม่กำหนดข้อจำกัดเกี่ยวกับการส่งออก",
+          "pronounceTip": "อย่าลืมออกเสียง s ท้ายคำว่า sets และ exports"
         },
         {
-          "sentence": "The military commander was targeted.",
-          "thai": "ผู้บัญชาการทางทหารตกเป็นเป้าหมายการโจมตี",
-          "pronounceTip": "เน้นเสียงที่คำว่า tar-get ให้ชัดเจน"
+          "sentence": "He chose not to sign the bill.",
+          "thai": "เขาเลือกที่จะไม่ลงนามในร่างกฎหมายนี้",
+          "pronounceTip": "คำว่า sign ออกเสียงควบกล้ำ ซ-อาย-น ไม่ออกเสียงตัว g"
         },
         {
-          "sentence": "This is a significant attack.",
-          "thai": "นี่คือการโจมตีครั้งสำคัญ",
-          "pronounceTip": "ออกเสียง t ท้ายคำว่า attack และ significant ให้สั้นกระชับ"
+          "sentence": "It could hurt relations between both nations.",
+          "thai": "มันอาจส่งผลเสียต่อความสัมพันธ์ระหว่างสองประเทศ",
+          "pronounceTip": "เน้นเสียงคำว่า hurt และ nations ให้ชัดเจน"
         }
       ],
-      "imageUrl": "https://api.openverse.org/v1/images/88c1130d-68f7-4470-b2ce-5ed808bb8e35/thumb/",
-      "imageCredit": "Photo: Fraser Mummery (BY)"
+      "imageUrl": "https://api.openverse.org/v1/images/12f707f8-f656-4461-9b66-09c79224f907/thumb/",
+      "imageCredit": "Photo: dhammza (BY-NC-ND)"
     },
     {
-      "id": "daily-2026-12-27-2",
+      "id": "daily-2026-12-28-2",
       "category": "daily",
       "categoryLabel": "ข่าวรายวัน",
       "isDaily": true,
       "source": "BBC Tech",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
-      "publishedDate": "2026-12-27",
-      "addedDate": "2026-12-27",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+      "publishedDate": "2026-12-28",
+      "addedDate": "2026-12-28",
       "level": "B1",
-      "topic": "AI Threatens Voice Actors",
-      "topicTh": "AI คุกคามนักพากย์เสียง",
-      "root": "ARTIFICIAL INTELLIGENCE",
+      "topic": "AI in Indian Courts",
+      "topicTh": "การใช้ AI ช่วยศาลอินเดีย",
+      "root": "COURT",
       "icon": "📰",
-      "imageQuery": "microphone audio studio",
-      "rootMeaning": "ปัญญาประดิษฐ์",
-      "newsSummary": "German voice actors are worried about new contracts. They fear that artificial intelligence will replace their jobs.",
-      "newsSummaryTh": "นักพากย์เสียงชาวเยอรมันกำลังกังวลเรื่องสัญญาฉบับใหม่ พวกเขากลัวว่าปัญญาประดิษฐ์จะเข้ามาแทนที่งานของพวกเขา",
-      "rootTip": "คำว่า Voice actor หมายถึงนักพากย์เสียง ซึ่งเป็นอาชีพที่กำลังเผชิญกับการเปลี่ยนแปลงจากเทคโนโลยี AI",
+      "imageQuery": "indian court justice building",
+      "rootMeaning": "ศาลหรือกระบวนการยุติธรรม",
+      "newsSummary": "India has over fifty million pending cases in courts. New AI tools like Adalat AI want to help speed up justice.",
+      "newsSummaryTh": "ประเทศอินเดียมีคดีคั่งค้างในศาลมากกว่า 50 ล้านคดี เครื่องมือ AI ใหม่ๆ เช่น Adalat AI หวังว่าจะช่วยเร่งกระบวนการยุติธรรมให้เร็วขึ้น",
+      "rootTip": "คำว่า Court หมายถึงศาล และ Pending หมายถึงที่ยังค้างอยู่หรือยังไม่เสร็จสิ้น",
       "family": [
         {
-          "word": "Actor",
+          "word": "court",
           "pos": "n.",
-          "ipa": "/ˈæktər/",
-          "thaiRead": "แอค-*เทอร์*",
-          "meaning": "นักแสดง, นักพากย์",
-          "example": "Many voice actors are worried about losing their jobs.",
-          "exampleTh": "นักพากย์เสียงหลายคนกังวลเกี่ยวกับการสูญเสียงานของพวกเขา",
-          "tip": "ลงท้ายด้วยเสียง -tor ออกเสียงคล้าย เธอร์ เบาๆ"
+          "ipa": "/kɔːt/",
+          "thaiRead": "คอร์ท",
+          "meaning": "ศาล, สนาม",
+          "example": "The lawyer walked into the court to present his new case.",
+          "exampleTh": "ทนายความเดินเข้าไปในศาลเพื่อเสนอคดีใหม่ของเขา",
+          "tip": "ออกเสียงเสียง 'ออ' ยาวๆ และตัว t ท้ายเสียงเบาๆ"
         },
         {
-          "word": "Contract",
+          "word": "pending",
+          "pos": "adj.",
+          "ipa": "/ˈpɛndɪŋ/",
+          "thaiRead": "เพ็น-*ดิ้ง*",
+          "meaning": "ที่คั่งค้างอยู่, ที่รอการตัดสิน",
+          "example": "There are many pending cases waiting for the judge today.",
+          "exampleTh": "มีคดีที่คั่งค้างอยู่จำนวนมากกำลังรอผู้พิพากษาในวันนี้",
+          "tip": "เน้นเสียงหนักที่พยางค์แรก (เพ็น)"
+        },
+        {
+          "word": "justice",
           "pos": "n.",
-          "ipa": "/ˈkɒntrækt/",
-          "thaiRead": "คอน-*แทร็คท์*",
-          "meaning": "สัญญาจ้าง",
-          "example": "The actors refused to sign the unfair contract.",
-          "exampleTh": "เหล่านักแสดงปฏิเสธที่จะเซ็นสัญญาที่ไม่เป็นธรรม",
-          "tip": "เน้นเสียงหนักที่พยางค์แรก คอน-"
+          "ipa": "/ˈdʒʌstɪs/",
+          "thaiRead": "จัส-*ติส*",
+          "meaning": "ความยุติธรรม",
+          "example": "People in India want to get quicker justice for everyone.",
+          "exampleTh": "ผู้คนในอินเดียต้องการได้รับความยุติธรรมที่รวดเร็วขึ้นสำหรับทุกคน",
+          "tip": "ระวังออกเสียง s สุดท้ายให้ชัดเจนเหมือนเสียง 'ซ'"
         },
         {
-          "word": "Replace",
+          "word": "help",
           "pos": "v.",
-          "ipa": "/rɪˈpleɪs/",
-          "thaiRead": "ริ-*เพลส*",
-          "meaning": "แทนที่",
-          "example": "New technology might replace human workers in the future.",
-          "exampleTh": "เทคโนโลยีใหม่อาจเข้ามาแทนที่คนงานมนุษย์ในอนาคต",
-          "tip": "ระวังออกเสียง s ปลายคำให้ชัดเจน"
-        },
-        {
-          "word": "Object",
-          "pos": "v.",
-          "ipa": "/əbˈdʒekt/",
-          "thaiRead": "อับ-*เจ็คท์*",
-          "meaning": "คัดค้าน",
-          "example": "Workers object to the new rules made by the company.",
-          "exampleTh": "พนักงานคัดค้านกฎระเบียบใหม่ที่สร้างโดยบริษัท",
-          "tip": "คำนี้ถ้าเป็นคำนามแปลว่าวัตถุ (ออกเสียง *อับ*-เจ็คท์)"
+          "ipa": "/hɛlp/",
+          "thaiRead": "เฮ็ลพ์",
+          "meaning": "ช่วยเหลือ",
+          "example": "Can new technology help reduce the number of waiting cases?",
+          "exampleTh": "เทคโนโลยีใหม่สามารถช่วยลดจำนวนคดีที่รออยู่ได้หรือไม่",
+          "tip": "ออกเสียงควบกล้ำ lp ท้ายคำให้ครบถ้วน"
         }
       ],
       "listenTasks": [
         {
-          "sentence": "German voice actors signed a new contract.",
-          "blankWord": "contract",
-          "thai": "นักพากย์เสียงชาวเยอรมันเซ็นสัญญาฉบับใหม่",
+          "sentence": "Indian courts have more than fifty million pending cases.",
+          "blankWord": "pending",
+          "thai": "ศาลอินเดียมีคดีที่คั่งค้างมากกว่าห้าสิบล้านคดี",
           "options": [
-            "contract",
-            "product",
-            "contact",
-            "project"
+            "staying",
+            "pending",
+            "holding",
+            "waiting"
           ]
         },
         {
-          "sentence": "AI technology might replace human actors.",
-          "blankWord": "replace",
-          "thai": "เทคโนโลยี AI อาจเข้ามาแทนที่นักแสดงมนุษย์",
+          "sentence": "Can artificial intelligence help deliver quicker justice in India?",
+          "blankWord": "justice",
+          "thai": "ปัญญาประดิษฐ์สามารถช่วยส่งมอบความยุติธรรมที่เร็วขึ้นในอินเดียได้หรือไม่",
           "options": [
-            "replace",
-            "report",
-            "repair",
-            "release"
+            "system",
+            "court",
+            "lawyer",
+            "justice"
           ]
         },
         {
-          "sentence": "Many workers object to this unfair deal.",
-          "blankWord": "object",
-          "thai": "คนงานจำนวนมากคัดค้านข้อตกลงที่ไม่เป็นธรรมนี้",
+          "sentence": "The new technology can help solve the delay problem.",
+          "blankWord": "technology",
+          "thai": "เทคโนโลยีใหม่สามารถช่วยแก้ปัญหาความล่าช้าได้",
           "options": [
-            "subject",
-            "object",
-            "project",
-            "protect"
+            "system",
+            "computer",
+            "technology",
+            "machine"
           ]
         }
       ],
       "speakTasks": [
         {
-          "sentence": "Voice actors fear losing jobs to AI.",
-          "thai": "นักพากย์เสียงกลัวการสูญเสียงานให้กับ AI",
-          "pronounceTip": "เน้นเสียงหนักที่คำว่า *fear* และ *jobs*"
+          "sentence": "AI can help courts in India.",
+          "thai": "AI สามารถช่วยเหลือศาลต่างๆ ในอินเดียได้",
+          "pronounceTip": "เชื่อมเสียงคำว่า help กับ courts เข้าด้วยกันเล็กน้อยเพื่อความไหลลื่น"
         },
         {
-          "sentence": "They objected to the new contract.",
-          "thai": "พวกเขาคัดค้านสัญญาฉบับใหม่นี้",
-          "pronounceTip": "ออกเสียง -ed ท้ายคำว่า objected ให้ชัดเจน"
+          "sentence": "Millions of cases are pending.",
+          "thai": "คดีหลายล้านคดียังคงคั่งค้างอยู่",
+          "pronounceTip": "เน้นเสียงหนักที่คำว่า pending และออกเสียง s ที่ cases ให้ชัดเจน"
         },
         {
-          "sentence": "Technology changes the entertainment industry.",
-          "thai": "เทคโนโลยีเปลี่ยนวงการบันเทิง",
-          "pronounceTip": "เชื่อมเสียงคำว่า changes กับ the เข้าด้วยกัน"
+          "sentence": "People want quicker justice.",
+          "thai": "ผู้คนต้องการความยุติธรรมที่รวดเร็วขึ้น",
+          "pronounceTip": "ออกเสียง -er ใน quicker ให้ชัดและสั้น"
         }
       ],
-      "imageUrl": "https://api.openverse.org/v1/images/67c552ac-8279-491c-97c3-aa61a1ffa1a8/thumb/",
-      "imageCredit": "Photo: www.ilmicrofono.it (BY)"
+      "imageUrl": "https://api.openverse.org/v1/images/569b3130-a071-40ca-aab9-643140664980/thumb/",
+      "imageCredit": "Photo: ER's Eyes - Our planet is beautiful. (BY-NC-SA)"
     },
     {
-      "id": "daily-2026-12-27-3",
+      "id": "daily-2026-12-28-3",
       "category": "daily",
       "categoryLabel": "ข่าวรายวัน",
       "isDaily": true,
       "source": "NPR News",
-      "sourceUrl": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
-      "publishedDate": "2026-12-27",
-      "addedDate": "2026-12-27",
+      "sourceUrl": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+      "publishedDate": "2026-12-28",
+      "addedDate": "2026-12-28",
       "level": "B1",
-      "topic": "Winter Storm Disrupts Travel",
-      "topicTh": "พายุฤดูหนาวกระทบการเดินทาง",
-      "root": "STORM",
+      "topic": "U.S. and Cuba Tensions",
+      "topicTh": "ความตึงเครียดระหว่างสหรัฐฯ และคิวบา",
+      "root": "MILITARY",
       "icon": "📰",
-      "imageQuery": "winter snow storm travel highway",
-      "rootMeaning": "พายุ",
-      "newsSummary": "A powerful winter storm is coming to disrupt travel after Christmas. Millions of people are trying to head back home.",
-      "newsSummaryTh": "พายุฤดูหนาวลูกใหญ่กำลังจะเข้ามาขัดขวางการเดินทางหลังวันคริสต์มาส ผู้คนนับล้านกำลังพยายามเดินทางกลับบ้าน",
-      "rootTip": "คำว่า Storm มักใช้บ่อยในข่าวพายุฝนฟ้าคะนองหรือพายุหิมะ",
+      "imageQuery": "military exercises ocean flags",
+      "rootMeaning": "กองทัพหรือทางการทหาร",
+      "newsSummary": "The U.S. military is holding exercises near Cuba. Leaders in Cuba say they will not surrender despite heavy energy restrictions.",
+      "newsSummaryTh": "กองทัพสหรัฐฯ กำลังซ้อมรบใกล้คิวบา ผู้นำคิวบากล่าวว่าจะไม่ยอมจำนนแม้จะเผชิญข้อจำกัดด้านพลังงานอย่างหนัก",
+      "rootTip": "คำว่า Military เกี่ยวข้องกับกองทัพและการซ้อมรบในข่าวนี้ มักใช้บ่อยในข่าวต่างประเทศ",
       "family": [
         {
-          "word": "storm",
+          "word": "military",
           "pos": "n.",
-          "ipa": "/stɔːrm/",
-          "thaiRead": "สตอร์ม",
-          "meaning": "พายุ",
-          "example": "A big winter storm is coming to our city tomorrow.",
-          "exampleTh": "พายุฤดูหนาวลูกใหญ่กำลังจะมาถึงเมืองของเราพรุ่งนี้",
-          "tip": "ออกเสียงตัว t และ r ควบกันให้ชัดเจน"
+          "ipa": "/ˈmɪl.ɪ.ter.i/",
+          "thaiRead": "*มิล*-ลิ-เทอ-รี่",
+          "meaning": "กองทัพ",
+          "example": "The military is conducting exercises near the island.",
+          "exampleTh": "กองทัพกำลังดำเนินการซ้อมรบอยู่ใกล้เกาะนี้",
+          "tip": "เน้นเสียงหนักที่พยางค์แรก มิล"
         },
         {
-          "word": "disrupt",
+          "word": "surrender",
           "pos": "v.",
-          "ipa": "/dɪsˈrʌpt/",
-          "thaiRead": "ดิส-*รัพ*ทึ",
-          "meaning": "ขัดขวาง, ทำให้หยุดชะงัก",
-          "example": "Heavy snow can disrupt public transportation and flights easily.",
-          "exampleTh": "หิมะตกหนักสามารถขัดขวางระบบขนส่งสาธารณะและเที่ยวบินได้อย่างง่ายดาย",
-          "tip": "เน้นเสียงหนักที่พยางค์หลัง รัปทึ"
+          "ipa": "/səˈren.dɚ/",
+          "thaiRead": "ซะ-*เร็น*-เดอร์ด",
+          "meaning": "ยอมจำนน ยอมแพ้",
+          "example": "The country insists it will never surrender to others.",
+          "exampleTh": "ประเทศนี้ยืนกรานว่าจะไม่มีวันยอมจำนนต่อผู้อื่น",
+          "tip": "ออกเสียง เร็น ให้ชัดเจนและลากเสียงตัว d ท้ายคำเบาๆ"
         },
         {
-          "word": "travel",
-          "pos": "n./v.",
-          "ipa": "/ˈtrævəl/",
-          "thaiRead": "ทรี-เวิล",
-          "meaning": "การเดินทาง, เดินทาง",
-          "example": "Holiday travel is always very busy and crowded.",
-          "exampleTh": "การเดินทางช่วงวันหยุดมักจะวุ่นวายและผู้คนหนาแน่นเสมอ",
-          "tip": "สะกดด้วย e สองตัวแต่ไม่ออกเสียงยาวเกินไป"
+          "word": "sanctions",
+          "pos": "n.",
+          "ipa": "/ˈsæŋk.ʃənz/",
+          "thaiRead": "*แซ้งค*-เชินส์",
+          "meaning": "มาตรการคว่ำบาตร",
+          "example": "Increased economic sanctions made life more difficult.",
+          "exampleTh": "มาตรการคว่ำบาตรทางเศรษฐกิจที่เพิ่มขึ้นทำให้ชีวิตยากลำบากขึ้น",
+          "tip": "ระวังเสียง 'ง' (ng) ควบกับ 'ค' ก่อนออกเสียง ชันส์"
         },
         {
-          "word": "arrive",
-          "pos": "v.",
-          "ipa": "/əˈraɪv/",
-          "thaiRead": "อะ-*ไร*ฟ์",
-          "meaning": "มาถึง",
-          "example": "The winter storm will arrive late tonight.",
-          "exampleTh": "พายุฤดูหนาวจะมาถึงช่วงดึกคืนนี้",
-          "tip": "ลงท้ายด้วยเสียง v กัดริมฝีปากล่างเล็กน้อย"
+          "word": "energy",
+          "pos": "n.",
+          "ipa": "/ˈen.ɚ.dʒi/",
+          "thaiRead": "*เอ็น*-เนอร์-จี้",
+          "meaning": "พลังงาน",
+          "example": "Severe energy restrictions limit oil imports.",
+          "exampleTh": "ข้อจำกัดด้านพลังงานที่รุนแรงจำกัดการนำเข้าน้ำมัน",
+          "tip": "คำนี้พบบ่อยในข่าวเรื่องน้ำมันและไฟฟ้า"
         }
       ],
       "listenTasks": [
         {
-          "sentence": "A powerful winter storm is coming to disrupt travel.",
-          "blankWord": "storm",
-          "thai": "พายุฤดูหนาวที่รุนแรงกำลังจะมาขัดขวางการเดินทาง",
+          "sentence": "The military is conducting exercises near the island.",
+          "blankWord": "military",
+          "thai": "กองทัพกำลังทำการฝึกซ้อมอยู่ใกล้เกาะ",
           "options": [
-            "arrive",
-            "storm",
-            "travel",
-            "disrupt"
+            "energy",
+            "surrender",
+            "sanctions",
+            "military"
           ]
         },
         {
-          "sentence": "Heavy snow will disrupt flights and holiday travel plans.",
-          "blankWord": "disrupt",
-          "thai": "หิมะตกหนักจะขัดขวางเที่ยวบินและแผนการเดินทางช่วงวันหยุด",
+          "sentence": "The country insists it will never surrender.",
+          "blankWord": "surrender",
+          "thai": "ประเทศนี้ยืนกรานว่าจะไม่มีวันยอมจำนน",
           "options": [
-            "storm",
-            "travel",
-            "arrive",
-            "disrupt"
+            "energy",
+            "military",
+            "surrender",
+            "sanctions"
           ]
         },
         {
-          "sentence": "Millions of people are trying to travel back home.",
-          "blankWord": "travel",
-          "thai": "ผู้คนนับล้านกำลังพยายามเดินทางกลับบ้าน",
+          "sentence": "Severe energy restrictions limit oil imports.",
+          "blankWord": "energy",
+          "thai": "ข้อจำกัดด้านพลังงานที่รุนแรงจำกัดการนำเข้าน้ำมัน",
           "options": [
-            "travel",
-            "arrive",
-            "disrupt",
-            "storm"
+            "energy",
+            "surrender",
+            "military",
+            "sanctions"
           ]
         }
       ],
       "speakTasks": [
         {
-          "sentence": "The big winter storm will disrupt travel today.",
-          "thai": "พายุฤดูหนาวลูกใหญ่จะขัดขวางการเดินทางในวันนี้",
-          "pronounceTip": "เน้นเสียงคำว่า storm และ disrupt ให้หนักแน่นชัดเจน"
+          "sentence": "The U.S. military is holding exercises near Cuba.",
+          "thai": "กองทัพสหรัฐฯ กำลังจัดการซ้อมรบใกล้คิวบา",
+          "pronounceTip": "เน้นเสียงคำว่า military และ exercises ให้ชัดเจน"
         },
         {
-          "sentence": "Many families want to travel back home safely.",
-          "thai": "หลายครอบครัวต้องการเดินทางกลับบ้านอย่างปลอดภัย",
-          "pronounceTip": "เชื่อมเสียงคำว่า travel กับ back เข้าด้วยกันเล็กน้อย"
+          "sentence": "Cuba says it will not surrender.",
+          "thai": "คิวบากล่าวว่าจะไม่ยอมจำนน",
+          "pronounceTip": "ออกเสียงคำว่า surrender ให้หนักที่พยางค์กลาง"
         },
         {
-          "sentence": "The heavy snow will arrive late tonight.",
-          "thai": "หิมะที่ตกหนักจะมาถึงในช่วงดึกของคืนนี้",
-          "pronounceTip": "ออกเสียง v ท้ายคำ arrive ให้ชัดเจน"
+          "sentence": "Sanctions create severe energy restrictions.",
+          "thai": "มาตรการคว่ำบาตรสร้างข้อจำกัดด้านพลังงานอย่างรุนแรง",
+          "pronounceTip": "เชื่อมเสียงตัว s ท้ายคำ sanctions กับคำว่า create"
         }
       ],
-      "imageUrl": "https://api.openverse.org/v1/images/e3449c24-8a78-451e-9fe1-21a77e756ede/thumb/",
-      "imageCredit": "Photo: NASA Goddard Photo and Video (BY)"
+      "imageUrl": "https://api.openverse.org/v1/images/a1081000-53bb-4afa-9e26-3eca7cec17a9/thumb/",
+      "imageCredit": "Photo: UNC - CFC - USFK (BY)"
     }
   ]
 }

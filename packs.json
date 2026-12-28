@@ -1,8 +1,236 @@
 {
-  "updatedAt": "2026-12-27",
-  "updatedAtIso": "2026-12-27T09:14:34+07:00",
-  "totalCount": 15,
+  "updatedAt": "2026-12-28",
+  "updatedAtIso": "2026-12-28T09:39:10+07:00",
+  "totalCount": 17,
   "lessons": [
+    {
+      "id": "life-2026-12-28-1",
+      "category": "life",
+      "categoryLabel": "ชีวิตประจำวัน & งาน",
+      "isDaily": false,
+      "source": "Real-Life & Work",
+      "addedDate": "2026-12-28",
+      "level": "A2-B1",
+      "topic": "Breaking the Ice Easily",
+      "topicTh": "ชวนคุยทักทายแขกต่างชาติหรือเพื่อนร่วมงานแบบเป็นกันเอง",
+      "root": "HOW ARE YOU SETTLING IN",
+      "icon": "💬",
+      "imageQuery": "office coffee machine friendly coworkers chatting",
+      "rootMeaning": "ปรับตัวเข้ากับที่นี่เป็นยังไงบ้าง",
+      "newsSummary": "A: How are you settling in so far? \nB: Pretty good! Everyone has been so welcoming here.\nA: Glad to hear that! Let me know if you need any recommendations.",
+      "newsSummaryTh": "เอ: ตอนนี้ปรับตัวเข้ากับที่นี่เป็นยังไงบ้าง บี: ค่อนข้างดีเลย ทุกคนต้อนรับอบอุ่นมาก เอ: ดีใจที่ได้ยินแบบนั้นนะ มีอะไรให้แนะนำบอกได้เลยนะ (ใช้ทักทายเพื่อนร่วมงานหรือแขกใหม่ๆ)",
+      "rootTip": "คำว่า 'settling in' ใช้ถามไถ่คนที่เพิ่งย้ายมาใหม่หรือเพิ่งเริ่มงาน เป็นการเปิดบทสนทนาที่ดูใส่ใจและเป็นมิตรมากๆ",
+      "family": [
+        {
+          "word": "settling in",
+          "pos": "phrase",
+          "ipa": "/ˈsɛt.əl.ɪŋ ɪn/",
+          "thaiRead": "เซ็ท-*ทลิ่ง*-อิน",
+          "meaning": "การปรับตัวเข้ากับที่อยู่หรือสภาพแวดล้อมใหม่",
+          "example": "How are you settling in to your new apartment?",
+          "exampleTh": "คุณปรับตัวเข้ากับอพาร์ตเมนต์ใหม่เป็นยังไงบ้าง",
+          "tip": "เชื่อมเสียง g กับ in เป็น เซ็ททลิ่ง-กิ่น"
+        },
+        {
+          "word": "how's it going",
+          "pos": "phrase",
+          "ipa": "/haʊz ɪt ˈɡoʊ.ɪŋ/",
+          "thaiRead": "ฮาวสึ-อิท-*โกว*-อิ้ง",
+          "meaning": "เป็นยังไงบ้าง (ทักทายสบายๆ)",
+          "example": "Hey, how's it going? Working hard today?",
+          "exampleTh": "เฮ้ เป็นไงบ้าง วันนี้ทำงานกันหนักเลยเหรอ",
+          "tip": "ใช้แทนคำว่า How are you ได้ในบริบทที่เป็นกันเอง"
+        },
+        {
+          "word": "first time here",
+          "pos": "phrase",
+          "ipa": "/fɜːst taɪm hɪər/",
+          "thaiRead": "เฟิสท์-*ไทม์*-เฮียร์",
+          "meaning": "มาที่นี่ครั้งแรกใช่ไหม",
+          "example": "Is this your first time here in Bangkok?",
+          "exampleTh": "นี่มาเที่ยวกรุงเทพฯ เป็นครั้งแรกหรือเปล่า",
+          "tip": "น้ำเสียงตอนท้ายควรสูงขึ้นเล็กน้อยเพื่อแสดงความสนใจ"
+        },
+        {
+          "word": "keep you posted",
+          "pos": "phrase",
+          "ipa": "/kiːp juː ˈpoʊ.stɪd/",
+          "thaiRead": "คีพ-ยู-*โพส*-ทิด",
+          "meaning": "จะคอยอัปเดตข้อมูลหรือแจ้งความคืบหน้าให้รู้เรื่อยๆ",
+          "example": "I'll check the schedule and keep you posted.",
+          "exampleTh": "เดี๋ยวฉันเช็คตารางแล้วจะคอยอัปเดตให้คุณรู้เรื่อยๆ นะ",
+          "tip": "นิยมใช้บ่อยมากทั้งในที่ทำงานและชีวิตประจำวัน"
+        }
+      ],
+      "listenTasks": [
+        {
+          "sentence": "How are you settling in to the new office?",
+          "blankWord": "settling in",
+          "thai": "คุณปรับตัวเข้ากับออฟฟิศใหม่เป็นยังไงบ้าง",
+          "options": [
+            "looking up",
+            "settling in",
+            "moving on",
+            "checking out"
+          ]
+        },
+        {
+          "sentence": "Is this your first time visiting our city?",
+          "blankWord": "first time",
+          "thai": "นี่เป็นการมาเยี่ยมเมืองของเราครั้งแรกใช่ไหม",
+          "options": [
+            "good time",
+            "last time",
+            "long time",
+            "first time"
+          ]
+        },
+        {
+          "sentence": "I will check the details and keep you posted.",
+          "blankWord": "keep you posted",
+          "thai": "เดี๋ยวฉันเช็ครายละเอียดแล้วจะคอยอัปเดตให้คุณรู้นะ",
+          "options": [
+            "leave you alone",
+            "help you out",
+            "show you around",
+            "keep you posted"
+          ]
+        }
+      ],
+      "speakTasks": [
+        {
+          "sentence": "How are you settling in so far?",
+          "thai": "ตอนนี้ปรับตัวเข้ากับที่นี่เป็นยังไงบ้าง",
+          "pronounceTip": "ออกเสียงเชื่อมคำว่า settling in ให้กลืนกัน ไม่เน้นเสียงคำว่า so"
+        },
+        {
+          "sentence": "Let me know if you need anything.",
+          "thai": "บอกได้เลยนะถ้าคุณต้องการอะไร",
+          "pronounceTip": "เน้นเสียงที่คำว่า need เพื่อแสดงความยินดีช่วยเหลืออย่างจริงใจ"
+        },
+        {
+          "sentence": "It is really nice to meet you.",
+          "thai": "ยินดีที่ได้รู้จักจริงๆ ครับ/ค่ะ",
+          "pronounceTip": "ออกเสียง nice และ meet ให้ชัดเจนด้วยการกักลมที่ตัว T เล็กน้อย"
+        }
+      ],
+      "imageUrl": "https://api.openverse.org/v1/images/c0d26201-17ae-44e6-a8b7-f9dc80d2503a/thumb/",
+      "imageCredit": "Photo: sphoto33 (BY)"
+    },
+    {
+      "id": "media-2026-12-28-1",
+      "category": "media",
+      "categoryLabel": "หนัง & เพลง",
+      "isDaily": false,
+      "source": "Movies & Songs",
+      "addedDate": "2026-12-28",
+      "level": "A2-B1",
+      "topic": "Dancing in the Neon Lights",
+      "topicTh": "จังหวะเพลงป๊อปกับการเริ่มต้นใหม่",
+      "root": "BRIGHT NEW DAWN",
+      "icon": "🎶",
+      "imageQuery": "neon lights city night street",
+      "rootMeaning": "รุ่งอรุณใหม่ที่สดใส",
+      "newsSummary": "In upbeat synth-pop songs, singers often talk about leaving the past behind as the city lights fade into a bright new dawn. It is the ultimate vibe for starting over after a heartbreak or late-night adventure.",
+      "newsSummaryTh": "ในเพลงซินธี่ป๊อปสนุกๆ นักร้องมักพูดถึงการทิ้งอดีตไว้ข้างหลังเมื่อแสงไฟในเมืองเลือนหายไปสู่รุ่งอรุณใหม่ เป็นฟีลลิ่งที่ดีมากๆ สำหรับการเริ่มต้นใหม่หลังอกหักหรือผ่านคืนอันยาวนาน",
+      "rootTip": "ใช้คำว่า Dawn เมื่อต้องการสื่อถึงการเริ่มต้นบทใหม่ของชีวิต คล้ายกับคำว่า New beginning ในเพลงแนวอินดี้ป๊อป",
+      "family": [
+        {
+          "word": "fade away",
+          "pos": "v.",
+          "ipa": "/feɪd əˈweɪ/",
+          "thaiRead": "เฟด-อะ-*เวย์*",
+          "meaning": "ค่อยๆ จางหายไป",
+          "example": "Bad memories tend to fade away when you focus on today.",
+          "exampleTh": "ความทรงจำแย่ๆ มักจะค่อยๆ จางหายไปเมื่อเธอโฟกัสกับวันนี้",
+          "tip": "ระวังการออกเสียงเสียง -d ใน fade ให้ชัดเจนก่อนต่อด้วย away"
+        },
+        {
+          "word": "chasing stars",
+          "pos": "phrase",
+          "ipa": "/ˈtʃeɪ.sɪŋ stɑːrz/",
+          "thaiRead": "*เช-ซิ่ง* สตาร์ซ",
+          "meaning": "ไล่ตามความฝันหรือเป้าหมายที่สูง",
+          "example": "We spent all night chasing stars and making big plans.",
+          "exampleTh": "พวกเราใช้เวลาทั้งคืนไล่ตามความฝันและวางแผนใหญ่ออกมา",
+          "tip": "ใช้บ่อยในเพลงป๊อปแนววัยรุ่นเพื่อสื่อถึงความมุ่งมั่น"
+        },
+        {
+          "word": "write a new story",
+          "pos": "phrase",
+          "ipa": "/raɪt ə nuː ˈstɔː.ri/",
+          "thaiRead": "ไรท-อะ-*นู*-สทอ-รี่",
+          "meaning": "เขียนเรื่องราวบทใหม่ (เริ่มต้นใหม่)",
+          "example": "Tomorrow is a chance to write a new story together.",
+          "exampleTh": "วันพรุ่งนี้คือโอกาสที่จะได้เขียนเรื่องราวบทใหม่ด้วยกัน",
+          "tip": "เสียง w ใน write ไม่ออกเสียง เริ่มต้นที่เสียง r ทันที"
+        },
+        {
+          "word": "electric feel",
+          "pos": "adj.",
+          "ipa": "/ɪˈlek.trɪk fiːl/",
+          "thaiRead": "อิ-*เล็ค*-ทริค ฟีล",
+          "meaning": "ความรู้สึกตื่นเต้นเร้าใจเหมือนกระแสไฟฟ้า",
+          "example": "The atmosphere at the concert had an electric feel to it.",
+          "exampleTh": "บรรยากาศในคอนเสิร์ตมีความตื่นเต้นเร้าใจสุดๆ",
+          "tip": "นิยมใช้พูดถึงบรรยากาศงานปาร์ตี้หรือเพลงจังหวะสนุกๆ"
+        }
+      ],
+      "listenTasks": [
+        {
+          "sentence": "Bad memories tend to fade away when you focus on today.",
+          "blankWord": "fade away",
+          "thai": "ความทรงจำแย่ๆ มักจะค่อยๆ จางหายไปเมื่อเธอโฟกัสกับวันนี้",
+          "options": [
+            "give away",
+            "take away",
+            "fade away",
+            "run away"
+          ]
+        },
+        {
+          "sentence": "We spent all night chasing stars and making big plans.",
+          "blankWord": "chasing stars",
+          "thai": "พวกเราใช้เวลาทั้งคืนไล่ตามความฝันและวางแผนใหญ่ออกมา",
+          "options": [
+            "chasing stars",
+            "finding cars",
+            "playing guitars",
+            "losing hearts"
+          ]
+        },
+        {
+          "sentence": "Tomorrow is a chance to write a new story together.",
+          "blankWord": "write a new story",
+          "thai": "วันพรุ่งนี้คือโอกาสที่จะได้เขียนเรื่องราวบทใหม่ด้วยกัน",
+          "options": [
+            "make a loud noise",
+            "write a new story",
+            "sing a sad song",
+            "read a old book"
+          ]
+        }
+      ],
+      "speakTasks": [
+        {
+          "sentence": "Let's leave the past behind and start fresh.",
+          "thai": "มาทิ้งอดีตไว้ข้างหลังแล้วเริ่มต้นใหม่กันเถอะ",
+          "pronounceTip": "เชื่อมเสียง leave กับ the เป็น *ลีฟ-ดะ* และเน้นเสียงที่คำว่า fresh"
+        },
+        {
+          "sentence": "Every sunset brings a bright new dawn.",
+          "thai": "ทุกๆ พระอาทิตย์ตกดินนำมาซึ่งรุ่งอรุณใหม่ที่สดใส",
+          "pronounceTip": "ออกเสียง b ใน brings ให้ชัด และรวบเสียง bright new เข้าด้วยกัน"
+        },
+        {
+          "sentence": "Turn up the music and feel the night.",
+          "thai": "เปิดเพลงให้ดังขึ้นแล้วสัมผัสกับค่ำคืนนี้เลย",
+          "pronounceTip": "ออกเสียงเชื่อม Turn กับ up เป็น *เทอร์-นัป*"
+        }
+      ],
+      "imageUrl": "https://api.openverse.org/v1/images/03d9caa3-35a4-4569-ab59-7844f71bcbfa/thumb/",
+      "imageCredit": "Photo: laszlo-photo (BY)"
+    },
     {
       "id": "life-2026-12-27-1",
       "category": "life",

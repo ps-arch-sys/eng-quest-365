@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-27",
-  "updatedAtIso": "2026-12-27T09:14:34+07:00",
-  "totalCount": 8,
+  "updatedAt": "2026-12-28",
+  "updatedAtIso": "2026-12-28T09:39:10+07:00",
+  "totalCount": 9,
   "lessons": [
     {
       "id": "fd-2026-12-21-1",
@@ -568,6 +568,77 @@
           "structureHint": "Let's + [verb] + [___]",
           "firstLetterHint": "L___ s____ f____ t_______.",
           "tip": "คำว่า start fresh ให้รวบเสียงตัว t กับ f เข้าด้วยกัน"
+        }
+      ]
+    },
+    {
+      "id": "fd-2026-12-28-1",
+      "step": 13,
+      "level": "A2",
+      "icon": "⚡",
+      "addedDate": "2026-12-28",
+      "title": "SHOULD / HAVE TO / MUST",
+      "titleTh": "แนะนำและบอกสิ่งที่จำเป็นต้องทำในชีวิตจริง",
+      "formula": "I should... (ควรทำ) / I have to... (จำใจต้องทำ) / I must... (ต้องทำแน่ๆ)",
+      "wrongEx": "I must to go now.",
+      "rightEx": "I have to go now.",
+      "ruleTip": "จำไว้ว่า must และ should ตามด้วยกิริยาช่อง 1 ตรงๆ ไม่ต้องเติม to ส่วน have to ใช้กับเรื่องที่เราเลี่ยงไม่ได้",
+      "blindTasks": [
+        {
+          "sentence": "You should drink more water every day.",
+          "thai": "คุณควรดื่มน้ำให้มากขึ้นทุกวัน",
+          "options": [
+            "คุณควรดื่มน้ำให้มากขึ้นทุกวัน",
+            "คุณดื่มน้ำทุกวันหรือเปล่า",
+            "คุณอยากดื่มน้ำไหม",
+            "คุณต้องดื่มน้ำให้มากที่สุด"
+          ],
+          "note": "เสียง 'should drink' จะรวบเข้าหากันเป็น 'ชูด-ดริ้งค์' ฟังเร็วๆ จะได้ยินเสียงควบสั้นๆ"
+        },
+        {
+          "sentence": "I have to finish this report today.",
+          "thai": "ฉันต้องจัดการรายงานนี้ให้เสร็จวันนี้",
+          "options": [
+            "ฉันต้องจัดการรายงานนี้ให้เสร็จวันนี้",
+            "ฉันกำลังทำรายงานนี้อยู่",
+            "ฉันอยากทำรายงานนี้ให้เสร็จ",
+            "ฉันควรจะเขียนรายงานนี้"
+          ],
+          "note": "คนมักออกเสียง 'have to' เป็น 'ฮัฟ-ทู' แต่ฝรั่งมักพูดเชื่อมเสียงเป็น 'ฮัฟทะ' รีบพูดผ่านไปเร็วๆ"
+        },
+        {
+          "sentence": "We must be careful on the road.",
+          "thai": "พวกเราต้องระมัดระวังบนท้องถนน",
+          "options": [
+            "พวกเราควรขับรถช้าลง",
+            "พวกเราอยากไปเที่ยวถนนเส้นนั้น",
+            "พวกเราต้องระมัดระวังบนท้องถนน",
+            "พวกเราเคยเดินทางไปที่นั่น"
+          ],
+          "note": "คำว่า 'must be' จะพูดเชื่อมติดกันเป็น 'มัส-บี' ไม่มีหยุดพักตรงกลางคำ"
+        }
+      ],
+      "recallTasks": [
+        {
+          "thai": "คุณควรพักผ่อนได้แล้วนะ",
+          "sentence": "You should take a rest now.",
+          "structureHint": "[You should] + [take a rest now]",
+          "firstLetterHint": "Y___ s_____ t____ a r____.",
+          "tip": "ออกเสียง 'should' ให้สั้นและเบา ไม่ต้องเน้นตัว l"
+        },
+        {
+          "thai": "ฉันต้องไปทำงานตอนนี้",
+          "sentence": "I have to go to work now.",
+          "structureHint": "[I have to] + [go to work now]",
+          "firstLetterHint": "I h___ t__ g_ t_ w___.",
+          "tip": "รวบเสียง 'have to' เป็น 'ฮัฟทะ' แล้วต่อด้วย 'โกะทูเวิร์ค'"
+        },
+        {
+          "thai": "เราต้องลองร้านนี้ให้ได้",
+          "sentence": "We must try this restaurant.",
+          "structureHint": "[We must] + [try this restaurant]",
+          "firstLetterHint": "W_ m___ t___ t___ r_________.",
+          "tip": "เน้นเสียงหนักที่คำว่า must เพื่อแสดงความมั่นใจ"
         }
       ]
     }
