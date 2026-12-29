@@ -1,8 +1,236 @@
 {
-  "updatedAt": "2026-12-28",
-  "updatedAtIso": "2026-12-28T09:39:10+07:00",
-  "totalCount": 17,
+  "updatedAt": "2026-12-29",
+  "updatedAtIso": "2026-12-29T11:33:16+07:00",
+  "totalCount": 19,
   "lessons": [
+    {
+      "id": "life-2026-12-29-1",
+      "category": "life",
+      "categoryLabel": "ชีวิตประจำวัน & งาน",
+      "isDaily": false,
+      "source": "Real-Life & Work",
+      "addedDate": "2026-12-29",
+      "level": "A2-B1",
+      "topic": "Ordering Food And Special Requests",
+      "topicTh": "สั่งอาหาร เครื่องดื่ม และแจ้งความต้องการพิเศษที่ร้าน",
+      "root": "I'D LIKE TO ORDER",
+      "icon": "🍔",
+      "imageQuery": "menu cafe restaurant table",
+      "rootMeaning": "ฉันต้องการสั่ง...",
+      "newsSummary": "Customer: Hi, I'd like to order an iced latte and a chicken sandwich. Can I get that with no onions, please? Barista: Sure thing! Anything else?",
+      "newsSummaryTh": "ลูกค้า: สวัสดีค่ะ ฉันขอสั่งลาטהเย็นกับแซนด์วิชไก่ ขอแบบไม่ใส่หัวหอมได้ไหมคะ พนักงาน: ได้เลยครับ มีอะไรเพิ่มอีกไหมครับ (สถานการณ์สั่งอาหารและบอกความต้องการพิเศษในคาเฟ่)",
+      "rootTip": "การใช้ I'd like to... สสุภาพและเป็นธรรมชาติกว่า I want... มาก คนไทยมักติดใช้ I want ซึ่งฟังดูห้วนเกินไปในร้านอาหาร",
+      "family": [
+        {
+          "word": "I'd like to order",
+          "pos": "phrase",
+          "ipa": "/aɪd laɪk tuː ˈɔːrdər/",
+          "thaiRead": "ไอด์-ไลค-ทู-*อ๊อ-เดอร์*",
+          "meaning": "ฉันต้องการสั่ง (อาหาร/เครื่องดื่ม)",
+          "example": "Hi, I'd like to order a large iced coffee.",
+          "exampleTh": "สวัสดีค่ะ ฉันขอสั่งกาแฟเย็นแก้วใหญ่หนึ่งแก้วค่ะ",
+          "tip": "รวบเสียง I'd like เป็น ไอด์-ไลค แล้วเชื่อมเสียงทู เป็น ไอด-ไลค-ทู"
+        },
+        {
+          "word": "Could I get that",
+          "pos": "phrase",
+          "ipa": "/kʊd aɪ ɡet ðæt/",
+          "thaiRead": "คูด-ไอ-*เก็ท*-แด็ท",
+          "meaning": "ขอแบบ... (ใช้ขอปรับเปลี่ยนเมนู)",
+          "example": "Could I get that with oat milk instead?",
+          "exampleTh": "เปลี่ยนเป็นใช้นมโอ๊ตแทนได้ไหมครับ",
+          "tip": "เชื่อมเสียง Could I เป็น คูด-ดาย จะฟังดูเป็นธรรมชาติมาก"
+        },
+        {
+          "word": "No ice, please",
+          "pos": "phrase",
+          "ipa": "/noʊ aɪs pliːz/",
+          "thaiRead": "โน-*ไอส์*-พรีส",
+          "meaning": "ไม่ใส่น้ำแข็งค่ะ/ครับ",
+          "example": "I'd like an iced Thai tea, no ice, please.",
+          "exampleTh": "ขอชาไทยเย็น ไม่ใส่น้ำแข็งค่ะ",
+          "tip": "ระวังการออกเสียงไอส์ให้มีเสียง s ตอนท้ายชัดเจน"
+        },
+        {
+          "word": "On the side",
+          "pos": "phrase",
+          "ipa": "/ɑːn ðə saɪd/",
+          "thaiRead": "ออน-เดอะ-*ไซด์*",
+          "meaning": "แยกใส่ถ้วยต่างหาก (เช่น น้ำสลัด ซอส)",
+          "example": "Can I have the dressing on the side?",
+          "exampleTh": "ขอแยกน้ำสลัดใส่ถ้วยต่างหากได้ไหมครับ",
+          "tip": "ใช้บ่อยมากเวลาสั่งอาหารฝรั่งเพื่อคุมรสชาติด้วยตัวเอง"
+        }
+      ],
+      "listenTasks": [
+        {
+          "sentence": "Hi, I'd like to order an iced latte with oat milk.",
+          "blankWord": "I'd like to order",
+          "thai": "สวัสดีค่ะ ฉันต้องการสั่งลาเต้เย็นใส่นมโอ๊ตค่ะ",
+          "options": [
+            "Please give me",
+            "I want to buy",
+            "I'd like to order",
+            "Can I take"
+          ]
+        },
+        {
+          "sentence": "Could I get that with no ice, please?",
+          "blankWord": "no ice, please",
+          "thai": "ขอแบบไม่ใส่น้ำแข็งได้ไหมคะ",
+          "options": [
+            "more sugar",
+            "extra sweet",
+            "no ice, please",
+            "hot water"
+          ]
+        },
+        {
+          "sentence": "Can I have the sauce on the side, please?",
+          "blankWord": "on the side",
+          "thai": "ขอแยกซอสใส่ถ้วยต่างหากได้ไหมครับ",
+          "options": [
+            "on the side",
+            "on the top",
+            "with extra cheese",
+            "in the middle"
+          ]
+        }
+      ],
+      "speakTasks": [
+        {
+          "sentence": "I'd like to order a chicken burger, please.",
+          "thai": "ฉันขอสั่งแฮมเบอร์เกอร์ไก่หนึ่งชิ้นค่ะ",
+          "pronounceTip": "เน้นเสียงที่คำว่า order และออกเสียง s ที่ please ให้เบาแต่วัดระดับได้"
+        },
+        {
+          "sentence": "Could I get that with less sugar?",
+          "thai": "ขอหวานน้อยได้ไหมครับ",
+          "pronounceTip": "ออกเสียงเชื่อม Could I เป็น คูด-ดาย และเน้นเสียงที่ less"
+        },
+        {
+          "sentence": "Can I have the dressing on the side?",
+          "thai": "ขอแยกน้ำสลัดต่างหากได้ไหมคะ",
+          "pronounceTip": "พูดให้เป็นจังหวะเดียวโดยเน้นเสียงหนักที่คำว่า side ท้ายประโยค"
+        }
+      ],
+      "imageUrl": "https://api.openverse.org/v1/images/6c547c54-bdeb-4bf8-9271-98ae295cef06/thumb/",
+      "imageCredit": "Photo: tcees (BY)"
+    },
+    {
+      "id": "media-2026-12-29-1",
+      "category": "media",
+      "categoryLabel": "หนัง & เพลง",
+      "isDaily": false,
+      "source": "Movies & Songs",
+      "addedDate": "2026-12-29",
+      "level": "A2-B1",
+      "topic": "Dancing Through The Good Old Days",
+      "topicTh": "ย้อนวันวานกับเพลงอินดี้ซึ้งๆ",
+      "root": "TAKE ME BACK",
+      "icon": "🎵",
+      "imageQuery": "retro cassette vinyl record sunset",
+      "rootMeaning": "พาฉันย้อนกลับไปหน่อย",
+      "newsSummary": "In many acoustic indie pop songs about sweet memories, singers often reflect on past summers and wish to TAKE ME BACK to simpler times. It gives a nostalgic movie vibe when you miss your old friends or a past chapter of your life.",
+      "newsSummaryTh": "ในเพลงอินดี้ป๊อปแนวคิดถึงความหลัง ศิลปินมักจะนึกถึงช่วงเวลาดีๆ ในอดีตแล้วร้องขอให้พาฉันย้อนเวลากลับไป ฟีลนี้ให้ความรู้สึกเหมือนฉากในหนังเวลาเราคิดถึงเพื่อนเก่าหรือเรื่องราวความทรงจำดีๆ",
+      "rootTip": "ใช้พูดเมื่อเพลงโปรดดังขึ้นแล้วทำให้เราคิดถึงอดีต หรือเวลาเจอเรื่องบังเอิญที่ทำให้คิดถึงความหลัง",
+      "family": [
+        {
+          "word": "fade away",
+          "pos": "phrase",
+          "ipa": "/feɪd əˈweɪ/",
+          "thaiRead": "เฟด-อะ-*เวย์*",
+          "meaning": "ค่อยๆ จางหายไป",
+          "example": "Memories of that summer will never fade away easily.",
+          "exampleTh": "ความทรงจำของฤดูร้อนนั้นไม่มีวันจางหายไปง่ายๆ",
+          "tip": "เสียงเชื่อมระหว่าง fade และ away ออกเสียงเป็นเฟดดะเวย์"
+        },
+        {
+          "word": "golden days",
+          "pos": "phrase",
+          "ipa": "/ˈɡoʊldən deɪz/",
+          "thaiRead": "*โก๊ل*-เดิ่น-เดส์",
+          "meaning": "ช่วงเวลาทองหรือวันวานอันแสนสุข",
+          "example": "We always talk about our golden days in high school.",
+          "exampleTh": "พวกเรามักจะพูดถึงช่วงเวลาทองตอนมัธยมปลายอยู่เสมอ",
+          "tip": "golden เน้นเสียงพยางค์แรกให้ชัดเจน"
+        },
+        {
+          "word": "brand new chapter",
+          "pos": "phrase",
+          "ipa": "/brænd nuː ˈtʃæptər/",
+          "thaiRead": "แบรนด์-นิว-*แช็บ*-เทอร์",
+          "meaning": "บทใหม่ของชีวิต หรือการเริ่มต้นใหม่",
+          "example": "Moving to a new city is a brand new chapter.",
+          "exampleTh": "การย้ายไปเมืองใหม่คือบทบาทใหม่ของชีวิต",
+          "tip": "brand new เป็นคำฮิตในเพลงเวลาเริ่มต้นทำอะไรใหม่ๆ"
+        },
+        {
+          "word": "echoes",
+          "pos": "n.",
+          "ipa": "/ˈɛkoʊz/",
+          "thaiRead": "*เอ๊ะ*-โกวส์",
+          "meaning": "เสียงสะท้อน หรือเรื่องราวในอดีตที่ยังก้องอยู่",
+          "example": "I can still hear the echoes of our old songs.",
+          "exampleTh": "ฉันยังคงได้ยินเสียงสะท้อนจากเพลงเก่าๆ ของเรา",
+          "tip": "ระวังออกเสียง ch เป็นเสียง k นะคะ (เอ๊ะ-โกวส์)"
+        }
+      ],
+      "listenTasks": [
+        {
+          "sentence": "Sometimes I just want you to take me back to those sweet memories.",
+          "blankWord": "take me back",
+          "thai": "บางครั้งฉันก็แค่อยากให้เธอพาฉันย้อนกลับไปหาความทรงจำหวานๆ เหล่านั้น",
+          "options": [
+            "leave me alone",
+            "bring me down",
+            "take me back",
+            "find me out"
+          ]
+        },
+        {
+          "sentence": "Those golden days will never fade away from my heart.",
+          "blankWord": "fade away",
+          "thai": "วันวานอันแสนสุขเหล่านั้นจะไม่มีวันจางหายไปจากใจฉัน",
+          "options": [
+            "run fast",
+            "look back",
+            "fade away",
+            "wake up"
+          ]
+        },
+        {
+          "sentence": "Let us turn the page and start a brand new chapter today.",
+          "blankWord": "brand new chapter",
+          "thai": "มาพลิกหน้ากระดาษแล้วเริ่มต้นบทใหม่ของชีวิตกันเถอะ",
+          "options": [
+            "brand new chapter",
+            "old school movie",
+            "long journey home",
+            "sad breakup song"
+          ]
+        }
+      ],
+      "speakTasks": [
+        {
+          "sentence": "Those golden days will always live in my heart.",
+          "thai": "วันวานอันแสนสุขเหล่านั้นจะอยู่ในใจฉันเสมอ",
+          "pronounceTip": "เน้นเสียงที่คำว่า golden และ heart ออกเสียง t เบาๆ ที่ปลายคำ"
+        },
+        {
+          "sentence": "Take me back to the night we met.",
+          "thai": "พาฉันย้อนกลับไปในคืนวันที่เราพบกันหน่อย",
+          "pronounceTip": "เชื่อมเสียง take กับ me เป็นเทค-มี และเน้นเสียงสูงที่ night"
+        },
+        {
+          "sentence": "We are ready for a brand new chapter now.",
+          "thai": "พวกเราพร้อมสำหรับบทใหม่ของชีวิตแล้วตอนนี้",
+          "pronounceTip": "ออกเสียง brand และ new ให้ชัดเจนโดยไม่มีเสียงเอออาคั่นกลาง"
+        }
+      ],
+      "imageUrl": "https://api.openverse.org/v1/images/d6ff0709-34c5-424e-afa2-69daa0bd1c23/thumb/",
+      "imageCredit": "Photo: joergermeister (BY)"
+    },
     {
       "id": "life-2026-12-28-1",
       "category": "life",

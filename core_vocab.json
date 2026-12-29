@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-28",
-  "updatedAtIso": "2026-12-28T09:39:10+07:00",
-  "totalSets": 9,
-  "totalWords": 45,
+  "updatedAt": "2026-12-29",
+  "updatedAtIso": "2026-12-29T11:33:16+07:00",
+  "totalSets": 10,
+  "totalWords": 50,
   "sets": [
     {
       "id": "vc-2026-12-21-1",
@@ -676,6 +676,81 @@
           "exampleTh": "แบตเตอรี่มือถือฉันใกล้จะหมดแล้ว",
           "blankSent": "My phone ____ is almost dead.",
           "tip": "เรียกสั้นๆ ว่าแบต แต่รูปเต็มคือแบตเตอรี่"
+        }
+      ]
+    },
+    {
+      "id": "vc-2026-12-29-1",
+      "level": "A2",
+      "icon": "🏥",
+      "addedDate": "2026-12-29",
+      "title": "Health & Wellness",
+      "titleTh": "ศัพท์สุขภาพ อาการป่วย และการออกกำลังกาย",
+      "words": [
+        {
+          "word": "fever",
+          "pos": "n.",
+          "ipa": "/ˈfiː.vər/",
+          "thaiRead": "*ฟี* - เว่อร์",
+          "meaning": "ไข้, ตัวร้อน",
+          "chunk": "have a high fever",
+          "chunkTh": "มีไข้สูง",
+          "example": "She stayed in bed because she had a fever.",
+          "exampleTh": "เธอนอนพักบนเตียงเพราะเธอมีไข้",
+          "blankSent": "She stayed in bed because she had a ____.",
+          "tip": "เน้นเสียงพยางค์แรก ฟี แล้วออกเสียง เว่อร์ เบาๆ"
+        },
+        {
+          "word": "doctor",
+          "pos": "n.",
+          "ipa": "/ˈdɒk.tər/",
+          "thaiRead": "*ด๊อก* - เท่อร์",
+          "meaning": "หมอ, แพทย์",
+          "chunk": "see a doctor",
+          "chunkTh": "ไปพบหมอ",
+          "example": "You should see a doctor if you feel sick.",
+          "exampleTh": "คุณควรไปพบหมอถ้าคุณรู้สึกไม่สบาย",
+          "blankSent": "You should see a ____ if you feel sick.",
+          "tip": "วลี see a doctor ใช้พูดเมื่อต้องการบอกว่าไปหาหมอ"
+        },
+        {
+          "word": "hurt",
+          "pos": "v.",
+          "ipa": "/hɜːt/",
+          "thaiRead": "เฮิร์ท",
+          "meaning": "เจ็บ, ปวด",
+          "chunk": "hurt your leg",
+          "chunkTh": "เจ็บขา",
+          "example": "My knees hurt after running for an hour.",
+          "exampleTh": "เข่าของฉันเจ็บหลังจากวิ่งเป็นเวลาหนึ่งชั่วโมง",
+          "blankSent": "My knees ____ after running for an hour.",
+          "tip": "อย่าลืมออกเสียงตัว t (ท) สั้นๆ ท้ายคำ"
+        },
+        {
+          "word": "exercise",
+          "pos": "v.",
+          "ipa": "/ˈek.sə.saɪz/",
+          "thaiRead": "*เอ๊ก* - เซอร์ - ไซส์",
+          "meaning": "ออกกำลังกาย",
+          "chunk": "do daily exercise",
+          "chunkTh": "ออกกำลังกายประจำวัน",
+          "example": "I try to exercise at the gym every morning.",
+          "exampleTh": "ฉันพยายามออกกำลังกายที่ยิมทุกเช้า",
+          "blankSent": "I try to ____ at the gym every morning.",
+          "tip": "พยางค์ท้ายออกเสียง ไซส์ (สั่นในคอ) ไม่ใช่ ไซ เฉยๆ"
+        },
+        {
+          "word": "healthy",
+          "pos": "adj.",
+          "ipa": "/ˈhel.θi/",
+          "thaiRead": "*เฮ้ล* - ที",
+          "meaning": "สุขภาพดี, แข็งแรง",
+          "chunk": "eat healthy food",
+          "chunkTh": "กินอาหารดีต่อสุขภาพ",
+          "example": "Drinking water helps you stay fit and healthy.",
+          "exampleTh": "การดื่มน้ำช่วยให้คุณหุ่นดีและมีสุขภาพดี",
+          "blankSent": "Drinking water helps you stay fit and ____.",
+          "tip": "เสียง th ให้แลบลิ้นออกมาแตะฟันหน้าเล็กน้อยแล้วพ่นลม"
         }
       ]
     }

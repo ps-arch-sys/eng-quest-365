@@ -1,355 +1,355 @@
 {
-  "updatedAt": "2026-12-28",
-  "updatedAtIso": "2026-12-28T09:39:10+07:00",
+  "updatedAt": "2026-12-29",
+  "updatedAtIso": "2026-12-29T11:33:16+07:00",
   "generator": "rss-gemini",
   "lessons": [
     {
-      "id": "daily-2026-12-28-1",
+      "id": "daily-2026-12-29-1",
       "category": "daily",
       "categoryLabel": "ข่าวรายวัน",
       "isDaily": true,
       "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "publishedDate": "2026-12-28",
-      "addedDate": "2026-12-28",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+      "publishedDate": "2026-12-29",
+      "addedDate": "2026-12-29",
       "level": "B1",
-      "topic": "AI Chip Export Limits",
-      "topicTh": "การจำกัดการส่งออกชิป AI",
-      "root": "EXPORT",
+      "topic": "India and Bangladesh Relations",
+      "topicTh": "ความสัมพันธ์ระหว่างอินเดียและบังกลาเทศ",
+      "root": "GAMBLE",
       "icon": "📰",
-      "imageQuery": "computer microchip technology",
-      "rootMeaning": "การส่งออกสินค้า",
-      "newsSummary": "Donald Trump said he will not sign a new bill limiting AI chip exports. He warned that it could damage relations with China. Still, he will allow the bill to pass without his signature.",
-      "newsSummaryTh": "โดนัลด์ ทรัมป์ ระบุว่าจะไม่ลงนามในร่างกฎหมายจำกัดการส่งออกชิป AI โดยเตือนว่าอาจกระทบความสัมพันธ์กับจีน แต่จะยอมให้กฎหมายผ่านได้โดยไม่ลงนาม",
-      "rootTip": "จำง่ายๆ export มีคำว่า ex- ที่แปลว่าออก จึงหมายถึงการส่งสินค้าออกนอกประเทศ",
+      "imageQuery": "diplomats meeting flags",
+      "rootMeaning": "การเสี่ยงหรือการเดิมพัน",
+      "newsSummary": "Former leader Sheikh Hasina could not return to Bangladesh as planned. BBC reports that this situation tests India's political strategy. It also causes tension in the diplomatic ties between the two countries.",
+      "newsSummaryTh": "อดีตผู้นำ เชก ฮาซีนา ไม่สามารถเดินทางกลับบังกลาเทศได้ตามแผน บีบีซีรายงานว่าสถานการณ์นี้ทดสอบกลยุทธ์ทางการเมืองของอินเดีย และทำให้ความสัมพันธ์ทางการทูตระหว่างสองประเทศเกิดความตึงเครียด",
+      "rootTip": "คำว่า gamble แปลว่าการเล่นพนันหรือการเดิมพัน แต่ในข่าวการเมืองมักหมายถึงการตัดสินใจที่มีความเสี่ยงสูง",
       "family": [
         {
-          "word": "export",
+          "word": "gamble",
           "pos": "n.",
-          "ipa": "/ˈek.spɔːt/",
-          "thaiRead": "*เอ็กซ์*-สปอร์ต",
-          "meaning": "การส่งออกสินค้า",
-          "example": "The company plans to increase the export of coffee next year.",
-          "exampleTh": "บริษัทวางแผนที่จะเพิ่มการส่งออกกาแฟในปีหน้า",
-          "tip": "ถ้าเป็นคำนามเน้นเสียงพยางค์แรก ถ้าเป็นกริยาเน้นพยางค์หลัง"
+          "ipa": "/ˈɡæm.bəl/",
+          "thaiRead": "*แกม*-เบิล",
+          "meaning": "การตัดสินใจที่เสี่ยง, การเดิมพัน",
+          "example": "Starting a new business is always a big gamble.",
+          "exampleTh": "การเริ่มต้นทำธุรกิจใหม่เป็นการเสี่ยงครั้งใหญ่เสมอ",
+          "tip": "ออกเสียงเน้นหนักพยางค์แรก และออกเสียง 'เบิล' เบาๆ สั้นๆ"
         },
         {
-          "word": "damage",
+          "word": "strain",
           "pos": "v.",
-          "ipa": "/ˈdæm.ɪdʒ/",
-          "thaiRead": "*แด๊ม*-หมิดจ์",
-          "meaning": "สร้างความเสียหาย, ทำลาย",
-          "example": "Bad weather can easily damage the fresh crops in the field.",
-          "exampleTh": "สภาพอากาศเลวร้ายสามารถสร้างความเสียหายให้กับพืชผลสดในทุ่งได้ง่าย",
-          "tip": "ลงท้ายด้วยเสียง ge ให้ออกเสียงเป็นเสียง จ-เบาๆ ที่ท้ายคำ"
+          "ipa": "/streɪn/",
+          "thaiRead": "*สเตรน*",
+          "meaning": "ทำให้ตึงเครียด, สร้างแรงกดดัน",
+          "example": "Money problems can strain friendship between good friends.",
+          "exampleTh": "ปัญหาเรื่องเงินอาจทำให้มิตรภาพระหว่างเพื่อนสนิทตึงเครียดได้",
+          "tip": "ควบกล้ำเสียง str- ติดกันโดยไม่ออกเสียง สระ-เต-รน"
         },
         {
-          "word": "limit",
-          "pos": "n.",
-          "ipa": "/ˈlɪm.ɪt/",
-          "thaiRead": "*ลิ้ม*-หมิท",
-          "meaning": "ข้อจำกัด, ขีดจำกัด",
-          "example": "There is a strict speed limit on this busy road.",
-          "exampleTh": "มีการจำกัดความเร็วอย่างเข้มงวดบนถนนที่พลุกพล่านสายนี้",
-          "tip": "ออกเสียงสั้นทั้งสองพยางค์ ไม่ลากเสียงยาว"
+          "word": "failed",
+          "pos": "adj.",
+          "ipa": "/feɪld/",
+          "thaiRead": "*เฟลด*",
+          "meaning": "ที่ล้มเหลว, ไม่ประสบความสำเร็จ",
+          "example": "He tried again after a failed attempt yesterday.",
+          "exampleTh": "เขาพยายามใหม่อีกครั้งหลังจากความพยายามที่ไม่สำเร็จเมื่อวานนี้",
+          "tip": "ลงท้ายด้วยเสียง /d/ สั้นๆ ในลำคอ ไม่ต้องอ่านแยกเป็นสองพยางค์"
         },
         {
-          "word": "signature",
+          "word": "ties",
           "pos": "n.",
-          "ipa": "/ˈsɪɡ.nə.tʃər/",
-          "thaiRead": "*ซิก*-เนอะ-เฉอะ",
-          "meaning": "ลายเซ็น, ลายมือชื่อ",
-          "example": "Please put your official signature at the bottom of the page.",
-          "exampleTh": "กรุณาลงลายมือชื่ออย่างเป็นทางการของคุณที่ด้านล่างของหน้านี้",
-          "tip": "ระวังไม่อ่าน ไซน์ ให้อ่านเป็นเสียง สั้น ซิก-เนอะ-เฉอะ"
+          "ipa": "/taɪz/",
+          "thaiRead": "*ไทส์*",
+          "meaning": "ความสัมพันธ์, สายสัมพันธ์",
+          "example": "The two countries want to keep close trade ties.",
+          "exampleTh": "ทั้งสองประเทศต้องการรักษาความสัมพันธ์ทางการค้าที่ใกล้ชิดไว้",
+          "tip": "ในบริบทข่าวต่างประเทศ ties มักหมายถึงความสัมพันธ์ทางการทูต"
         }
       ],
       "listenTasks": [
         {
-          "sentence": "The government announced strict rules on technology export this week.",
-          "blankWord": "export",
-          "thai": "รัฐบาลได้ประกาศกฎระเบียบที่เข้มงวดเกี่ยวกับการส่งออกเทคโนโลยีในสัปดาห์นี้",
+          "sentence": "Taking this big gamble might not be a wise choice.",
+          "blankWord": "gamble",
+          "thai": "การตัดสินใจที่เสี่ยงครั้งนี้อาจไม่ใช่ทางเลือกที่ฉลาด",
           "options": [
-            "export",
-            "damage",
-            "limit",
-            "signature"
+            "failed",
+            "strain",
+            "gamble",
+            "ties"
           ]
         },
         {
-          "sentence": "Strong storms can damage electrical power lines in the city.",
-          "blankWord": "damage",
-          "thai": "พายุที่รุนแรงสามารถสร้างความเสียหายให้กับสายไฟฟ้าในเมืองได้",
+          "sentence": "Arguments about money will strain their good relationship.",
+          "blankWord": "strain",
+          "thai": "การทะเลาะกันเรื่องเงินจะทำให้ความสัมพันธ์อันดีของพวกเขาตึงเครียด",
           "options": [
-            "signature",
-            "export",
-            "damage",
-            "limit"
+            "failed",
+            "ties",
+            "strain",
+            "gamble"
           ]
         },
         {
-          "sentence": "The manager asked for my signature on the contract today.",
-          "blankWord": "signature",
-          "thai": "ผู้จัดการขอลายเซ็นของฉันในสัญญาในวันนี้",
+          "sentence": "The two neighbors hope to improve friendly diplomatic ties.",
+          "blankWord": "ties",
+          "thai": "เพื่อนบ้านทั้งสองหวังที่จะพัฒนาความสัมพันธ์ทางการทูตที่เป็นมิตร",
           "options": [
-            "damage",
-            "signature",
-            "export",
-            "limit"
+            "ties",
+            "gamble",
+            "strain",
+            "failed"
           ]
         }
       ],
       "speakTasks": [
         {
-          "sentence": "The new bill sets limits on exports.",
-          "thai": "ร่างกฎหมายใหม่กำหนดข้อจำกัดเกี่ยวกับการส่งออก",
-          "pronounceTip": "อย่าลืมออกเสียง s ท้ายคำว่า sets และ exports"
+          "sentence": "Political decisions can be a big gamble.",
+          "thai": "การตัดสินใจทางการเมืองอาจเป็นการเสี่ยงครั้งใหญ่",
+          "pronounceTip": "เน้นเสียงหนักที่พยางค์แรกของคำว่า 'gamble' ให้ชัด"
         },
         {
-          "sentence": "He chose not to sign the bill.",
-          "thai": "เขาเลือกที่จะไม่ลงนามในร่างกฎหมายนี้",
-          "pronounceTip": "คำว่า sign ออกเสียงควบกล้ำ ซ-อาย-น ไม่ออกเสียงตัว g"
+          "sentence": "Bad news can strain close relationships.",
+          "thai": "ข่าวร้ายสามารถทำให้ความสัมพันธ์ที่ใกล้ชิดตึงเครียดได้",
+          "pronounceTip": "ลากเสียงสระ /eɪ/ ในคำว่า 'strain' ให้ชัดเจน"
         },
         {
-          "sentence": "It could hurt relations between both nations.",
-          "thai": "มันอาจส่งผลเสียต่อความสัมพันธ์ระหว่างสองประเทศ",
-          "pronounceTip": "เน้นเสียงคำว่า hurt และ nations ให้ชัดเจน"
+          "sentence": "Both countries want to protect strong ties.",
+          "thai": "ทั้งสองประเทศต้องการปกป้องความสัมพันธ์ที่เข้มแข็ง",
+          "pronounceTip": "อย่าลืมออกเสียงท้าย /z/ สั่นในลำคอเบาๆ ที่คำว่า 'ties'"
         }
       ],
-      "imageUrl": "https://api.openverse.org/v1/images/12f707f8-f656-4461-9b66-09c79224f907/thumb/",
-      "imageCredit": "Photo: dhammza (BY-NC-ND)"
+      "imageUrl": "https://api.openverse.org/v1/images/64ae6cb7-b266-4676-aaf7-c0254745d661/thumb/",
+      "imageCredit": "Photo: alisdare1 (BY-SA)"
     },
     {
-      "id": "daily-2026-12-28-2",
+      "id": "daily-2026-12-29-2",
       "category": "daily",
       "categoryLabel": "ข่าวรายวัน",
       "isDaily": true,
       "source": "BBC Tech",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
-      "publishedDate": "2026-12-28",
-      "addedDate": "2026-12-28",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+      "publishedDate": "2026-12-29",
+      "addedDate": "2026-12-29",
       "level": "B1",
-      "topic": "AI in Indian Courts",
-      "topicTh": "การใช้ AI ช่วยศาลอินเดีย",
-      "root": "COURT",
+      "topic": "Future Tech Gadgets 2027",
+      "topicTh": "อุปกรณ์ไอเดียใหม่ในปี 2027",
+      "root": "GADGET",
       "icon": "📰",
-      "imageQuery": "indian court justice building",
-      "rootMeaning": "ศาลหรือกระบวนการยุติธรรม",
-      "newsSummary": "India has over fifty million pending cases in courts. New AI tools like Adalat AI want to help speed up justice.",
-      "newsSummaryTh": "ประเทศอินเดียมีคดีคั่งค้างในศาลมากกว่า 50 ล้านคดี เครื่องมือ AI ใหม่ๆ เช่น Adalat AI หวังว่าจะช่วยเร่งกระบวนการยุติธรรมให้เร็วขึ้น",
-      "rootTip": "คำว่า Court หมายถึงศาล และ Pending หมายถึงที่ยังค้างอยู่หรือยังไม่เสร็จสิ้น",
+      "imageQuery": "modern tech gadgets vr glasses tv",
+      "rootMeaning": "อุปกรณ์อิเล็กทรอนิกส์ขนาดเล็ก",
+      "newsSummary": "A new report shows exciting tech gadgets to watch out for next year. These include VR glasses, new Xbox consoles, and huge TVs.",
+      "newsSummaryTh": "รายงานใหม่แสดงอุปกรณ์ไอเดียสุดล้ำที่น่าจับตามองในปีหน้า ซึ่งรวมถึงแว่น VR, เครื่อง Xbox ใหม่ และทีวีจอใหญ่ยักษ์",
+      "rootTip": "คำว่า Gadget หมายถึงอุปกรณ์แกดเจ็ตไฮเทคเล็กๆ ที่ช่วยอำนวยความสะดวก",
       "family": [
         {
-          "word": "court",
+          "word": "gadget",
           "pos": "n.",
-          "ipa": "/kɔːt/",
-          "thaiRead": "คอร์ท",
-          "meaning": "ศาล, สนาม",
-          "example": "The lawyer walked into the court to present his new case.",
-          "exampleTh": "ทนายความเดินเข้าไปในศาลเพื่อเสนอคดีใหม่ของเขา",
-          "tip": "ออกเสียงเสียง 'ออ' ยาวๆ และตัว t ท้ายเสียงเบาๆ"
+          "ipa": "/ˈɡædʒɪt/",
+          "thaiRead": "*แก๊ด*-จิท",
+          "meaning": "อุปกรณ์อิเล็กทรอนิกส์",
+          "example": "I want to buy a new smart gadget for my room.",
+          "exampleTh": "ฉันต้องการซื้ออุปกรณ์อัจฉริยะชิ้นใหม่สำหรับห้องของฉัน",
+          "tip": "เน้นเสียงหนักที่พยางค์แรก *แก๊ด*-จิท"
         },
         {
-          "word": "pending",
-          "pos": "adj.",
-          "ipa": "/ˈpɛndɪŋ/",
-          "thaiRead": "เพ็น-*ดิ้ง*",
-          "meaning": "ที่คั่งค้างอยู่, ที่รอการตัดสิน",
-          "example": "There are many pending cases waiting for the judge today.",
-          "exampleTh": "มีคดีที่คั่งค้างอยู่จำนวนมากกำลังรอผู้พิพากษาในวันนี้",
-          "tip": "เน้นเสียงหนักที่พยางค์แรก (เพ็น)"
-        },
-        {
-          "word": "justice",
-          "pos": "n.",
-          "ipa": "/ˈdʒʌstɪs/",
-          "thaiRead": "จัส-*ติส*",
-          "meaning": "ความยุติธรรม",
-          "example": "People in India want to get quicker justice for everyone.",
-          "exampleTh": "ผู้คนในอินเดียต้องการได้รับความยุติธรรมที่รวดเร็วขึ้นสำหรับทุกคน",
-          "tip": "ระวังออกเสียง s สุดท้ายให้ชัดเจนเหมือนเสียง 'ซ'"
-        },
-        {
-          "word": "help",
+          "word": "launch",
           "pos": "v.",
-          "ipa": "/hɛlp/",
-          "thaiRead": "เฮ็ลพ์",
-          "meaning": "ช่วยเหลือ",
-          "example": "Can new technology help reduce the number of waiting cases?",
-          "exampleTh": "เทคโนโลยีใหม่สามารถช่วยลดจำนวนคดีที่รออยู่ได้หรือไม่",
-          "tip": "ออกเสียงควบกล้ำ lp ท้ายคำให้ครบถ้วน"
+          "ipa": "/lɔːntʃ/",
+          "thaiRead": "ลอนช์",
+          "meaning": "เปิดตัวสินค้า",
+          "example": "The company will launch a new phone next month.",
+          "exampleTh": "บริษัทจะเปิดตัวโทรศัพท์มือถือรุ่นใหม่ในเดือนหน้า",
+          "tip": "ออกเสียงตัวชะลอท้ายช์เบาๆ"
+        },
+        {
+          "word": "screen",
+          "pos": "n.",
+          "ipa": "/skriːn/",
+          "thaiRead": "สกรีน",
+          "meaning": "หน้าจอ",
+          "example": "This TV has a very big screen for watching movies.",
+          "exampleTh": "ทีวีเครื่องนี้มีหน้าจอที่ใหญ่มากสำหรับดูหนัง",
+          "tip": "ออกเสียง st- หรือ scr- ให้ควบกล้ำชัดเจน"
+        },
+        {
+          "word": "future",
+          "pos": "n.",
+          "ipa": "/ˈfjuːtʃər/",
+          "thaiRead": "*ฟิว*-เชอร์",
+          "meaning": "อนาคต",
+          "example": "We can see amazing technology in the future.",
+          "exampleTh": "พวกเราสามารถเห็นเทคโนโลยีที่น่าทึ่งได้ในอนาคต",
+          "tip": "เน้นเสียงหนักที่พยางค์แรก *ฟิว*-เชอร์"
         }
       ],
       "listenTasks": [
         {
-          "sentence": "Indian courts have more than fifty million pending cases.",
-          "blankWord": "pending",
-          "thai": "ศาลอินเดียมีคดีที่คั่งค้างมากกว่าห้าสิบล้านคดี",
+          "sentence": "Everyone is excited about the new gadget launch next year.",
+          "blankWord": "gadget",
+          "thai": "ทุกคนตื่นเต้นกับการเปิดตัวแกดเจ็ตใหม่ในปีหน้า",
           "options": [
-            "staying",
-            "pending",
-            "holding",
-            "waiting"
+            "launch",
+            "gadget",
+            "screen",
+            "future"
           ]
         },
         {
-          "sentence": "Can artificial intelligence help deliver quicker justice in India?",
-          "blankWord": "justice",
-          "thai": "ปัญญาประดิษฐ์สามารถช่วยส่งมอบความยุติธรรมที่เร็วขึ้นในอินเดียได้หรือไม่",
+          "sentence": "The big company will launch a new phone tomorrow.",
+          "blankWord": "launch",
+          "thai": "บริษัทใหญ่จะเปิดตัวโทรศัพท์มือถือเครื่องใหม่ในวันพรุ่งนี้",
           "options": [
-            "system",
-            "court",
-            "lawyer",
-            "justice"
+            "future",
+            "screen",
+            "gadget",
+            "launch"
           ]
         },
         {
-          "sentence": "The new technology can help solve the delay problem.",
-          "blankWord": "technology",
-          "thai": "เทคโนโลยีใหม่สามารถช่วยแก้ปัญหาความล่าช้าได้",
+          "sentence": "You need to clean your phone screen every day.",
+          "blankWord": "screen",
+          "thai": "คุณต้องทำความสะอาดหน้าจอโทรศัพท์ทุกวัน",
           "options": [
-            "system",
-            "computer",
-            "technology",
-            "machine"
+            "future",
+            "gadget",
+            "launch",
+            "screen"
           ]
         }
       ],
       "speakTasks": [
         {
-          "sentence": "AI can help courts in India.",
-          "thai": "AI สามารถช่วยเหลือศาลต่างๆ ในอินเดียได้",
-          "pronounceTip": "เชื่อมเสียงคำว่า help กับ courts เข้าด้วยกันเล็กน้อยเพื่อความไหลลื่น"
+          "sentence": "These new gadgets are amazing.",
+          "thai": "อุปกรณ์แกดเจ็ตใหม่เหล่านี้ยอดเยี่ยมมาก",
+          "pronounceTip": "เชื่อมเสียงตัว s จาก new ไปที่ gadgets"
         },
         {
-          "sentence": "Millions of cases are pending.",
-          "thai": "คดีหลายล้านคดียังคงคั่งค้างอยู่",
-          "pronounceTip": "เน้นเสียงหนักที่คำว่า pending และออกเสียง s ที่ cases ให้ชัดเจน"
+          "sentence": "They will launch the product soon.",
+          "thai": "พวกเขาจะเปิดตัวสินค้าเร็วๆ นี้",
+          "pronounceTip": "ออกเสียง -ch ท้ายคำ launch ให้ชัดเจน"
         },
         {
-          "sentence": "People want quicker justice.",
-          "thai": "ผู้คนต้องการความยุติธรรมที่รวดเร็วขึ้น",
-          "pronounceTip": "ออกเสียง -er ใน quicker ให้ชัดและสั้น"
+          "sentence": "The big screen looks great.",
+          "thai": "หน้าจอขนาดใหญ่นั้นดูดีมาก",
+          "pronounceTip": "ออกเสียง gr- ใน great ให้ชัดเจน"
         }
       ],
-      "imageUrl": "https://api.openverse.org/v1/images/569b3130-a071-40ca-aab9-643140664980/thumb/",
-      "imageCredit": "Photo: ER's Eyes - Our planet is beautiful. (BY-NC-SA)"
+      "imageUrl": "https://api.openverse.org/v1/images/666b1397-31ba-4a94-8bf5-8fa116d2a416/thumb/",
+      "imageCredit": "Photo: atercorv (BY-NC)"
     },
     {
-      "id": "daily-2026-12-28-3",
+      "id": "daily-2026-12-29-3",
       "category": "daily",
       "categoryLabel": "ข่าวรายวัน",
       "isDaily": true,
       "source": "NPR News",
-      "sourceUrl": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
-      "publishedDate": "2026-12-28",
-      "addedDate": "2026-12-28",
+      "sourceUrl": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+      "publishedDate": "2026-12-29",
+      "addedDate": "2026-12-29",
       "level": "B1",
-      "topic": "U.S. and Cuba Tensions",
-      "topicTh": "ความตึงเครียดระหว่างสหรัฐฯ และคิวบา",
-      "root": "MILITARY",
+      "topic": "Cubans Celebrate US Military Strike",
+      "topicTh": "ชาวคิวบาในฟลอริดาดีใจกับการโจมตีของสหรัฐฯ",
+      "root": "REJOICE",
       "icon": "📰",
-      "imageQuery": "military exercises ocean flags",
-      "rootMeaning": "กองทัพหรือทางการทหาร",
-      "newsSummary": "The U.S. military is holding exercises near Cuba. Leaders in Cuba say they will not surrender despite heavy energy restrictions.",
-      "newsSummaryTh": "กองทัพสหรัฐฯ กำลังซ้อมรบใกล้คิวบา ผู้นำคิวบากล่าวว่าจะไม่ยอมจำนนแม้จะเผชิญข้อจำกัดด้านพลังงานอย่างหนัก",
-      "rootTip": "คำว่า Military เกี่ยวข้องกับกองทัพและการซ้อมรบในข่าวนี้ มักใช้บ่อยในข่าวต่างประเทศ",
+      "imageQuery": "street celebration flags",
+      "rootMeaning": "ดีใจอย่างมาก / เฉลิมฉลอง",
+      "newsSummary": "Hundreds of Cubans gathered in Miami to celebrate a U.S. strike in Cuba. Many hope this action will lead to political change.",
+      "newsSummaryTh": "ชาวคิวบาหลายร้อยคนมารวมตัวกันที่เมืองไมอามีเพื่อฉลองการโจมตีของสหรัฐฯ ในคิวบา หลายคนหวังว่าการกระทำนี้จะนำไปสู่ความเปลี่ยนแปลงทางการเมือง",
+      "rootTip": "จำคำว่า rejoice เหมือน 're-joy' (มีความสุขอีกครั้ง) แปลว่า ดีใจอย่างยิ่ง",
       "family": [
         {
-          "word": "military",
-          "pos": "n.",
-          "ipa": "/ˈmɪl.ɪ.ter.i/",
-          "thaiRead": "*มิล*-ลิ-เทอ-รี่",
-          "meaning": "กองทัพ",
-          "example": "The military is conducting exercises near the island.",
-          "exampleTh": "กองทัพกำลังดำเนินการซ้อมรบอยู่ใกล้เกาะนี้",
-          "tip": "เน้นเสียงหนักที่พยางค์แรก มิล"
-        },
-        {
-          "word": "surrender",
+          "word": "rejoice",
           "pos": "v.",
-          "ipa": "/səˈren.dɚ/",
-          "thaiRead": "ซะ-*เร็น*-เดอร์ด",
-          "meaning": "ยอมจำนน ยอมแพ้",
-          "example": "The country insists it will never surrender to others.",
-          "exampleTh": "ประเทศนี้ยืนกรานว่าจะไม่มีวันยอมจำนนต่อผู้อื่น",
-          "tip": "ออกเสียง เร็น ให้ชัดเจนและลากเสียงตัว d ท้ายคำเบาๆ"
+          "ipa": "/rɪˈdʒɔɪs/",
+          "thaiRead": "รี-*จอยส์*",
+          "meaning": "ดีใจอย่างยิ่ง, เฉลิมฉลอง",
+          "example": "People rejoice when they hear the good news today.",
+          "exampleTh": "ผู้คนต่างยินดีอย่างยิ่งเมื่อได้ยินข่าวดีในวันนี้",
+          "tip": "ออกเสียง /dʒ/ ให้ชัดเจนเหมือน จ จาน"
         },
         {
-          "word": "sanctions",
+          "word": "glimmer",
           "pos": "n.",
-          "ipa": "/ˈsæŋk.ʃənz/",
-          "thaiRead": "*แซ้งค*-เชินส์",
-          "meaning": "มาตรการคว่ำบาตร",
-          "example": "Increased economic sanctions made life more difficult.",
-          "exampleTh": "มาตรการคว่ำบาตรทางเศรษฐกิจที่เพิ่มขึ้นทำให้ชีวิตยากลำบากขึ้น",
-          "tip": "ระวังเสียง 'ง' (ng) ควบกับ 'ค' ก่อนออกเสียง ชันส์"
+          "ipa": "/ˈɡlɪm.ər/",
+          "thaiRead": "*กลิ้ม*-เมอร์",
+          "meaning": "ประกายเล็กๆ (ของแสงหรือความหวัง)",
+          "example": "We saw a glimmer of hope during the tough times.",
+          "exampleTh": "พวกเราได้เห็นประกายแห่งความหวังในช่วงเวลาที่ยากลำบาก",
+          "tip": "สำนวน a glimmer of hope หมายถึง ประกายความหวังเล็กๆ"
         },
         {
-          "word": "energy",
+          "word": "despair",
+          "pos": "v.",
+          "ipa": "/dɪˈspeər/",
+          "thaiRead": "ดิ-*สแปร์*",
+          "meaning": "สิ้นหวัง, หมดหวัง",
+          "example": "Do not despair even when things look very hard.",
+          "exampleTh": "อย่าเพิ่งสิ้นหวังแม้ว่าสิ่งต่างๆ ดูยากลำบากมากก็ตาม",
+          "tip": "เน้นเสียงหนักที่พยางค์หลัง (สแปร์)"
+        },
+        {
+          "word": "diaspora",
           "pos": "n.",
-          "ipa": "/ˈen.ɚ.dʒi/",
-          "thaiRead": "*เอ็น*-เนอร์-จี้",
-          "meaning": "พลังงาน",
-          "example": "Severe energy restrictions limit oil imports.",
-          "exampleTh": "ข้อจำกัดด้านพลังงานที่รุนแรงจำกัดการนำเข้าน้ำมัน",
-          "tip": "คำนี้พบบ่อยในข่าวเรื่องน้ำมันและไฟฟ้า"
+          "ipa": "/daɪˈæs.pər.ə/",
+          "thaiRead": "ได-*แอส*-เพอ-ระ",
+          "meaning": "กลุ่มคนที่ย้ายไปตั้งรกรากต่างแดน",
+          "example": "The Cuban diaspora in Florida gathered to celebrate together.",
+          "exampleTh": "กลุ่มชาวคิวบาในฟลอริดามารวมตัวกันเพื่อเฉลิมฉลองด้วยกัน",
+          "tip": "หมายถึงกลุ่มคนเชื้อชาติเดียวกันที่ย้ายไปอยู่นอกประเทศบ้านเกิด"
         }
       ],
       "listenTasks": [
         {
-          "sentence": "The military is conducting exercises near the island.",
-          "blankWord": "military",
-          "thai": "กองทัพกำลังทำการฝึกซ้อมอยู่ใกล้เกาะ",
+          "sentence": "People rejoice when they hear the good news today.",
+          "blankWord": "rejoice",
+          "thai": "ผู้คนต่างยินดีอย่างยิ่งเมื่อได้ยินข่าวดีในวันนี้",
           "options": [
-            "energy",
-            "surrender",
-            "sanctions",
-            "military"
+            "despair",
+            "glimmer",
+            "diaspora",
+            "rejoice"
           ]
         },
         {
-          "sentence": "The country insists it will never surrender.",
-          "blankWord": "surrender",
-          "thai": "ประเทศนี้ยืนกรานว่าจะไม่มีวันยอมจำนน",
+          "sentence": "We saw a glimmer of hope during the tough times.",
+          "blankWord": "glimmer",
+          "thai": "พวกเราได้เห็นประกายแห่งความหวังในช่วงเวลาที่ยากลำบาก",
           "options": [
-            "energy",
-            "military",
-            "surrender",
-            "sanctions"
+            "rejoice",
+            "glimmer",
+            "diaspora",
+            "despair"
           ]
         },
         {
-          "sentence": "Severe energy restrictions limit oil imports.",
-          "blankWord": "energy",
-          "thai": "ข้อจำกัดด้านพลังงานที่รุนแรงจำกัดการนำเข้าน้ำมัน",
+          "sentence": "Do not despair even when things look very hard.",
+          "blankWord": "despair",
+          "thai": "อย่าเพิ่งสิ้นหวังแม้ว่าสิ่งต่างๆ ดูยากลำบากมากก็ตาม",
           "options": [
-            "energy",
-            "surrender",
-            "military",
-            "sanctions"
+            "glimmer",
+            "despair",
+            "diaspora",
+            "rejoice"
           ]
         }
       ],
       "speakTasks": [
         {
-          "sentence": "The U.S. military is holding exercises near Cuba.",
-          "thai": "กองทัพสหรัฐฯ กำลังจัดการซ้อมรบใกล้คิวบา",
-          "pronounceTip": "เน้นเสียงคำว่า military และ exercises ให้ชัดเจน"
+          "sentence": "Cubans in Miami gathered to celebrate the news.",
+          "thai": "ชาวคิวบาในไมอามีมารวมตัวกันเพื่อฉลองข่าวนี้",
+          "pronounceTip": "เน้นเสียงหนักที่คำว่า Mi-AM-i และ cel-e-brate"
         },
         {
-          "sentence": "Cuba says it will not surrender.",
-          "thai": "คิวบากล่าวว่าจะไม่ยอมจำนน",
-          "pronounceTip": "ออกเสียงคำว่า surrender ให้หนักที่พยางค์กลาง"
+          "sentence": "They see a glimmer of hope for change.",
+          "thai": "พวกเขาเห็นประกายแห่งความหวังสำหรับการเปลี่ยนแปลง",
+          "pronounceTip": "คำว่า glimmer ออกเสียง กลิ้ม-เมอร์ แบบรวดเร็ว"
         },
         {
-          "sentence": "Sanctions create severe energy restrictions.",
-          "thai": "มาตรการคว่ำบาตรสร้างข้อจำกัดด้านพลังงานอย่างรุนแรง",
-          "pronounceTip": "เชื่อมเสียงตัว s ท้ายคำ sanctions กับคำว่า create"
+          "sentence": "Many people wish for a better political future.",
+          "thai": "หลายคนหวังอยากเห็นอนาคตทางการเมืองที่ดีขึ้น",
+          "pronounceTip": "ลงท้ายคำว่า wish ด้วยเสียง sh ให้ชัดเจน"
         }
       ],
-      "imageUrl": "https://api.openverse.org/v1/images/a1081000-53bb-4afa-9e26-3eca7cec17a9/thumb/",
-      "imageCredit": "Photo: UNC - CFC - USFK (BY)"
+      "imageUrl": "https://api.openverse.org/v1/images/b9db8674-ecea-4b26-8ff6-26393fc1b2d6/thumb/",
+      "imageCredit": "Photo: MikeWu (BY-NC-SA)"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-28",
-  "updatedAtIso": "2026-12-28T09:39:10+07:00",
-  "totalCount": 9,
+  "updatedAt": "2026-12-29",
+  "updatedAtIso": "2026-12-29T11:33:16+07:00",
+  "totalCount": 10,
   "lessons": [
     {
       "id": "fd-2026-12-21-1",
@@ -639,6 +639,77 @@
           "structureHint": "[We must] + [try this restaurant]",
           "firstLetterHint": "W_ m___ t___ t___ r_________.",
           "tip": "เน้นเสียงหนักที่คำว่า must เพื่อแสดงความมั่นใจ"
+        }
+      ]
+    },
+    {
+      "id": "fd-2026-12-29-1",
+      "step": 14,
+      "level": "A2",
+      "icon": "🧩",
+      "addedDate": "2026-12-29",
+      "title": "CONNECTORS (BECAUSE / SO / BUT / ALTHOUGH)",
+      "titleTh": "เชื่อม 2 ประโยคสั้นๆ ให้ฟังลื่นเป็นธรรมชาติ",
+      "formula": "ประโยคที่ 1 + Connector (so / because / but) + ประโยคที่ 2",
+      "wrongEx": "Because I was tired, so I went to sleep.",
+      "rightEx": "I was tired, so I went to sleep.",
+      "ruleTip": "คนไทยชอบใช้ because คู่กับ so ในประโยคเดียวกัน เลือกระหว่าง 'เพราะ...' หรือ 'ดังนั้น...' แค่อย่างใดอย่างหนึ่งพอครับ จะทำให้พูดลื่นไม่สะดุด",
+      "blindTasks": [
+        {
+          "sentence": "I was tired so I went home early.",
+          "thai": "ฉันเหนื่อยก็เลยกลับบ้านเร็ว",
+          "options": [
+            "ฉันเหนื่อยมากเพราะทำงานหนัก",
+            "ฉันเหนื่อยก็เลยกลับบ้านเร็ว",
+            "ฉันเหนื่อยแต่ยังไม่อยากกลับบ้าน",
+            "ฉันกลับบ้านเร็วเพราะอยากนอน"
+          ],
+          "note": "คำว่า 'so I' ฝรั่งมักเชื่อมเสียงรวบเป็น 'โซ-วาย' ทำให้ฟังเหมือนคำเดียว"
+        },
+        {
+          "sentence": "She stayed home because it was raining.",
+          "thai": "เธออยู่บ้านเพราะฝนตก",
+          "options": [
+            "เธออยู่บ้านแต่ฝนไม่ได้ตก",
+            "ฝนตกเธอเลยต้องไปทำงาน",
+            "เธอออกไปข้างนอกทั้งที่ฝนตก",
+            "เธออยู่บ้านเพราะฝนตก"
+          ],
+          "note": "คำว่า 'because it' มักออกเสียงรวบเป็น 'บิ-คอส-สิต' เสียงท้าย s เชื่อมเข้ากับ it"
+        },
+        {
+          "sentence": "I want to go but I am busy.",
+          "thai": "ฉันอยากไปแต่ฉันติดธุระ",
+          "options": [
+            "ฉันไม่อยากไปแต่ต้องไป",
+            "ฉันอยากไปแต่ฉันติดธุระ",
+            "ฉันอยากไปเพราะฉันว่าง",
+            "ฉันไปไม่ได้เพราะฝนตก"
+          ],
+          "note": "คำว่า 'but I' มักออกเสียงเชื่อมกันเป็น 'บั๊ด-ดาย' หรือ 'บัท-ไทย'"
+        }
+      ],
+      "recallTasks": [
+        {
+          "thai": "ฉันหิว ฉันก็เลยกินข้าว",
+          "sentence": "I was hungry so I ate rice.",
+          "structureHint": "I was hungry + [so I...] + ate rice.",
+          "firstLetterHint": "I w__ h_____ s_ I a__ r___.",
+          "tip": "ออกเสียง 'so I' ให้เชื่อมรวดเดียวเป็น 'โซ-วาย' ช่วยให้พูดลื่นขึ้น"
+        },
+        {
+          "thai": "เขามาสายเพราะรถติด",
+          "sentence": "He was late because of traffic.",
+          "structureHint": "He was late + [because of...] + traffic.",
+          "firstLetterHint": "H_ w__ l___ b______ o_ t______.",
+          "tip": "รวบเสียง 'because of' เป็น 'บิ-คอส-เซิฟ' ไม่ต้องหยุดหายใจระหว่างคำ"
+        },
+        {
+          "thai": "มันแพงแต่ฉันชอบมัน",
+          "sentence": "It is expensive but I like it.",
+          "structureHint": "It is expensive + [but I...] + like it.",
+          "firstLetterHint": "I_ i_ e________ b__ I l___ i_.",
+          "tip": "คำว่า 'but I' ออกเสียงรวบเป็น 'บั๊ด-ดาย' และ 'like it' รวบเป็น 'ไลค์-กิต'"
         }
       ]
     }
