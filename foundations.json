@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29",
-  "updatedAtIso": "2026-12-29T11:33:16+07:00",
-  "totalCount": 10,
+  "updatedAt": "2026-12-30",
+  "updatedAtIso": "2026-12-30T10:14:33+07:00",
+  "totalCount": 11,
   "lessons": [
     {
       "id": "fd-2026-12-21-1",
@@ -710,6 +710,77 @@
           "structureHint": "It is expensive + [but I...] + like it.",
           "firstLetterHint": "I_ i_ e________ b__ I l___ i_.",
           "tip": "คำว่า 'but I' ออกเสียงรวบเป็น 'บั๊ด-ดาย' และ 'like it' รวบเป็น 'ไลค์-กิต'"
+        }
+      ]
+    },
+    {
+      "id": "fd-2026-12-30-1",
+      "step": 15,
+      "level": "A2",
+      "icon": "🎧",
+      "addedDate": "2026-12-30",
+      "title": "FAST SPEECH: GONNA / WANNA / GOTTA",
+      "titleTh": "จับเสียงย่อที่เจ้าของภาษาพูดเร็วจริง",
+      "formula": "Gonna (จะ) / Wanna (อยาก) / Gotta (ต้อง) + กริยาช่อง 1 (ห้ามมี to ซ้ำ)",
+      "wrongEx": "I gotta to go home now because I wanna to sleep.",
+      "rightEx": "I gotta go home now because I wanna sleep.",
+      "ruleTip": "ฝรั่งพูดเร็วจะรวบคำว่า going to เป็น gonna, want to เป็น wanna และ got to เป็น gotta ข้างหลังตามด้วยคำกริยาได้เลย ห้ามใส่ to ซ้ำอีกรอบเด็ดขาด",
+      "blindTasks": [
+        {
+          "sentence": "I am gonna call you back in five minutes.",
+          "thai": "เดี๋ยวฉันจะโทรกลับหาเธอในอีกห้านาทีนะ",
+          "options": [
+            "ฉันต้องโทรหาเธอทุกๆ ห้านาที",
+            "เดี๋ยวฉันจะโทรกลับหาเธอในอีกห้านาทีนะ",
+            "ฉันอยากให้เธอโทรกลับหาฉันอีกห้านาที",
+            "ฉันกำลังคุยโทรศัพท์กับเธออยู่ห้านาที"
+          ],
+          "note": "gonna รวบมาจาก going to ออกเสียงเร็วๆ ว่า 'เกอะ-เนอะ' แปลว่า 'กำลังจะ / เดี๋ยวจะ'"
+        },
+        {
+          "sentence": "Do you wanna grab some coffee with me?",
+          "thai": "เธออยากไปหาดื่มกาแฟด้วยกันกับฉันไหม?",
+          "options": [
+            "เธอจะชงกาแฟให้ฉันดื่มได้ไหม?",
+            "เธออยากไปหาดื่มกาแฟด้วยกันกับฉันไหม?",
+            "เธอชอบดื่มกาแฟแก้วนี้กับฉันไหม?",
+            "เธอต้องดื่มกาแฟกับฉันเดี๋ยวนี้ไหม?"
+          ],
+          "note": "Do you wanna เจ้าของภาษารวบเสียงสั้นๆ เป็น 'เดอะ-ยุ-วอน-เนอะ' แทน want to"
+        },
+        {
+          "sentence": "I gotta finish this report before noon.",
+          "thai": "ฉันต้องทำรายงานนี้ให้เสร็จก่อนเที่ยง",
+          "options": [
+            "ฉันอยากส่งรายงานนี้ตอนเที่ยงตรง",
+            "ฉันกำลังเริ่มเขียนรายงานนี้ตอนเที่ยง",
+            "ฉันต้องทำรายงานนี้ให้เสร็จก่อนเที่ยง",
+            "ฉันคิดว่ารายงานนี้จะเสร็จหลังเที่ยง"
+          ],
+          "note": "gotta ย่อมาจาก have got to ออกเสียงว่า 'กอด-เดอะ' แปลว่า 'จำเป็นต้องทำ'"
+        }
+      ],
+      "recallTasks": [
+        {
+          "thai": "ฉันต้องไปเดี๋ยวนี้แล้ว (gotta)",
+          "sentence": "I gotta go right now.",
+          "structureHint": "I + gotta + [กริยา] + [เวลา]",
+          "firstLetterHint": "I g____ g_ r____ n__.",
+          "tip": "ออกเสียง gotta ว่า 'ก็อด-เดอะ' ควบกับ go เป็น 'กอด-เดอะ-โก' ไม่ต้องมี to คั่น"
+        },
+        {
+          "thai": "พวกเรากำลังจะสั่งพิซซ่า (gonna)",
+          "sentence": "We are gonna order pizza.",
+          "structureHint": "We are + gonna + [กริยา] + [กรรม]",
+          "firstLetterHint": "W_ a__ g____ o____ p____.",
+          "tip": "gonna ออกเสียงลื่นๆ ว่า 'กอน-เนอะ' หรือ 'เกอะ-เนอะ' แล้วพูดคำว่า order ต่อได้ทันที"
+        },
+        {
+          "thai": "ฉันอยากคุยกับคุณเป็นการส่วนตัว (wanna)",
+          "sentence": "I wanna talk to you in private.",
+          "structureHint": "I + wanna + [กริยา] + [ส่วนขยาย]",
+          "firstLetterHint": "I w____ t___ t_ y__ i_ p______.",
+          "tip": "wanna ออกเสียงว่า 'วอน-เนอะ' แล้วใส่กริยา talk ต่อได้เลย ระวังอย่าเผลอหลุดปากเป็น wanna to"
         }
       ]
     }

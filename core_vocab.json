@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-29",
-  "updatedAtIso": "2026-12-29T11:33:16+07:00",
-  "totalSets": 10,
-  "totalWords": 50,
+  "updatedAt": "2026-12-30",
+  "updatedAtIso": "2026-12-30T10:14:33+07:00",
+  "totalSets": 11,
+  "totalWords": 55,
   "sets": [
     {
       "id": "vc-2026-12-21-1",
@@ -751,6 +751,81 @@
           "exampleTh": "การดื่มน้ำช่วยให้คุณหุ่นดีและมีสุขภาพดี",
           "blankSent": "Drinking water helps you stay fit and ____.",
           "tip": "เสียง th ให้แลบลิ้นออกมาแตะฟันหน้าเล็กน้อยแล้วพ่นลม"
+        }
+      ]
+    },
+    {
+      "id": "vc-2026-12-30-1",
+      "level": "A2",
+      "icon": "🤝",
+      "addedDate": "2026-12-30",
+      "title": "Customer Service Basics",
+      "titleTh": "ศัพท์บริการลูกค้า การแนะนำ และแก้ปัญหา",
+      "words": [
+        {
+          "word": "help",
+          "pos": "v.",
+          "ipa": "/help/",
+          "thaiRead": "*เฮ็ลพ*",
+          "meaning": "ช่วยเหลือ",
+          "chunk": "help you today",
+          "chunkTh": "ช่วยคุณในวันนี้",
+          "example": "How can I help you today, sir?",
+          "exampleTh": "มีอะไรให้ฉันช่วยเหลือคุณวันนี้ไหมครับ",
+          "blankSent": "How can I ____ you today, sir?",
+          "tip": "อย่าลืมหุบริมฝีปากเบาๆ เพื่อออกเสียงลงท้าย /p/"
+        },
+        {
+          "word": "fix",
+          "pos": "v.",
+          "ipa": "/fɪks/",
+          "thaiRead": "*ฟิกซ*",
+          "meaning": "แก้ไขปัญหา",
+          "chunk": "fix this issue",
+          "chunkTh": "แก้ไขปัญหานี้",
+          "example": "We can fix this issue right now.",
+          "exampleTh": "พวกเราสามารถแก้ไขปัญหานี้ได้ทันที",
+          "blankSent": "We can ____ this issue right now.",
+          "tip": "ตัว x ออกเสียงควบ /ks/ เหมือนมีเสียง ซ สั้นๆ ท้ายคำ"
+        },
+        {
+          "word": "explain",
+          "pos": "v.",
+          "ipa": "/ɪkˈspleɪn/",
+          "thaiRead": "อิก-*สเพลน*",
+          "meaning": "อธิบาย",
+          "chunk": "explain the steps",
+          "chunkTh": "อธิบายขั้นตอนต่างๆ",
+          "example": "Let me explain the process to you.",
+          "exampleTh": "ขอให้ฉันอธิบายขั้นตอนให้คุณฟังนะคะ",
+          "blankSent": "Let me ____ the process to you.",
+          "tip": "ออกเสียงเน้นหนักที่พยางค์หลัง 'เพลน' อย่างชัดเจน"
+        },
+        {
+          "word": "refund",
+          "pos": "n.",
+          "ipa": "/ˈriːfʌnd/",
+          "thaiRead": "*รี*ฟันด",
+          "meaning": "การคืนเงิน",
+          "chunk": "ask for refund",
+          "chunkTh": "ขอรับเงินคืน",
+          "example": "You will get a full refund soon.",
+          "exampleTh": "คุณจะได้รับเงินคืนเต็มจำนวนในเร็วๆ นี้",
+          "blankSent": "You will get a full ____ soon.",
+          "tip": "เมื่อเป็นคำนามให้ออกเสียงเน้นหนักที่พยางค์แรก 'รี'"
+        },
+        {
+          "word": "suggest",
+          "pos": "v.",
+          "ipa": "/səˈdʒest/",
+          "thaiRead": "เซอะ-*เจ็ซท*",
+          "meaning": "แนะนำ",
+          "chunk": "suggest a plan",
+          "chunkTh": "แนะนำแผนการ",
+          "example": "Can you suggest another good option?",
+          "exampleTh": "คุณช่วยแนะนำตัวเลือกที่ดีอีกอันได้ไหม",
+          "blankSent": "Can you ____ another good option?",
+          "tip": "ตัว g ออกเสียงคล้าย จ จาน และเน้นเสียงหนักที่พยางค์หลัง"
         }
       ]
     }

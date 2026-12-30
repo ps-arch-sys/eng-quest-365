@@ -1,8 +1,236 @@
 {
-  "updatedAt": "2026-12-29",
-  "updatedAtIso": "2026-12-29T11:33:16+07:00",
-  "totalCount": 19,
+  "updatedAt": "2026-12-30",
+  "updatedAtIso": "2026-12-30T10:14:33+07:00",
+  "totalCount": 21,
   "lessons": [
+    {
+      "id": "life-2026-12-30-1",
+      "category": "life",
+      "categoryLabel": "ชีวิตประจำวัน & งาน",
+      "isDaily": false,
+      "source": "Real-Life & Work",
+      "addedDate": "2026-12-30",
+      "level": "A2-B1",
+      "topic": "Gate Changes And Airport Directions",
+      "topicTh": "การเช็คอินขึ้นเครื่องและการถามทางที่สนามบิน",
+      "root": "WHERE IS MY GATE",
+      "icon": "✈️",
+      "imageQuery": "airport check-in counter boarding pass",
+      "rootMeaning": "เกตขึ้นเครื่องของฉันอยู่ที่ไหนนะ",
+      "newsSummary": "Tourist: Excuse me, where is gate B12? Agent: Your gate has changed to C4. Please hurry up!",
+      "newsSummaryTh": "นักท่องเที่ยวถามหาเกต B12 เจ้าหน้าที่สนามบินแจ้งว่าเกตเปลี่ยนเป็น C4 แล้ว ให้รีบไปหน่อย เหตุการณ์นี้พบบ่อยมากเวลาเดินทางต่างประเทศ",
+      "rootTip": "เวลาสนามบินวุ่นวาย ให้ใช้ประโยคสั้นๆ ตรงประเด็นแบบฝรั่ง ไม่ต้องพูดยาวเหยียด เจ้าหน้าที่ยินดีช่วยเสมอ",
+      "family": [
+        {
+          "word": "window or aisle seat",
+          "pos": "phrase",
+          "ipa": "/ˈwɪndoʊ ɔːr aɪl siːt/",
+          "thaiRead": "*วิน*-โดว์ ออร์ *ไอล์* *ซีท*",
+          "meaning": "ที่นั่งริมหน้าต่างหรือริมทางเดิน",
+          "example": "I would like a window seat, please.",
+          "exampleTh": "ฉันขอที่นั่งริมหน้าต่างค่ะ",
+          "tip": "คำว่า aisle ออกเสียงว่า ไอล์ ตัว s ไม่ออกเสียงนะ"
+        },
+        {
+          "word": "baggage drop-off",
+          "pos": "phrase",
+          "ipa": "/ˈbæɡɪdʒ drɑːp ɔːf/",
+          "thaiRead": "*แบก*-กิดจ์ *ดร็อป* *ออฟ*",
+          "meaning": "จุดโหลดกระเป๋าเดินทาง",
+          "example": "Where is the baggage drop-off counter?",
+          "exampleTh": "เคาน์เตอร์โหลดกระเป๋าอยู่ที่ไหนคะ",
+          "tip": "ใช้ถามหาจุดส่งกระเป๋าหลังจากเช็คอินตั๋วแล้ว"
+        },
+        {
+          "word": "boarding pass",
+          "pos": "n.",
+          "ipa": "/ˈbɔːrdɪŋ pæs/",
+          "thaiRead": "*บอร์*-ดิง *แพส*",
+          "meaning": "บัตรผ่านขึ้นเครื่อง",
+          "example": "Please show your passport and boarding pass.",
+          "exampleTh": "กรุณาแสดงพาสปอร์ตและบัตรผ่านขึ้นเครื่องด้วยครับ",
+          "tip": "ต้องเตรียมให้พร้อมก่อนเดินผ่านจุดตรวจความปลอดภัย"
+        },
+        {
+          "word": "gate change",
+          "pos": "phrase",
+          "ipa": "/ɡeɪt tʃeɪndʒ/",
+          "thaiRead": "*เกต* *เชนจ์*",
+          "meaning": "การเปลี่ยนแปลงประตูขึ้นเครื่อง",
+          "example": "Let's check the screen for any gate change.",
+          "exampleTh": "ไปเช็คหน้าจอกันเถอะว่ามีเปลี่ยนเกตไหม",
+          "tip": "หมั่นดูจอมอนิเตอร์บ่อยๆ เพราะเกตต่างประเทศชอบเปลี่ยนกะทันหัน"
+        }
+      ],
+      "listenTasks": [
+        {
+          "sentence": "Excuse me, where is the baggage drop-off counter?",
+          "blankWord": "baggage drop-off",
+          "thai": "ขอโทษนะคะ จุดโหลดกระเป๋าอยู่ตรงไหนคะ",
+          "options": [
+            "boarding pass",
+            "window seat",
+            "baggage drop-off",
+            "gate change"
+          ]
+        },
+        {
+          "sentence": "I would like a window seat for this flight.",
+          "blankWord": "window seat",
+          "thai": "ฉันขอที่นั่งริมหน้าต่างสำหรับเที่ยวบินนี้ค่ะ",
+          "options": [
+            "window seat",
+            "aisle seat",
+            "boarding pass",
+            "baggage drop-off"
+          ]
+        },
+        {
+          "sentence": "Attention please, there is a sudden gate change.",
+          "blankWord": "gate change",
+          "thai": "โปรดทราบ มีการเปลี่ยนประตูขึ้นเครื่องกะทันหันค่ะ",
+          "options": [
+            "window seat",
+            "gate change",
+            "boarding pass",
+            "baggage drop-off"
+          ]
+        }
+      ],
+      "speakTasks": [
+        {
+          "sentence": "Where can I find the check-in counter?",
+          "thai": "ฉันจะหาเคาน์เตอร์เช็คอินได้ที่ไหน",
+          "pronounceTip": "เชื่อมเสียง Where can เป็น เว่อร์-แคน แล้วเน้นเสียงที่ check-in"
+        },
+        {
+          "sentence": "Is this flight on time today?",
+          "thai": "เที่ยวบินนี้ตรงเวลาวันนี้ไหม",
+          "pronounceTip": "ออกเสียง on time ให้ต่อเนื่องกันเป็น ออน-ไทม์"
+        },
+        {
+          "sentence": "Which terminal do I need to go to?",
+          "thai": "ฉันต้องไปที่อาคารผู้โดยสารไหน",
+          "pronounceTip": "ออกเสียง Which terminal ชัดๆ และทิ้งเสียงสูงตอนท้ายประโยคคำถาม"
+        }
+      ],
+      "imageUrl": "https://api.openverse.org/v1/images/50dd4135-26f5-4552-b964-8cf3396eb0c1/thumb/",
+      "imageCredit": "Photo: Kevin H. (BY-NC-ND)"
+    },
+    {
+      "id": "media-2026-12-30-1",
+      "category": "media",
+      "categoryLabel": "หนัง & เพลง",
+      "isDaily": false,
+      "source": "Movies & Songs",
+      "addedDate": "2026-12-30",
+      "level": "A2-B1",
+      "topic": "Dancing in the Pouring Rain",
+      "topicTh": "เต้นรำกลางสายฝน อารมณ์เพลงคลาสสิก",
+      "root": "WALK THROUGH THE RAIN",
+      "icon": "🌧️",
+      "imageQuery": "person walking rain umbrella street",
+      "rootMeaning": "เดินลุยฝน (เปรียบเทียบกับการเผชิญอุปสรรค)",
+      "newsSummary": "Don't worry when the sky turns dark and grey. Sometimes we just need to learn how to walk through the rain together.",
+      "newsSummaryTh": "เพลงป๊อปคลาสสิกมักใช้บรรยากาศสายฝนเปรียบเทียบกับช่วงเวลาที่ยากลำบากในชีวิต ใช้บอกว่าเราต้องก้าวผ่านมันไปให้ได้",
+      "rootTip": "คำว่า walk through สื่อถึงการเดินฝ่าอะไรบางอย่างไปจนสุดทาง เหมาะกับเพลงซึ้งๆ หรือฉากให้กำลังใจในหนัง",
+      "family": [
+        {
+          "word": "feel the rain",
+          "pos": "phrase",
+          "ipa": "/fiːl ðə reɪn/",
+          "thaiRead": "ฟีล*เดอะ*เรน",
+          "meaning": "สัมผัสความรู้สึกและอุปสรรค",
+          "example": "Some people feel the rain while others just get wet.",
+          "exampleTh": "บางคนเรียนรู้ที่จะเข้าใจชีวิต ขณะที่คนอื่นแค่เปียกฝนธรรมดา",
+          "tip": "เชื่อมเสียง feel กับ the เป็น feel-the"
+        },
+        {
+          "word": "wash away",
+          "pos": "v.",
+          "ipa": "/wɒʃ əˈweɪ/",
+          "thaiRead": "ว็อช-*อะ*-เว",
+          "meaning": "ชะล้างออกไป",
+          "example": "Let the river wash away all your tears and sorrow.",
+          "exampleTh": "ปล่อยให้สายน้ำช่วยชะล้างน้ำตาและความเศร้าทั้งหมดไป",
+          "tip": "เน้นเสียงหนักที่พยางค์เว (-weɪ)"
+        },
+        {
+          "word": "chase the light",
+          "pos": "phrase",
+          "ipa": "/tʃeɪs ðə laɪt/",
+          "thaiRead": "เชส-*เดอะ*-ไลท์",
+          "meaning": "วิ่งตามแสงสว่างหรือความหวัง",
+          "example": "Keep chasing the light even when clouds surround you.",
+          "exampleTh": "จงตามหาความหวังต่อไปแม้จะมีเมฆหมองมารายล้อม",
+          "tip": "ออกเสียงตัว s ท้าย chase ให้ชัดเจน"
+        },
+        {
+          "word": "storm passes",
+          "pos": "phrase",
+          "ipa": "/stɔːm ˈpæsɪz/",
+          "thaiRead": "สตอร์ม-*พาส*-ซิส",
+          "meaning": "พายุผ่านพ้นไป",
+          "example": "Just wait until the storm passes and the sun shines again.",
+          "exampleTh": "แค่รอจนกว่าพายุจะผ่านพ้นไปแล้วแสงแดดจะส่องประกายอีกครั้ง",
+          "tip": "ออกเสียงสระ ɒ ใน storm ให้ยาวขึ้นเล็กน้อย"
+        }
+      ],
+      "listenTasks": [
+        {
+          "sentence": "We can walk through the rain and still find our smile.",
+          "blankWord": "walk through the rain",
+          "thai": "พวกเราสามารถเดินลุยฝนและยังคงหายิ้มของเราเจอ",
+          "options": [
+            "sing under the moon",
+            "walk through the rain",
+            "run past the wind",
+            "dance in the sun"
+          ]
+        },
+        {
+          "sentence": "Let the music wash away every single doubt.",
+          "blankWord": "wash away",
+          "thai": "ปล่อยให้เสียงเพลงชะล้างความลังเลใจทั้งหมดออกไป",
+          "options": [
+            "take across",
+            "wash away",
+            "blow apart",
+            "bring back"
+          ]
+        },
+        {
+          "sentence": "We always chase the light after a long night.",
+          "blankWord": "chase the light",
+          "thai": "พวกเรามักจะวิ่งตามแสงสว่างเสมอหลังจากค่ำคืนอันยาวนาน",
+          "options": [
+            "find the door",
+            "chase the light",
+            "hide the truth",
+            "lose the way"
+          ]
+        }
+      ],
+      "speakTasks": [
+        {
+          "sentence": "Let's walk through the rain together tonight.",
+          "thai": "คืนนี้เรามาเดินลุยฝนไปด้วยกันเถอะ",
+          "pronounceTip": "เน้นเสียงที่ walk และ rain พร้อมเชื่อมเสียง through กับ the"
+        },
+        {
+          "sentence": "The storm will pass very soon.",
+          "thai": "พายุจะผ่านพ้นไปในไม่ช้า",
+          "pronounceTip": "ออกเสียง t ท้าย storm และ s ท้าย pass ให้ชัด"
+        },
+        {
+          "sentence": "Keep smiling and feel the music.",
+          "thai": "ยิ้มเข้าไว้แล้วสัมผัสเสียงเพลงนั้นซะ",
+          "pronounceTip": "ออกเสียงเชื่อม feel และ the เป็น feel-the-music"
+        }
+      ],
+      "imageUrl": "https://api.openverse.org/v1/images/55e4cef9-a5d3-4a69-b147-61b987438b1c/thumb/",
+      "imageCredit": "Photo: Ryan Vaarsi (BY)"
+    },
     {
       "id": "life-2026-12-29-1",
       "category": "life",

@@ -1,355 +1,354 @@
 {
-  "updatedAt": "2026-12-29",
-  "updatedAtIso": "2026-12-29T11:33:16+07:00",
+  "updatedAt": "2026-12-30",
+  "updatedAtIso": "2026-12-30T10:14:33+07:00",
   "generator": "rss-gemini",
   "lessons": [
     {
-      "id": "daily-2026-12-29-1",
+      "id": "daily-2026-12-30-1",
       "category": "daily",
       "categoryLabel": "ข่าวรายวัน",
       "isDaily": true,
       "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-      "publishedDate": "2026-12-29",
-      "addedDate": "2026-12-29",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "publishedDate": "2026-12-30",
+      "addedDate": "2026-12-30",
       "level": "B1",
-      "topic": "India and Bangladesh Relations",
-      "topicTh": "ความสัมพันธ์ระหว่างอินเดียและบังกลาเทศ",
-      "root": "GAMBLE",
+      "topic": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "topicTh": "สหรัฐฯ ปกป้องการโจมตีคิวบา หลังจากการวิพากษ์วิจารณ์อย่างดุเดือดจากจีนและรัสเซียในการประชุมฉุกเฉินของสหประชาชาติ",
+      "root": "DEFENDS",
       "icon": "📰",
-      "imageQuery": "diplomats meeting flags",
-      "rootMeaning": "การเสี่ยงหรือการเดิมพัน",
-      "newsSummary": "Former leader Sheikh Hasina could not return to Bangladesh as planned. BBC reports that this situation tests India's political strategy. It also causes tension in the diplomatic ties between the two countries.",
-      "newsSummaryTh": "อดีตผู้นำ เชก ฮาซีนา ไม่สามารถเดินทางกลับบังกลาเทศได้ตามแผน บีบีซีรายงานว่าสถานการณ์นี้ทดสอบกลยุทธ์ทางการเมืองของอินเดีย และทำให้ความสัมพันธ์ทางการทูตระหว่างสองประเทศเกิดความตึงเครียด",
-      "rootTip": "คำว่า gamble แปลว่าการเล่นพนันหรือการเดิมพัน แต่ในข่าวการเมืองมักหมายถึงการตัดสินใจที่มีความเสี่ยงสูง",
+      "imageUrl": "https://api.openverse.org/v1/images/f22d64e6-01c8-43a4-a1ee-a8d69cd1b627/thumb/",
+      "imageCredit": "Photo: pasukaru76 (CC0)",
+      "rootMeaning": "สหรัฐฯ ปกป้องการโจมตีคิวบา หลังจากการวิพากษ์วิจารณ์อย่างดุเดือดจากจีนและรัสเซียในการประชุมฉุกเฉินของสหประชาชาติ",
+      "newsSummary": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting. UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+      "newsSummaryTh": "สหรัฐฯ ปกป้องการโจมตีคิวบา หลังจากการวิพากษ์วิจารณ์อย่างดุเดือดจากจีนและรัสเซียในการประชุมฉุกเฉินของสหประชาชาติ",
+      "rootTip": "ข่าวประจำวันจาก BBC World",
       "family": [
         {
-          "word": "gamble",
-          "pos": "n.",
-          "ipa": "/ˈɡæm.bəl/",
-          "thaiRead": "*แกม*-เบิล",
-          "meaning": "การตัดสินใจที่เสี่ยง, การเดิมพัน",
-          "example": "Starting a new business is always a big gamble.",
-          "exampleTh": "การเริ่มต้นทำธุรกิจใหม่เป็นการเสี่ยงครั้งใหญ่เสมอ",
-          "tip": "ออกเสียงเน้นหนักพยางค์แรก และออกเสียง 'เบิล' เบาๆ สั้นๆ"
-        },
-        {
-          "word": "strain",
+          "word": "defends",
           "pos": "v.",
-          "ipa": "/streɪn/",
-          "thaiRead": "*สเตรน*",
-          "meaning": "ทำให้ตึงเครียด, สร้างแรงกดดัน",
-          "example": "Money problems can strain friendship between good friends.",
-          "exampleTh": "ปัญหาเรื่องเงินอาจทำให้มิตรภาพระหว่างเพื่อนสนิทตึงเครียดได้",
-          "tip": "ควบกล้ำเสียง str- ติดกันโดยไม่ออกเสียง สระ-เต-รน"
+          "ipa": "/defends/",
+          "thaiRead": "",
+          "meaning": "ปกป้อง",
+          "example": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+          "exampleTh": "อันโตนิโอ กูเตอร์เรส เลขาธิการสหประชาชาติกล่าวหาสหรัฐฯ ละเมิดกฎหมายระหว่างประเทศด้วยการนัดหยุดงาน",
+          "tip": "คำศัพท์จากข่าว BBC World วันนี้ แตะฟังเสียงแล้วพูดตามครับ"
         },
         {
-          "word": "failed",
-          "pos": "adj.",
-          "ipa": "/feɪld/",
-          "thaiRead": "*เฟลด*",
-          "meaning": "ที่ล้มเหลว, ไม่ประสบความสำเร็จ",
-          "example": "He tried again after a failed attempt yesterday.",
-          "exampleTh": "เขาพยายามใหม่อีกครั้งหลังจากความพยายามที่ไม่สำเร็จเมื่อวานนี้",
-          "tip": "ลงท้ายด้วยเสียง /d/ สั้นๆ ในลำคอ ไม่ต้องอ่านแยกเป็นสองพยางค์"
-        },
-        {
-          "word": "ties",
+          "word": "attack",
           "pos": "n.",
-          "ipa": "/taɪz/",
-          "thaiRead": "*ไทส์*",
-          "meaning": "ความสัมพันธ์, สายสัมพันธ์",
-          "example": "The two countries want to keep close trade ties.",
-          "exampleTh": "ทั้งสองประเทศต้องการรักษาความสัมพันธ์ทางการค้าที่ใกล้ชิดไว้",
-          "tip": "ในบริบทข่าวต่างประเทศ ties มักหมายถึงความสัมพันธ์ทางการทูต"
+          "ipa": "/əˈtæk/",
+          "thaiRead": "",
+          "meaning": "จู่โจม",
+          "example": "They claimed the censorship of the article was an attack on free speech.",
+          "exampleTh": "พวกเขาอ้างว่าการเซ็นเซอร์บทความนี้เป็นการโจมตีเสรีภาพในการพูด",
+          "tip": "คำศัพท์จากข่าว BBC World วันนี้ แตะฟังเสียงแล้วพูดตามครับ"
+        },
+        {
+          "word": "fierce",
+          "pos": "adj.",
+          "ipa": "/fɪəs/",
+          "thaiRead": "",
+          "meaning": "ดุร้าย",
+          "example": "A fierce storm battered the coast.",
+          "exampleTh": "พายุรุนแรงพัดถล่มชายฝั่ง",
+          "tip": "คำศัพท์จากข่าว BBC World วันนี้ แตะฟังเสียงแล้วพูดตามครับ"
+        },
+        {
+          "word": "criticism",
+          "pos": "n.",
+          "ipa": "/ˈkɹɪtɪsɪzəm/",
+          "thaiRead": "",
+          "meaning": "การวิพากษ์วิจารณ์",
+          "example": "The politician received a lot of public criticism for his controversial stance on the issue.",
+          "exampleTh": "นักการเมืองรายนี้ได้รับการวิพากษ์วิจารณ์จากสาธารณชนมากมายเกี่ยวกับจุดยืนที่ขัดแย้งในประเด็นนี้",
+          "tip": "คำศัพท์จากข่าว BBC World วันนี้ แตะฟังเสียงแล้วพูดตามครับ"
         }
       ],
       "listenTasks": [
         {
-          "sentence": "Taking this big gamble might not be a wise choice.",
-          "blankWord": "gamble",
-          "thai": "การตัดสินใจที่เสี่ยงครั้งนี้อาจไม่ใช่ทางเลือกที่ฉลาด",
+          "sentence": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting.",
+          "blankWord": "defends",
+          "thai": "สหรัฐฯ ปกป้องการโจมตีคิวบา หลังจากการวิพากษ์วิจารณ์อย่างดุเดือดจากจีนและรัสเซียในการประชุมฉุกเฉินของสหประชาชาติ",
           "options": [
-            "failed",
-            "strain",
-            "gamble",
-            "ties"
+            "attack",
+            "fierce",
+            "criticism",
+            "defends"
           ]
         },
         {
-          "sentence": "Arguments about money will strain their good relationship.",
-          "blankWord": "strain",
-          "thai": "การทะเลาะกันเรื่องเงินจะทำให้ความสัมพันธ์อันดีของพวกเขาตึงเครียด",
+          "sentence": "They claimed the censorship of the article was an attack on free speech.",
+          "blankWord": "attack",
+          "thai": "พวกเขาอ้างว่าการเซ็นเซอร์บทความนี้เป็นการโจมตีเสรีภาพในการพูด",
           "options": [
-            "failed",
-            "ties",
-            "strain",
-            "gamble"
+            "defends",
+            "criticism",
+            "attack",
+            "fierce"
           ]
         },
         {
-          "sentence": "The two neighbors hope to improve friendly diplomatic ties.",
-          "blankWord": "ties",
-          "thai": "เพื่อนบ้านทั้งสองหวังที่จะพัฒนาความสัมพันธ์ทางการทูตที่เป็นมิตร",
+          "sentence": "A fierce storm battered the coast.",
+          "blankWord": "fierce",
+          "thai": "พายุรุนแรงพัดถล่มชายฝั่ง",
           "options": [
-            "ties",
-            "gamble",
-            "strain",
-            "failed"
+            "criticism",
+            "defends",
+            "fierce",
+            "attack"
           ]
         }
       ],
       "speakTasks": [
         {
-          "sentence": "Political decisions can be a big gamble.",
-          "thai": "การตัดสินใจทางการเมืองอาจเป็นการเสี่ยงครั้งใหญ่",
-          "pronounceTip": "เน้นเสียงหนักที่พยางค์แรกของคำว่า 'gamble' ให้ชัด"
+          "sentence": "US defends attack on Cuba after fierce criticism from China and Russia.",
+          "thai": "สหรัฐฯ ปกป้องการโจมตีคิวบา หลังจากการวิพากษ์วิจารณ์อย่างรุนแรงจากจีนและรัสเซีย",
+          "pronounceTip": "กดฟังเสียงช้า 0.7x แล้วเน้นออกเสียงท้ายคำให้ชัดครับ"
         },
         {
-          "sentence": "Bad news can strain close relationships.",
-          "thai": "ข่าวร้ายสามารถทำให้ความสัมพันธ์ที่ใกล้ชิดตึงเครียดได้",
-          "pronounceTip": "ลากเสียงสระ /eɪ/ ในคำว่า 'strain' ให้ชัดเจน"
+          "sentence": "US defends attack on Cuba after fierce criticism from China and Russia.",
+          "thai": "สหรัฐฯ ปกป้องการโจมตีคิวบา หลังจากการวิพากษ์วิจารณ์อย่างรุนแรงจากจีนและรัสเซีย",
+          "pronounceTip": "กดฟังเสียงช้า 0.7x แล้วเน้นออกเสียงท้ายคำให้ชัดครับ"
         },
         {
-          "sentence": "Both countries want to protect strong ties.",
-          "thai": "ทั้งสองประเทศต้องการปกป้องความสัมพันธ์ที่เข้มแข็ง",
-          "pronounceTip": "อย่าลืมออกเสียงท้าย /z/ สั่นในลำคอเบาๆ ที่คำว่า 'ties'"
+          "sentence": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+          "thai": "อันโตนิโอ กูเตอร์เรส เลขาธิการสหประชาชาติกล่าวหาสหรัฐฯ ละเมิดกฎหมายระหว่างประเทศด้วยการนัดหยุดงาน",
+          "pronounceTip": "กดฟังเสียงช้า 0.7x แล้วเน้นออกเสียงท้ายคำให้ชัดครับ"
         }
-      ],
-      "imageUrl": "https://api.openverse.org/v1/images/64ae6cb7-b266-4676-aaf7-c0254745d661/thumb/",
-      "imageCredit": "Photo: alisdare1 (BY-SA)"
+      ]
     },
     {
-      "id": "daily-2026-12-29-2",
+      "id": "daily-2026-12-30-2",
       "category": "daily",
       "categoryLabel": "ข่าวรายวัน",
       "isDaily": true,
       "source": "BBC Tech",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
-      "publishedDate": "2026-12-29",
-      "addedDate": "2026-12-29",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "publishedDate": "2026-12-30",
+      "addedDate": "2026-12-30",
       "level": "B1",
-      "topic": "Future Tech Gadgets 2027",
-      "topicTh": "อุปกรณ์ไอเดียใหม่ในปี 2027",
-      "root": "GADGET",
+      "topic": "Google AI Code Stolen",
+      "topicTh": "โค้ด AI ของ Google ถูกขโมย",
+      "root": "HACK",
       "icon": "📰",
-      "imageQuery": "modern tech gadgets vr glasses tv",
-      "rootMeaning": "อุปกรณ์อิเล็กทรอนิกส์ขนาดเล็ก",
-      "newsSummary": "A new report shows exciting tech gadgets to watch out for next year. These include VR glasses, new Xbox consoles, and huge TVs.",
-      "newsSummaryTh": "รายงานใหม่แสดงอุปกรณ์ไอเดียสุดล้ำที่น่าจับตามองในปีหน้า ซึ่งรวมถึงแว่น VR, เครื่อง Xbox ใหม่ และทีวีจอใหญ่ยักษ์",
-      "rootTip": "คำว่า Gadget หมายถึงอุปกรณ์แกดเจ็ตไฮเทคเล็กๆ ที่ช่วยอำนวยความสะดวก",
+      "imageQuery": "computer hacker security",
+      "rootMeaning": "การเจาะระบบคอมพิวเตอร์",
+      "newsSummary": "Google reported that hackers stole its advanced AI code during Christmas. This breach is part of a new wave of cyber-attacks targeting AI systems.",
+      "newsSummaryTh": "Google รายงานว่าแฮกเกอร์ได้ขโมยโค้ด AI ขั้นสูงไปในช่วงคริสต์มาส การเจาะระบบครั้งนี้เป็นส่วนหนึ่งของคลื่นการโจมตีทางไซเบอร์ที่มุ่งเป้าไปที่ระบบ AI",
+      "rootTip": "คำว่า Hack หมายถึงการแอบเจาะเข้าเครื่องคอมพิวเตอร์หรือระบบข้อมูลโดยไม่ได้รับอนุญาต",
       "family": [
         {
-          "word": "gadget",
-          "pos": "n.",
-          "ipa": "/ˈɡædʒɪt/",
-          "thaiRead": "*แก๊ด*-จิท",
-          "meaning": "อุปกรณ์อิเล็กทรอนิกส์",
-          "example": "I want to buy a new smart gadget for my room.",
-          "exampleTh": "ฉันต้องการซื้ออุปกรณ์อัจฉริยะชิ้นใหม่สำหรับห้องของฉัน",
-          "tip": "เน้นเสียงหนักที่พยางค์แรก *แก๊ด*-จิท"
-        },
-        {
-          "word": "launch",
+          "word": "hack",
           "pos": "v.",
-          "ipa": "/lɔːntʃ/",
-          "thaiRead": "ลอนช์",
-          "meaning": "เปิดตัวสินค้า",
-          "example": "The company will launch a new phone next month.",
-          "exampleTh": "บริษัทจะเปิดตัวโทรศัพท์มือถือรุ่นใหม่ในเดือนหน้า",
-          "tip": "ออกเสียงตัวชะลอท้ายช์เบาๆ"
+          "ipa": "/hæk/",
+          "thaiRead": "*แฮก*",
+          "meaning": "เจาะระบบคอมพิวเตอร์",
+          "example": "Someone tried to hack into my personal account yesterday.",
+          "exampleTh": "มีคนพยายามจะเจาะเข้าบัญชีส่วนตัวของฉันเมื่อวานนี้",
+          "tip": "ออกเสียงตัว k สั้นๆ ท้ายคำว่า แฮก"
         },
         {
-          "word": "screen",
-          "pos": "n.",
-          "ipa": "/skriːn/",
-          "thaiRead": "สกรีน",
-          "meaning": "หน้าจอ",
-          "example": "This TV has a very big screen for watching movies.",
-          "exampleTh": "ทีวีเครื่องนี้มีหน้าจอที่ใหญ่มากสำหรับดูหนัง",
-          "tip": "ออกเสียง st- หรือ scr- ให้ควบกล้ำชัดเจน"
+          "word": "steal",
+          "pos": "v.",
+          "ipa": "/stiːl/",
+          "thaiRead": "*สตีล*",
+          "meaning": "ขโมย",
+          "example": "It is wrong to steal someone else's work.",
+          "exampleTh": "มันไม่ถูกต้องที่จะขโมยผลงานของคนอื่น",
+          "tip": "ออกเสียงสระอียาวและแตะปลายลิ้นที่ฟันบนสำหรับตัว l"
         },
         {
-          "word": "future",
+          "word": "breach",
           "pos": "n.",
-          "ipa": "/ˈfjuːtʃər/",
-          "thaiRead": "*ฟิว*-เชอร์",
-          "meaning": "อนาคต",
-          "example": "We can see amazing technology in the future.",
-          "exampleTh": "พวกเราสามารถเห็นเทคโนโลยีที่น่าทึ่งได้ในอนาคต",
-          "tip": "เน้นเสียงหนักที่พยางค์แรก *ฟิว*-เชอร์"
+          "ipa": "/briːtʃ/",
+          "thaiRead": "*บรีช*",
+          "meaning": "การเจาะระบบ หรือ การละเมิด",
+          "example": "The company suffered a major security breach last week.",
+          "exampleTh": "บริษัทประสบปัญหาการเจาะระบบรักษาความปลอดภัยครั้งใหญ่เมื่อสัปดาห์ที่แล้ว",
+          "tip": "ลงท้ายด้วยเสียง ch ออกเสียง ช ช้าง เบาๆ"
+        },
+        {
+          "word": "system",
+          "pos": "n.",
+          "ipa": "/ˈsɪs.təm/",
+          "thaiRead": "*ซิส*-เทิม",
+          "meaning": "ระบบ",
+          "example": "We need to update our computer system now.",
+          "exampleTh": "เราจำเป็นต้องอัปเดตระบบคอมพิวเตอร์ของเราตอนนี้",
+          "tip": "เน้นเสียงพยางค์แรก 'ซิส' ให้หนักกว่าพยางค์หลัง"
         }
       ],
       "listenTasks": [
         {
-          "sentence": "Everyone is excited about the new gadget launch next year.",
-          "blankWord": "gadget",
-          "thai": "ทุกคนตื่นเต้นกับการเปิดตัวแกดเจ็ตใหม่ในปีหน้า",
+          "sentence": "Hackers tried to hack the main computer network.",
+          "blankWord": "hack",
+          "thai": "แฮกเกอร์พยายามเจาะระบบเครือข่ายคอมพิวเตอร์หลัก",
           "options": [
-            "launch",
-            "gadget",
-            "screen",
-            "future"
+            "breach",
+            "hack",
+            "system",
+            "steal"
           ]
         },
         {
-          "sentence": "The big company will launch a new phone tomorrow.",
-          "blankWord": "launch",
-          "thai": "บริษัทใหญ่จะเปิดตัวโทรศัพท์มือถือเครื่องใหม่ในวันพรุ่งนี้",
+          "sentence": "Do not steal important information from the company.",
+          "blankWord": "steal",
+          "thai": "อย่าขโมยข้อมูลสำคัญไปจากบริษัท",
           "options": [
-            "future",
-            "screen",
-            "gadget",
-            "launch"
+            "hack",
+            "system",
+            "breach",
+            "steal"
           ]
         },
         {
-          "sentence": "You need to clean your phone screen every day.",
-          "blankWord": "screen",
-          "thai": "คุณต้องทำความสะอาดหน้าจอโทรศัพท์ทุกวัน",
+          "sentence": "The system was damaged by a dangerous virus.",
+          "blankWord": "system",
+          "thai": "ระบบได้รับความเสียหายจากไวรัสอันตราย",
           "options": [
-            "future",
-            "gadget",
-            "launch",
-            "screen"
+            "system",
+            "breach",
+            "hack",
+            "steal"
           ]
         }
       ],
       "speakTasks": [
         {
-          "sentence": "These new gadgets are amazing.",
-          "thai": "อุปกรณ์แกดเจ็ตใหม่เหล่านี้ยอดเยี่ยมมาก",
-          "pronounceTip": "เชื่อมเสียงตัว s จาก new ไปที่ gadgets"
+          "sentence": "Hackers stole important code from Google.",
+          "thai": "แฮกเกอร์ขโมยโค้ดสำคัญไปจาก Google",
+          "pronounceTip": "เน้นเสียงที่คำว่า stole และ Google ให้ชัดเจน"
         },
         {
-          "sentence": "They will launch the product soon.",
-          "thai": "พวกเขาจะเปิดตัวสินค้าเร็วๆ นี้",
-          "pronounceTip": "ออกเสียง -ch ท้ายคำ launch ให้ชัดเจน"
+          "sentence": "Cyber attacks are becoming more common today.",
+          "thai": "การโจมตีทางไซเบอร์กำลังกลายเป็นเรื่องปกติมากขึ้นในปัจจุบัน",
+          "pronounceTip": "คำว่า Cyber ออกเสียงว่า ไซ-เบอร์ โดยเน้นพยางค์แรก"
         },
         {
-          "sentence": "The big screen looks great.",
-          "thai": "หน้าจอขนาดใหญ่นั้นดูดีมาก",
-          "pronounceTip": "ออกเสียง gr- ใน great ให้ชัดเจน"
+          "sentence": "We must protect our advanced systems now.",
+          "thai": "เราต้องปกป้องระบบขั้นสูงของเราตอนนี้",
+          "pronounceTip": "อย่าลืมออกเสียง s ท้ายคำว่า systems"
         }
       ],
-      "imageUrl": "https://api.openverse.org/v1/images/666b1397-31ba-4a94-8bf5-8fa116d2a416/thumb/",
-      "imageCredit": "Photo: atercorv (BY-NC)"
+      "imageUrl": "https://api.openverse.org/v1/images/47cd1b08-7b73-4d1a-bd84-ce7f48156ea4/thumb/",
+      "imageCredit": "Photo: Defence Images (BY-NC)"
     },
     {
-      "id": "daily-2026-12-29-3",
+      "id": "daily-2026-12-30-3",
       "category": "daily",
       "categoryLabel": "ข่าวรายวัน",
       "isDaily": true,
       "source": "NPR News",
-      "sourceUrl": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
-      "publishedDate": "2026-12-29",
-      "addedDate": "2026-12-29",
+      "sourceUrl": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+      "publishedDate": "2026-12-30",
+      "addedDate": "2026-12-30",
       "level": "B1",
-      "topic": "Cubans Celebrate US Military Strike",
-      "topicTh": "ชาวคิวบาในฟลอริดาดีใจกับการโจมตีของสหรัฐฯ",
-      "root": "REJOICE",
+      "topic": "Global Reactions to US Strikes",
+      "topicTh": "ปฏิกิริยาทั่วโลกต่อการโจมตีของสหรัฐฯ",
+      "root": "CONDEMN",
       "icon": "📰",
-      "imageQuery": "street celebration flags",
-      "rootMeaning": "ดีใจอย่างมาก / เฉลิมฉลอง",
-      "newsSummary": "Hundreds of Cubans gathered in Miami to celebrate a U.S. strike in Cuba. Many hope this action will lead to political change.",
-      "newsSummaryTh": "ชาวคิวบาหลายร้อยคนมารวมตัวกันที่เมืองไมอามีเพื่อฉลองการโจมตีของสหรัฐฯ ในคิวบา หลายคนหวังว่าการกระทำนี้จะนำไปสู่ความเปลี่ยนแปลงทางการเมือง",
-      "rootTip": "จำคำว่า rejoice เหมือน 're-joy' (มีความสุขอีกครั้ง) แปลว่า ดีใจอย่างยิ่ง",
+      "imageQuery": "news flag crowd",
+      "rootMeaning": "ประณาม / วิจารณ์อย่างหนัก",
+      "newsSummary": "The United Nations criticized the recent U.S. military strikes on Cuba. Many international leaders agree with the UN, but people in Miami support the actions.",
+      "newsSummaryTh": "องค์การสหประชาชาติออกมาประณามการโจมตีทางทหารของสหรัฐฯ ในคิวบา ผู้นำนานาชาติหลายคนเห็นพ้องกับ UN แต่ประชาชนในไมอามีกลับสนับสนุนการกระทำนี้",
+      "rootTip": "คำว่า condemn เป็นกริยาแปลว่าประณาม มักพบในข่าวการเมืองหรือการต่างประเทศ",
       "family": [
         {
-          "word": "rejoice",
+          "word": "condemn",
           "pos": "v.",
-          "ipa": "/rɪˈdʒɔɪs/",
-          "thaiRead": "รี-*จอยส์*",
-          "meaning": "ดีใจอย่างยิ่ง, เฉลิมฉลอง",
-          "example": "People rejoice when they hear the good news today.",
-          "exampleTh": "ผู้คนต่างยินดีอย่างยิ่งเมื่อได้ยินข่าวดีในวันนี้",
-          "tip": "ออกเสียง /dʒ/ ให้ชัดเจนเหมือน จ จาน"
+          "ipa": "/kənˈdem/",
+          "thaiRead": "คัน-*เด็ม*",
+          "meaning": "ประณาม, วิจารณ์อย่างหนัก",
+          "example": "Many world leaders condemn the violent attack today.",
+          "exampleTh": "ผู้นำโลกหลายคนประณามการโจมตีที่รุนแรงในวันนี้",
+          "tip": "ตัว m ท้ายคำออกเสียง ม ม้า และไม่ออกเสียงตัว n ด้านหลัง"
         },
         {
-          "word": "glimmer",
+          "word": "criticism",
           "pos": "n.",
-          "ipa": "/ˈɡlɪm.ər/",
-          "thaiRead": "*กลิ้ม*-เมอร์",
-          "meaning": "ประกายเล็กๆ (ของแสงหรือความหวัง)",
-          "example": "We saw a glimmer of hope during the tough times.",
-          "exampleTh": "พวกเราได้เห็นประกายแห่งความหวังในช่วงเวลาที่ยากลำบาก",
-          "tip": "สำนวน a glimmer of hope หมายถึง ประกายความหวังเล็กๆ"
+          "ipa": "/ˈkrɪt.ɪ.sɪ.zəm/",
+          "thaiRead": "*คริท*-ติ-สิ-ซึม",
+          "meaning": "การวิพากษ์วิจารณ์",
+          "example": "The government faced heavy criticism for their new policy.",
+          "exampleTh": "รัฐบาลเผชิญกับการวิพากษ์วิจารณ์อย่างหนักเกี่ยวกับนโยบายใหม่",
+          "tip": "เน้นเสียงหนักที่พยางค์แรก คริท"
         },
         {
-          "word": "despair",
-          "pos": "v.",
-          "ipa": "/dɪˈspeər/",
-          "thaiRead": "ดิ-*สแปร์*",
-          "meaning": "สิ้นหวัง, หมดหวัง",
-          "example": "Do not despair even when things look very hard.",
-          "exampleTh": "อย่าเพิ่งสิ้นหวังแม้ว่าสิ่งต่างๆ ดูยากลำบากมากก็ตาม",
-          "tip": "เน้นเสียงหนักที่พยางค์หลัง (สแปร์)"
-        },
-        {
-          "word": "diaspora",
+          "word": "strike",
           "pos": "n.",
-          "ipa": "/daɪˈæs.pər.ə/",
-          "thaiRead": "ได-*แอส*-เพอ-ระ",
-          "meaning": "กลุ่มคนที่ย้ายไปตั้งรกรากต่างแดน",
-          "example": "The Cuban diaspora in Florida gathered to celebrate together.",
-          "exampleTh": "กลุ่มชาวคิวบาในฟลอริดามารวมตัวกันเพื่อเฉลิมฉลองด้วยกัน",
-          "tip": "หมายถึงกลุ่มคนเชื้อชาติเดียวกันที่ย้ายไปอยู่นอกประเทศบ้านเกิด"
+          "ipa": "/straɪk/",
+          "thaiRead": "*สไตรค์*",
+          "meaning": "การโจมตีทางทหาร",
+          "example": "The military launched a sudden strike on the enemy base.",
+          "exampleTh": "กองทัพเปิดการโจมตีอย่างฉับพลันที่ฐานของศัตรู",
+          "tip": "ออกเสียง k เบาๆ ในคอตอนท้ายคำ"
+        },
+        {
+          "word": "reaction",
+          "pos": "n.",
+          "ipa": "/riˈæk.ʃən/",
+          "thaiRead": "รี-*แอ็ค*-ชัน",
+          "meaning": "ปฏิกิริยาตอบรับ",
+          "example": "People had a strong reaction to the news story.",
+          "exampleTh": "ผู้คนมีปฏิกิริยาตอบรับอย่างรุนแรงต่อรายงานข่าวนั้น",
+          "tip": "คำว่า tion ลงท้าย ออกเสียงว่า ชัน"
         }
       ],
       "listenTasks": [
         {
-          "sentence": "People rejoice when they hear the good news today.",
-          "blankWord": "rejoice",
-          "thai": "ผู้คนต่างยินดีอย่างยิ่งเมื่อได้ยินข่าวดีในวันนี้",
+          "sentence": "World leaders condemn the military action in the country.",
+          "blankWord": "condemn",
+          "thai": "ผู้นำโลกประณามการกระทำทางทหารในประเทศนั้น",
           "options": [
-            "despair",
-            "glimmer",
-            "diaspora",
-            "rejoice"
+            "reaction",
+            "criticism",
+            "strike",
+            "condemn"
           ]
         },
         {
-          "sentence": "We saw a glimmer of hope during the tough times.",
-          "blankWord": "glimmer",
-          "thai": "พวกเราได้เห็นประกายแห่งความหวังในช่วงเวลาที่ยากลำบาก",
+          "sentence": "The new report caused a strong reaction from citizens.",
+          "blankWord": "reaction",
+          "thai": "รายงานฉบับใหม่ทำให้เกิดปฏิกิริยาตอบรับอย่างรุนแรงจากประชาชน",
           "options": [
-            "rejoice",
-            "glimmer",
-            "diaspora",
-            "despair"
+            "strike",
+            "reaction",
+            "condemn",
+            "criticism"
           ]
         },
         {
-          "sentence": "Do not despair even when things look very hard.",
-          "blankWord": "despair",
-          "thai": "อย่าเพิ่งสิ้นหวังแม้ว่าสิ่งต่างๆ ดูยากลำบากมากก็ตาม",
+          "sentence": "The army carried out a strike early this morning.",
+          "blankWord": "strike",
+          "thai": "กองทัพได้ทำการโจมตีเมื่อเช้าตรู่วันนี้",
           "options": [
-            "glimmer",
-            "despair",
-            "diaspora",
-            "rejoice"
+            "condemn",
+            "strike",
+            "reaction",
+            "criticism"
           ]
         }
       ],
       "speakTasks": [
         {
-          "sentence": "Cubans in Miami gathered to celebrate the news.",
-          "thai": "ชาวคิวบาในไมอามีมารวมตัวกันเพื่อฉลองข่าวนี้",
-          "pronounceTip": "เน้นเสียงหนักที่คำว่า Mi-AM-i และ cel-e-brate"
+          "sentence": "The UN condemned the recent military strikes.",
+          "thai": "ยูเอ็นประณามการโจมตีทางทหารเมื่อเร็วๆ นี้",
+          "pronounceTip": "ออกเสียง condemned เป็น คัน-เด็มด์ มีเสียง d เบาๆ ท้ายคำ"
         },
         {
-          "sentence": "They see a glimmer of hope for change.",
-          "thai": "พวกเขาเห็นประกายแห่งความหวังสำหรับการเปลี่ยนแปลง",
-          "pronounceTip": "คำว่า glimmer ออกเสียง กลิ้ม-เมอร์ แบบรวดเร็ว"
+          "sentence": "People in Miami cheered for the news.",
+          "thai": "ผู้คนในไมอามีโห่ร้องดีใจกับข่าวนั้น",
+          "pronounceTip": "คำว่า cheered ออกเสียง เชียร์ด มีเสียง d ต่อท้าย"
         },
         {
-          "sentence": "Many people wish for a better political future.",
-          "thai": "หลายคนหวังอยากเห็นอนาคตทางการเมืองที่ดีขึ้น",
-          "pronounceTip": "ลงท้ายคำว่า wish ด้วยเสียง sh ให้ชัดเจน"
+          "sentence": "Different countries have very different views on this.",
+          "thai": "ประเทศต่างๆ มีมุมมองที่แตกต่างกันมากในเรื่องนี้",
+          "pronounceTip": "เน้นเสียงหนักที่ dif ในคำว่า different (ดิฟ-เฟรินท์)"
         }
       ],
-      "imageUrl": "https://api.openverse.org/v1/images/b9db8674-ecea-4b26-8ff6-26393fc1b2d6/thumb/",
-      "imageCredit": "Photo: MikeWu (BY-NC-SA)"
+      "imageUrl": "https://api.openverse.org/v1/images/1e00f2c6-fd45-410e-92a3-a54bfe096530/thumb/",
+      "imageCredit": "Photo: “Caveman Chuck” Coker (BY-ND)"
     }
   ]
 }
