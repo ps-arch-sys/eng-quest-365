@@ -1,354 +1,355 @@
 {
-  "updatedAt": "2026-12-30",
-  "updatedAtIso": "2026-12-30T10:14:33+07:00",
+  "updatedAt": "2026-12-31",
+  "updatedAtIso": "2026-12-31T10:24:24+07:00",
   "generator": "rss-gemini",
   "lessons": [
     {
-      "id": "daily-2026-12-30-1",
+      "id": "daily-2026-12-31-1",
       "category": "daily",
       "categoryLabel": "ข่าวรายวัน",
       "isDaily": true,
       "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "publishedDate": "2026-12-30",
-      "addedDate": "2026-12-30",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "publishedDate": "2026-12-31",
+      "addedDate": "2026-12-31",
       "level": "B1",
-      "topic": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-      "topicTh": "สหรัฐฯ ปกป้องการโจมตีคิวบา หลังจากการวิพากษ์วิจารณ์อย่างดุเดือดจากจีนและรัสเซียในการประชุมฉุกเฉินของสหประชาชาติ",
-      "root": "DEFENDS",
+      "topic": "Ukraine Russia Ceasefire",
+      "topicTh": "ข้อตกลงหยุดยิงรัสเซียยูเครน",
+      "root": "CEASEFIRE",
       "icon": "📰",
-      "imageUrl": "https://api.openverse.org/v1/images/f22d64e6-01c8-43a4-a1ee-a8d69cd1b627/thumb/",
-      "imageCredit": "Photo: pasukaru76 (CC0)",
-      "rootMeaning": "สหรัฐฯ ปกป้องการโจมตีคิวบา หลังจากการวิพากษ์วิจารณ์อย่างดุเดือดจากจีนและรัสเซียในการประชุมฉุกเฉินของสหประชาชาติ",
-      "newsSummary": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting. UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-      "newsSummaryTh": "สหรัฐฯ ปกป้องการโจมตีคิวบา หลังจากการวิพากษ์วิจารณ์อย่างดุเดือดจากจีนและรัสเซียในการประชุมฉุกเฉินของสหประชาชาติ",
-      "rootTip": "ข่าวประจำวันจาก BBC World",
+      "imageQuery": "peace flag white dove",
+      "rootMeaning": "การหยุดยิงชั่วคราว",
+      "newsSummary": "A new 48-hour ceasefire between Ukraine and Russia has started. This New Year truce will stay in place until January first.",
+      "newsSummaryTh": "การหยุดยิง 48 ชั่วโมงครั้งใหม่ระหว่างยูเครนและรัสเซียได้เริ่มขึ้นแล้ว การพักรบช่วงปีใหม่นี้จะมีผลจนถึงวันที่ 1 มกราคม",
+      "rootTip": "คำว่า ceasefire มาจาก cease (หยุด) และ fire (การยิง) รวมกันแปลว่า การหยุดยิง",
       "family": [
         {
-          "word": "defends",
-          "pos": "v.",
-          "ipa": "/defends/",
-          "thaiRead": "",
-          "meaning": "ปกป้อง",
-          "example": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-          "exampleTh": "อันโตนิโอ กูเตอร์เรส เลขาธิการสหประชาชาติกล่าวหาสหรัฐฯ ละเมิดกฎหมายระหว่างประเทศด้วยการนัดหยุดงาน",
-          "tip": "คำศัพท์จากข่าว BBC World วันนี้ แตะฟังเสียงแล้วพูดตามครับ"
-        },
-        {
-          "word": "attack",
+          "word": "ceasefire",
           "pos": "n.",
-          "ipa": "/əˈtæk/",
-          "thaiRead": "",
-          "meaning": "จู่โจม",
-          "example": "They claimed the censorship of the article was an attack on free speech.",
-          "exampleTh": "พวกเขาอ้างว่าการเซ็นเซอร์บทความนี้เป็นการโจมตีเสรีภาพในการพูด",
-          "tip": "คำศัพท์จากข่าว BBC World วันนี้ แตะฟังเสียงแล้วพูดตามครับ"
+          "ipa": "/ˈsiːs.faɪər/",
+          "thaiRead": "ซีส์-*ฟายร์*",
+          "meaning": "การหยุดยิง",
+          "example": "Both countries agreed to a short ceasefire during the holiday.",
+          "exampleTh": "ทั้งสองประเทศเห็นพ้องให้มีการหยุดยิงชั่วคราวในช่วงวันหยุด",
+          "tip": "เน้นเสียงหนักที่พยางค์แรกให้ชัดเจน"
         },
         {
-          "word": "fierce",
-          "pos": "adj.",
-          "ipa": "/fɪəs/",
-          "thaiRead": "",
-          "meaning": "ดุร้าย",
-          "example": "A fierce storm battered the coast.",
-          "exampleTh": "พายุรุนแรงพัดถล่มชายฝั่ง",
-          "tip": "คำศัพท์จากข่าว BBC World วันนี้ แตะฟังเสียงแล้วพูดตามครับ"
-        },
-        {
-          "word": "criticism",
+          "word": "truce",
           "pos": "n.",
-          "ipa": "/ˈkɹɪtɪsɪzəm/",
-          "thaiRead": "",
-          "meaning": "การวิพากษ์วิจารณ์",
-          "example": "The politician received a lot of public criticism for his controversial stance on the issue.",
-          "exampleTh": "นักการเมืองรายนี้ได้รับการวิพากษ์วิจารณ์จากสาธารณชนมากมายเกี่ยวกับจุดยืนที่ขัดแย้งในประเด็นนี้",
-          "tip": "คำศัพท์จากข่าว BBC World วันนี้ แตะฟังเสียงแล้วพูดตามครับ"
-        }
-      ],
-      "listenTasks": [
-        {
-          "sentence": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting.",
-          "blankWord": "defends",
-          "thai": "สหรัฐฯ ปกป้องการโจมตีคิวบา หลังจากการวิพากษ์วิจารณ์อย่างดุเดือดจากจีนและรัสเซียในการประชุมฉุกเฉินของสหประชาชาติ",
-          "options": [
-            "attack",
-            "fierce",
-            "criticism",
-            "defends"
-          ]
-        },
-        {
-          "sentence": "They claimed the censorship of the article was an attack on free speech.",
-          "blankWord": "attack",
-          "thai": "พวกเขาอ้างว่าการเซ็นเซอร์บทความนี้เป็นการโจมตีเสรีภาพในการพูด",
-          "options": [
-            "defends",
-            "criticism",
-            "attack",
-            "fierce"
-          ]
-        },
-        {
-          "sentence": "A fierce storm battered the coast.",
-          "blankWord": "fierce",
-          "thai": "พายุรุนแรงพัดถล่มชายฝั่ง",
-          "options": [
-            "criticism",
-            "defends",
-            "fierce",
-            "attack"
-          ]
-        }
-      ],
-      "speakTasks": [
-        {
-          "sentence": "US defends attack on Cuba after fierce criticism from China and Russia.",
-          "thai": "สหรัฐฯ ปกป้องการโจมตีคิวบา หลังจากการวิพากษ์วิจารณ์อย่างรุนแรงจากจีนและรัสเซีย",
-          "pronounceTip": "กดฟังเสียงช้า 0.7x แล้วเน้นออกเสียงท้ายคำให้ชัดครับ"
-        },
-        {
-          "sentence": "US defends attack on Cuba after fierce criticism from China and Russia.",
-          "thai": "สหรัฐฯ ปกป้องการโจมตีคิวบา หลังจากการวิพากษ์วิจารณ์อย่างรุนแรงจากจีนและรัสเซีย",
-          "pronounceTip": "กดฟังเสียงช้า 0.7x แล้วเน้นออกเสียงท้ายคำให้ชัดครับ"
-        },
-        {
-          "sentence": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-          "thai": "อันโตนิโอ กูเตอร์เรส เลขาธิการสหประชาชาติกล่าวหาสหรัฐฯ ละเมิดกฎหมายระหว่างประเทศด้วยการนัดหยุดงาน",
-          "pronounceTip": "กดฟังเสียงช้า 0.7x แล้วเน้นออกเสียงท้ายคำให้ชัดครับ"
-        }
-      ]
-    },
-    {
-      "id": "daily-2026-12-30-2",
-      "category": "daily",
-      "categoryLabel": "ข่าวรายวัน",
-      "isDaily": true,
-      "source": "BBC Tech",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "publishedDate": "2026-12-30",
-      "addedDate": "2026-12-30",
-      "level": "B1",
-      "topic": "Google AI Code Stolen",
-      "topicTh": "โค้ด AI ของ Google ถูกขโมย",
-      "root": "HACK",
-      "icon": "📰",
-      "imageQuery": "computer hacker security",
-      "rootMeaning": "การเจาะระบบคอมพิวเตอร์",
-      "newsSummary": "Google reported that hackers stole its advanced AI code during Christmas. This breach is part of a new wave of cyber-attacks targeting AI systems.",
-      "newsSummaryTh": "Google รายงานว่าแฮกเกอร์ได้ขโมยโค้ด AI ขั้นสูงไปในช่วงคริสต์มาส การเจาะระบบครั้งนี้เป็นส่วนหนึ่งของคลื่นการโจมตีทางไซเบอร์ที่มุ่งเป้าไปที่ระบบ AI",
-      "rootTip": "คำว่า Hack หมายถึงการแอบเจาะเข้าเครื่องคอมพิวเตอร์หรือระบบข้อมูลโดยไม่ได้รับอนุญาต",
-      "family": [
-        {
-          "word": "hack",
-          "pos": "v.",
-          "ipa": "/hæk/",
-          "thaiRead": "*แฮก*",
-          "meaning": "เจาะระบบคอมพิวเตอร์",
-          "example": "Someone tried to hack into my personal account yesterday.",
-          "exampleTh": "มีคนพยายามจะเจาะเข้าบัญชีส่วนตัวของฉันเมื่อวานนี้",
-          "tip": "ออกเสียงตัว k สั้นๆ ท้ายคำว่า แฮก"
-        },
-        {
-          "word": "steal",
-          "pos": "v.",
-          "ipa": "/stiːl/",
-          "thaiRead": "*สตีล*",
-          "meaning": "ขโมย",
-          "example": "It is wrong to steal someone else's work.",
-          "exampleTh": "มันไม่ถูกต้องที่จะขโมยผลงานของคนอื่น",
-          "tip": "ออกเสียงสระอียาวและแตะปลายลิ้นที่ฟันบนสำหรับตัว l"
-        },
-        {
-          "word": "breach",
-          "pos": "n.",
-          "ipa": "/briːtʃ/",
-          "thaiRead": "*บรีช*",
-          "meaning": "การเจาะระบบ หรือ การละเมิด",
-          "example": "The company suffered a major security breach last week.",
-          "exampleTh": "บริษัทประสบปัญหาการเจาะระบบรักษาความปลอดภัยครั้งใหญ่เมื่อสัปดาห์ที่แล้ว",
-          "tip": "ลงท้ายด้วยเสียง ch ออกเสียง ช ช้าง เบาๆ"
-        },
-        {
-          "word": "system",
-          "pos": "n.",
-          "ipa": "/ˈsɪs.təm/",
-          "thaiRead": "*ซิส*-เทิม",
-          "meaning": "ระบบ",
-          "example": "We need to update our computer system now.",
-          "exampleTh": "เราจำเป็นต้องอัปเดตระบบคอมพิวเตอร์ของเราตอนนี้",
-          "tip": "เน้นเสียงพยางค์แรก 'ซิส' ให้หนักกว่าพยางค์หลัง"
-        }
-      ],
-      "listenTasks": [
-        {
-          "sentence": "Hackers tried to hack the main computer network.",
-          "blankWord": "hack",
-          "thai": "แฮกเกอร์พยายามเจาะระบบเครือข่ายคอมพิวเตอร์หลัก",
-          "options": [
-            "breach",
-            "hack",
-            "system",
-            "steal"
-          ]
-        },
-        {
-          "sentence": "Do not steal important information from the company.",
-          "blankWord": "steal",
-          "thai": "อย่าขโมยข้อมูลสำคัญไปจากบริษัท",
-          "options": [
-            "hack",
-            "system",
-            "breach",
-            "steal"
-          ]
-        },
-        {
-          "sentence": "The system was damaged by a dangerous virus.",
-          "blankWord": "system",
-          "thai": "ระบบได้รับความเสียหายจากไวรัสอันตราย",
-          "options": [
-            "system",
-            "breach",
-            "hack",
-            "steal"
-          ]
-        }
-      ],
-      "speakTasks": [
-        {
-          "sentence": "Hackers stole important code from Google.",
-          "thai": "แฮกเกอร์ขโมยโค้ดสำคัญไปจาก Google",
-          "pronounceTip": "เน้นเสียงที่คำว่า stole และ Google ให้ชัดเจน"
-        },
-        {
-          "sentence": "Cyber attacks are becoming more common today.",
-          "thai": "การโจมตีทางไซเบอร์กำลังกลายเป็นเรื่องปกติมากขึ้นในปัจจุบัน",
-          "pronounceTip": "คำว่า Cyber ออกเสียงว่า ไซ-เบอร์ โดยเน้นพยางค์แรก"
-        },
-        {
-          "sentence": "We must protect our advanced systems now.",
-          "thai": "เราต้องปกป้องระบบขั้นสูงของเราตอนนี้",
-          "pronounceTip": "อย่าลืมออกเสียง s ท้ายคำว่า systems"
-        }
-      ],
-      "imageUrl": "https://api.openverse.org/v1/images/47cd1b08-7b73-4d1a-bd84-ce7f48156ea4/thumb/",
-      "imageCredit": "Photo: Defence Images (BY-NC)"
-    },
-    {
-      "id": "daily-2026-12-30-3",
-      "category": "daily",
-      "categoryLabel": "ข่าวรายวัน",
-      "isDaily": true,
-      "source": "NPR News",
-      "sourceUrl": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
-      "publishedDate": "2026-12-30",
-      "addedDate": "2026-12-30",
-      "level": "B1",
-      "topic": "Global Reactions to US Strikes",
-      "topicTh": "ปฏิกิริยาทั่วโลกต่อการโจมตีของสหรัฐฯ",
-      "root": "CONDEMN",
-      "icon": "📰",
-      "imageQuery": "news flag crowd",
-      "rootMeaning": "ประณาม / วิจารณ์อย่างหนัก",
-      "newsSummary": "The United Nations criticized the recent U.S. military strikes on Cuba. Many international leaders agree with the UN, but people in Miami support the actions.",
-      "newsSummaryTh": "องค์การสหประชาชาติออกมาประณามการโจมตีทางทหารของสหรัฐฯ ในคิวบา ผู้นำนานาชาติหลายคนเห็นพ้องกับ UN แต่ประชาชนในไมอามีกลับสนับสนุนการกระทำนี้",
-      "rootTip": "คำว่า condemn เป็นกริยาแปลว่าประณาม มักพบในข่าวการเมืองหรือการต่างประเทศ",
-      "family": [
-        {
-          "word": "condemn",
-          "pos": "v.",
-          "ipa": "/kənˈdem/",
-          "thaiRead": "คัน-*เด็ม*",
-          "meaning": "ประณาม, วิจารณ์อย่างหนัก",
-          "example": "Many world leaders condemn the violent attack today.",
-          "exampleTh": "ผู้นำโลกหลายคนประณามการโจมตีที่รุนแรงในวันนี้",
-          "tip": "ตัว m ท้ายคำออกเสียง ม ม้า และไม่ออกเสียงตัว n ด้านหลัง"
-        },
-        {
-          "word": "criticism",
-          "pos": "n.",
-          "ipa": "/ˈkrɪt.ɪ.sɪ.zəm/",
-          "thaiRead": "*คริท*-ติ-สิ-ซึม",
-          "meaning": "การวิพากษ์วิจารณ์",
-          "example": "The government faced heavy criticism for their new policy.",
-          "exampleTh": "รัฐบาลเผชิญกับการวิพากษ์วิจารณ์อย่างหนักเกี่ยวกับนโยบายใหม่",
-          "tip": "เน้นเสียงหนักที่พยางค์แรก คริท"
+          "ipa": "/truːs/",
+          "thaiRead": "*ทรูส์*",
+          "meaning": "การสงบศึก / การพักรบ",
+          "example": "The temporary truce brings hope for peace in the region.",
+          "exampleTh": "การพักรบชั่วคราวนี้นำความหวังเรื่องสันติภาพมาสู่ภูมิภาค",
+          "tip": "ออกเสียงตัว s ท้ายคำเบาๆ"
         },
         {
           "word": "strike",
           "pos": "n.",
           "ipa": "/straɪk/",
           "thaiRead": "*สไตรค์*",
-          "meaning": "การโจมตีทางทหาร",
-          "example": "The military launched a sudden strike on the enemy base.",
-          "exampleTh": "กองทัพเปิดการโจมตีอย่างฉับพลันที่ฐานของศัตรู",
-          "tip": "ออกเสียง k เบาๆ ในคอตอนท้ายคำ"
+          "meaning": "การโจมตี / การจู่โจม",
+          "example": "The city suffered heavy strikes from missiles yesterday.",
+          "exampleTh": "เมืองนี้ได้รับความเสียหายหนักจากการโจมตีด้วยขีปนาวุธเมื่อวานนี้",
+          "tip": "ระวังการออกเสียง str ควบกล้ำให้ชัดเจน"
         },
         {
-          "word": "reaction",
+          "word": "evening",
           "pos": "n.",
-          "ipa": "/riˈæk.ʃən/",
-          "thaiRead": "รี-*แอ็ค*-ชัน",
-          "meaning": "ปฏิกิริยาตอบรับ",
-          "example": "People had a strong reaction to the news story.",
-          "exampleTh": "ผู้คนมีปฏิกิริยาตอบรับอย่างรุนแรงต่อรายงานข่าวนั้น",
-          "tip": "คำว่า tion ลงท้าย ออกเสียงว่า ชัน"
+          "ipa": "/ˈiːv.nɪŋ/",
+          "thaiRead": "*อีฟ*-นิ่ง",
+          "meaning": "ช่วงเย็น",
+          "example": "They will meet again in the evening to talk more.",
+          "exampleTh": "พวกเขาจะกลับมาพบกันอีกครั้งในช่วงเย็นเพื่อพูดคุยเพิ่มเติม",
+          "tip": "เน้นเสียงที่พยางค์แรก 'อีฟ'"
         }
       ],
       "listenTasks": [
         {
-          "sentence": "World leaders condemn the military action in the country.",
-          "blankWord": "condemn",
-          "thai": "ผู้นำโลกประณามการกระทำทางทหารในประเทศนั้น",
+          "sentence": "The short ceasefire will continue until the first of January.",
+          "blankWord": "ceasefire",
+          "thai": "การหยุดยิงชั่วคราวดังกล่าวจะดำเนินต่อไปจนถึงวันที่หนึ่งของเดือนมกราคม",
           "options": [
-            "reaction",
-            "criticism",
+            "truce",
+            "ceasefire",
             "strike",
-            "condemn"
+            "evening"
           ]
         },
         {
-          "sentence": "The new report caused a strong reaction from citizens.",
-          "blankWord": "reaction",
-          "thai": "รายงานฉบับใหม่ทำให้เกิดปฏิกิริยาตอบรับอย่างรุนแรงจากประชาชน",
+          "sentence": "This new truce brings a little hope to the people.",
+          "blankWord": "truce",
+          "thai": "การพักรบครั้งใหม่นี้นำความหวังเล็กๆ มาให้ผู้คน",
           "options": [
-            "strike",
-            "reaction",
-            "condemn",
-            "criticism"
+            "truce",
+            "evening",
+            "ceasefire",
+            "strike"
           ]
         },
         {
-          "sentence": "The army carried out a strike early this morning.",
+          "sentence": "They heard a loud strike near the border this morning.",
           "blankWord": "strike",
-          "thai": "กองทัพได้ทำการโจมตีเมื่อเช้าตรู่วันนี้",
+          "thai": "พวกเขาได้ยินเสียงการโจมตีดังสนั่นใกล้ชายแดนเมื่อเช้านี้",
           "options": [
-            "condemn",
+            "evening",
+            "ceasefire",
             "strike",
-            "reaction",
-            "criticism"
+            "truce"
           ]
         }
       ],
       "speakTasks": [
         {
-          "sentence": "The UN condemned the recent military strikes.",
-          "thai": "ยูเอ็นประณามการโจมตีทางทหารเมื่อเร็วๆ นี้",
-          "pronounceTip": "ออกเสียง condemned เป็น คัน-เด็มด์ มีเสียง d เบาๆ ท้ายคำ"
+          "sentence": "A new ceasefire starts today.",
+          "thai": "การหยุดยิงครั้งใหม่เริ่มต้นวันนี้",
+          "pronounceTip": "ออกเสียงคำว่า ceasefire ให้หนักแน่นที่พยางค์แรก"
         },
         {
-          "sentence": "People in Miami cheered for the news.",
-          "thai": "ผู้คนในไมอามีโห่ร้องดีใจกับข่าวนั้น",
-          "pronounceTip": "คำว่า cheered ออกเสียง เชียร์ด มีเสียง d ต่อท้าย"
+          "sentence": "The truce lasts for two days.",
+          "thai": "การพักรบกินเวลาสองวัน",
+          "pronounceTip": "ออกเสียงตัว s ท้ายคำว่า truce ให้ชัดเจน"
         },
         {
-          "sentence": "Different countries have very different views on this.",
-          "thai": "ประเทศต่างๆ มีมุมมองที่แตกต่างกันมากในเรื่องนี้",
-          "pronounceTip": "เน้นเสียงหนักที่ dif ในคำว่า different (ดิฟ-เฟรินท์)"
+          "sentence": "Both sides stopped fighting.",
+          "thai": "ทั้งสองฝ่ายหยุดการต่อสู้แล้ว",
+          "pronounceTip": "เชื่อมเสียงคำว่า sides กับ stopped เข้าด้วยกันเล็กน้อย"
         }
       ],
-      "imageUrl": "https://api.openverse.org/v1/images/1e00f2c6-fd45-410e-92a3-a54bfe096530/thumb/",
-      "imageCredit": "Photo: “Caveman Chuck” Coker (BY-ND)"
+      "imageUrl": "https://api.openverse.org/v1/images/3d8187c9-7795-4687-b4d3-f6dd0448465b/thumb/",
+      "imageCredit": "Photo: Fellowship of Reconciliation (BY-NC)"
+    },
+    {
+      "id": "daily-2026-12-31-2",
+      "category": "daily",
+      "categoryLabel": "ข่าวรายวัน",
+      "isDaily": true,
+      "source": "BBC Tech",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "publishedDate": "2026-12-31",
+      "addedDate": "2026-12-31",
+      "level": "B1",
+      "topic": "Supermarket Cyber Attack Loss",
+      "topicTh": "ซูเปอร์มาร์เก็ตถูกแฮกเกอร์โจมตีเสียหายหนัก",
+      "root": "CYBER-ATTACK",
+      "icon": "📰",
+      "imageQuery": "supermarket building computer security",
+      "rootMeaning": "การโจมตีทางไซเบอร์",
+      "newsSummary": "Australian supermarket giant Woolworths lost millions of dollars. Hackers gained access to their computer systems and forced them to shut down the website.",
+      "newsSummaryTh": "ซูเปอร์มาร์เก็ตยักษ์ใหญ่ของออสเตรเลีย Woolworths สูญเสียเงินหลายล้านดอลลาร์ หลังจากแฮกเกอร์เจาะเข้าระบบคอมพิวเตอร์และบังคับให้ต้องปิดเว็บไซต์",
+      "rootTip": "คำว่า cyber-attack มาจาก cyber (เกี่ยวกับคอมพิวเตอร์) รวมกับ attack (การโจมตี)",
+      "family": [
+        {
+          "word": "attack",
+          "pos": "v.",
+          "ipa": "/əˈtæk/",
+          "thaiRead": "อะ-*แท็ค*",
+          "meaning": "โจมตี",
+          "example": "Hackers always try to attack company computer systems.",
+          "exampleTh": "แฮกเกอร์มักจะพยายามโจมตีระบบคอมพิวเตอร์ของบริษัทเสมอ",
+          "tip": "ออกเสียงเน้นพยางค์หลังแท็คให้ชัดเจน"
+        },
+        {
+          "word": "system",
+          "pos": "n.",
+          "ipa": "/ˈsɪstəm/",
+          "thaiRead": "*ซิส*-เท็ม",
+          "meaning": "ระบบ",
+          "example": "The company needs to protect its computer system now.",
+          "exampleTh": "บริษัทจำเป็นต้องปกป้องระบบคอมพิวเตอร์ของตนเองตอนนี้",
+          "tip": "พยางค์แรกออกเสียงซิส สั้นและเบา"
+        },
+        {
+          "word": "website",
+          "pos": "n.",
+          "ipa": "/ˈwɛbˌsaɪt/",
+          "thaiRead": "*เว็บ*-ไซต์",
+          "meaning": "เว็บไซต์",
+          "example": "They had to shut down the website temporarily.",
+          "exampleTh": "พวกเขาต้องปิดเว็บไซต์เป็นการชั่วคราว",
+          "tip": "คำผสมง่ายๆ ระหว่าง web และ site"
+        },
+        {
+          "word": "cost",
+          "pos": "v.",
+          "ipa": "/kɒst/",
+          "thaiRead": "คอสทิน",
+          "meaning": "มีราคา, สูญเสียเงิน",
+          "example": "The big mistake will cost the company a lot of money.",
+          "exampleTh": "ความผิดพลาดครั้งใหญ่จะทำให้บริษัทเสียเงินจำนวนมาก",
+          "tip": "ใช้พูดถึงมูลค่าความเสียหายหรือราคาของสิ่งของ"
+        }
+      ],
+      "listenTasks": [
+        {
+          "sentence": "Hackers launched a serious cyber attack on the supermarket.",
+          "blankWord": "attack",
+          "thai": "แฮกเกอร์เปิดฉากโจมตีทางไซเบอร์ครั้งใหญ่ใส่ซูเปอร์มาร์เก็ต",
+          "options": [
+            "system",
+            "website",
+            "cost",
+            "attack"
+          ]
+        },
+        {
+          "sentence": "The company had to shut down its website quickly.",
+          "blankWord": "website",
+          "thai": "บริษัทต้องปิดเว็บไซต์ของตนเองอย่างรวดเร็ว",
+          "options": [
+            "cost",
+            "system",
+            "website",
+            "attack"
+          ]
+        },
+        {
+          "sentence": "The computer system was hacked earlier this month.",
+          "blankWord": "system",
+          "thai": "ระบบคอมพิวเตอร์ถูกแฮกเมื่อต้นเดือนนี้",
+          "options": [
+            "website",
+            "system",
+            "cost",
+            "attack"
+          ]
+        }
+      ],
+      "speakTasks": [
+        {
+          "sentence": "Hackers attacked the supermarket website.",
+          "thai": "แฮกเกอร์โจมตีเว็บไซต์ซูเปอร์มาร์เก็ต",
+          "pronounceTip": "เน้นเสียงที่คำว่า attacked ให้หนักแน่น"
+        },
+        {
+          "sentence": "The cyber attack cost a lot of money.",
+          "thai": "การโจมตีทางไซเบอร์ทำให้เสียเงินจำนวนมาก",
+          "pronounceTip": "ออกเสียงคำว่า cost ให้มีเสียงตัวท (t) เบาๆ ตอนท้าย"
+        },
+        {
+          "sentence": "They had to fix the computer system.",
+          "thai": "พวกเขาต้องซ่อมแซมระบบคอมพิวเตอร์",
+          "pronounceTip": "เชื่อมเสียงคำว่า had to เป็นแฮดทู"
+        }
+      ],
+      "imageUrl": "",
+      "imageCredit": ""
+    },
+    {
+      "id": "daily-2026-12-31-3",
+      "category": "daily",
+      "categoryLabel": "ข่าวรายวัน",
+      "isDaily": true,
+      "source": "NPR News",
+      "sourceUrl": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
+      "publishedDate": "2026-12-31",
+      "addedDate": "2026-12-31",
+      "level": "B1",
+      "topic": "Report on Ranch Abuse",
+      "topicTh": "รายงานข่าวการล่วงละเมิดที่ฟาร์ม",
+      "root": "INVESTIGATION",
+      "icon": "📰",
+      "imageQuery": "ranch house desert landscape",
+      "rootMeaning": "การสืบสวนสอบสวน",
+      "newsSummary": "A new report shows that poor legal checks allowed a criminal to abuse people at his ranch in New Mexico. Officials are now working to understand why this happened.",
+      "newsSummaryTh": "รายงานใหม่เผยว่าการตรวจสอบทางกฎหมายที่หละหลวมทำให้คนร้ายล่วงละเมิดผู้คนในฟาร์มที่นิวเม็กซิโกได้ เจ้าหน้าที่กำลังหาคำตอบว่าเหตุใดจึงเกิดเรื่องนี้ขึ้น",
+      "rootTip": "คำว่า Investigation หมายถึงการสืบสวน ซึ่งมักใช้บ่อยในข่าวรายงานพิเศษและคดีสำคัญ",
+      "family": [
+        {
+          "word": "report",
+          "pos": "n.",
+          "ipa": "/rɪˈpɔːrt/",
+          "thaiRead": "ริ-*พอร์ต*",
+          "meaning": "รายงาน",
+          "example": "The new report shows important facts about the case.",
+          "exampleTh": "รายงานชิ้นใหม่แสดงข้อเท็จจริงที่สำคัญเกี่ยวกับคดีนี้",
+          "tip": "ออกเสียงพยางค์หลังให้ชัดเจน"
+        },
+        {
+          "word": "abuse",
+          "pos": "n.",
+          "ipa": "/əˈbjuːz/",
+          "thaiRead": "เออะ-*บิวส์*",
+          "meaning": "การล่วงละเมิด",
+          "example": "We must stop abuse in our community.",
+          "exampleTh": "เราต้องหยุดการล่วงละเมิดในชุมชนของเรา",
+          "tip": "ลงท้ายด้วยเสียง /z/ ให้สนิท"
+        },
+        {
+          "word": "investigation",
+          "pos": "n.",
+          "ipa": "/ɪnˌvestɪˈɡeɪʃən/",
+          "thaiRead": "อิน-*เวส*-ทิ-*เก-ชัน*",
+          "meaning": "การสืบสวน",
+          "example": "The investigation is still ongoing today.",
+          "exampleTh": "การสืบสวนยังคงดำเนินต่อไปในวันนี้",
+          "tip": "คำยาว เน้นเสียงหนักที่พยางค์ เก"
+        },
+        {
+          "word": "failure",
+          "pos": "n.",
+          "ipa": "/ˈfeɪljər/",
+          "thaiRead": "*เฟล*-เยอร์",
+          "meaning": "ความล้มเหลว",
+          "example": "This institutional failure caused big problems.",
+          "exampleTh": "ความล้มเหลวของหน่วยงานนี้ทำให้เกิดปัญหาใหญ่",
+          "tip": "ระวังการออกเสียงควบกล้ำ pl/fl"
+        }
+      ],
+      "listenTasks": [
+        {
+          "sentence": "The new report explains the problem very clearly.",
+          "blankWord": "report",
+          "thai": "รายงานฉบับใหม่อธิบายปัญหาไว้อย่างชัดเจนมาก",
+          "options": [
+            "report",
+            "reason",
+            "result",
+            "record"
+          ]
+        },
+        {
+          "sentence": "An investigation started after the shocking news.",
+          "blankWord": "investigation",
+          "thai": "การสืบสวนเริ่มต้นขึ้นหลังจากข่าวที่น่าตกใจ",
+          "options": [
+            "investigation",
+            "introduction",
+            "information",
+            "interview"
+          ]
+        },
+        {
+          "sentence": "People want to stop all kinds of abuse.",
+          "blankWord": "abuse",
+          "thai": "ผู้คนต้องการหยุดการล่วงละเมิดทุกรูปแบบ",
+          "options": [
+            "advice",
+            "action",
+            "abuse",
+            "access"
+          ]
+        }
+      ],
+      "speakTasks": [
+        {
+          "sentence": "The report explains institutional failure.",
+          "thai": "รายงานอธิบายถึงความล้มเหลวของสถาบัน",
+          "pronounceTip": "เชื่อมเสียงคำว่า report และ explains เข้าด้วยกันเล็กน้อย"
+        },
+        {
+          "sentence": "A new investigation is happening now.",
+          "thai": "การสืบสวนครั้งใหม่กำลังเกิดขึ้นตอนนี้",
+          "pronounceTip": "เน้นเสียงหนักที่คำว่า investigation พยางค์ เก"
+        },
+        {
+          "sentence": "We need to protect people from abuse.",
+          "thai": "เราต้องปกป้องผู้คนจากการล่วงละเมิด",
+          "pronounceTip": "ออกเสียงคำว่า abuse ให้ลงท้ายด้วยเสียง z ชัดเจน"
+        }
+      ],
+      "imageUrl": "https://api.openverse.org/v1/images/42042e63-2b27-4619-9726-331da6ce84e4/thumb/",
+      "imageCredit": "Photo: Grand Canyon NPS (BY)"
     }
   ]
 }

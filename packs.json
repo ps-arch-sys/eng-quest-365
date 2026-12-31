@@ -1,8 +1,236 @@
 {
-  "updatedAt": "2026-12-30",
-  "updatedAtIso": "2026-12-30T10:14:33+07:00",
-  "totalCount": 21,
+  "updatedAt": "2026-12-31",
+  "updatedAtIso": "2026-12-31T10:24:24+07:00",
+  "totalCount": 23,
   "lessons": [
+    {
+      "id": "life-2026-12-31-1",
+      "category": "life",
+      "categoryLabel": "ชีวิตประจำวัน & งาน",
+      "isDaily": false,
+      "source": "Real-Life & Work",
+      "addedDate": "2026-12-31",
+      "level": "A2-B1",
+      "topic": "Shopping, Sizes, Prices, and Receipts",
+      "topicTh": "ช้อปปิ้ง ถามหาไซส์ ราคา ส่วนลด และใบเสร็จ",
+      "root": "HOW MUCH IS THIS?",
+      "icon": "🛍️",
+      "imageQuery": "clothing store shopping bag price tag",
+      "rootMeaning": "นี่ราคาเท่าไหร่คะ/ครับ",
+      "newsSummary": "Customer: Excuse me, do you have this in a medium? Assistant: Yes, let me check the back for you.",
+      "newsSummaryTh": "ลูกค้า: ขอโทษนะคะ มีเสื้อตัวนี้ขนาด M ไหมคะ / พนักงาน: มีค่ะ เดี๋ยวฉันไปเช็คของด้านหลังให้",
+      "rootTip": "เวลาถามราคาหรือไซส์ในต่างประเทศ ใช้เสียงสูงตอนท้ายเล็กน้อยเพื่อให้ฟังดูเป็นมิตรและสุภาพ",
+      "family": [
+        {
+          "word": "Do you have this in",
+          "pos": "phrase",
+          "ipa": "/duː juː hæv ðɪs ɪn/",
+          "thaiRead": "ดู-ยู-*หิฟ*-ดิส-อิน",
+          "meaning": "มี (สินค้าแบบนี้) ในไซส์หรือสี... ไหม",
+          "example": "Do you have this in a large?",
+          "exampleTh": "มีเสื้อตัวนี้ไซส์ L ไหมครับ",
+          "tip": "ตามด้วยไซส์ (small, medium, large) หรือสีได้เลย"
+        },
+        {
+          "word": "Is there a discount",
+          "pos": "phrase",
+          "ipa": "/ɪz ðeər ə ˈdɪskaʊnt/",
+          "thaiRead": "ออส-แธร์-อะ-*ดิส*-เค้าท์",
+          "meaning": "มีส่วนลดไหม",
+          "example": "Is there a discount for paying in cash?",
+          "exampleTh": "จ่ายด้วยเงินสดมีส่วนลดไหมครับ",
+          "tip": "ออกเสียง d เน้นหนักที่พยางค์แรกของ discount"
+        },
+        {
+          "word": "Can I try this on",
+          "pos": "phrase",
+          "ipa": "/kæn aɪ traɪ ðɪs ɒn/",
+          "thaiRead": "แค้น-ไอ-*ทราย*-ดิส-ออน",
+          "meaning": "ลองสวมใส่ดูได้ไหม",
+          "example": "Can I try this jacket on, please?",
+          "exampleTh": "ขอทดลองใส่เสื้อแจ็คเก็ตตัวนี้หน่อยได้ไหมครับ",
+          "tip": "เชื่อมเสียง try กับ on เป็น try-thon"
+        },
+        {
+          "word": "Can I get a receipt",
+          "pos": "phrase",
+          "ipa": "/kæn aɪ ɡet ə rɪˈsiːt/",
+          "thaiRead": "แค้น-ไอ-*เก็ท*-อะ-รี-*ซีท*",
+          "meaning": "ขอใบเสร็จด้วยครับ/ค่ะ",
+          "example": "Can I get a receipt and a bag, please?",
+          "exampleTh": "ขอใบเสร็จกับถุงด้วยครับ",
+          "tip": "ตัว p ใน receipt ไม่ต้องออกเสียง (อ่านว่า รี-ซีท)"
+        }
+      ],
+      "listenTasks": [
+        {
+          "sentence": "Do you have this shirt in a medium size?",
+          "blankWord": "medium size",
+          "thai": "คุณมีเสื้อเชิ้ตตัวนี้ขนาด M ไหม",
+          "options": [
+            "small size",
+            "large size",
+            "extra large",
+            "medium size"
+          ]
+        },
+        {
+          "sentence": "Is there any discount on this item today?",
+          "blankWord": "any discount",
+          "thai": "สินค้าชิ้นนี้มีส่วนลดอะไรบ้างไหมวันนี้",
+          "options": [
+            "any refund",
+            "any receipt",
+            "any discount",
+            "any change"
+          ]
+        },
+        {
+          "sentence": "Can I get a receipt for this purchase?",
+          "blankWord": "a receipt",
+          "thai": "ฉันขอใบเสร็จสำหรับการซื้อครั้งนี้ได้ไหม",
+          "options": [
+            "a bag",
+            "a receipt",
+            "a discount",
+            "a refund"
+          ]
+        }
+      ],
+      "speakTasks": [
+        {
+          "sentence": "How much is this red dress, please?",
+          "thai": "ชุดเดรสสีแดงนี้ราคาเท่าไหร่คะ",
+          "pronounceTip": "ลากเสียงเชื่อม How...much...is...this ให้กลมกลืนกัน"
+        },
+        {
+          "sentence": "Where is the fitting room?",
+          "thai": "ห้องลองเสื้อผ้าอยู่ตรงไหนคะ",
+          "pronounceTip": "เน้นเสียงหนักที่คำว่า fitting และ room"
+        },
+        {
+          "sentence": "Can I pay by credit card?",
+          "thai": "ฉันจ่ายด้วยบัตรเครดิตได้ไหม",
+          "pronounceTip": "ออกเสียง d ท้ายคำ credit เบาๆ แล้วต่อด้วย card"
+        }
+      ],
+      "imageUrl": "https://api.openverse.org/v1/images/5806fcd6-3311-4ffb-933d-47c979c7dc4a/thumb/",
+      "imageCredit": "Photo: World Bank Photo Collection (BY-NC-ND)"
+    },
+    {
+      "id": "media-2026-12-31-1",
+      "category": "media",
+      "categoryLabel": "หนัง & เพลง",
+      "isDaily": false,
+      "source": "Movies & Songs",
+      "addedDate": "2026-12-31",
+      "level": "A2-B1",
+      "topic": "Start a New Chapter Today",
+      "topicTh": "เริ่มต้นบทใหม่ของชีวิตกับบทเพลงอินดี้",
+      "root": "START A NEW CHAPTER",
+      "icon": "🎬",
+      "imageQuery": "indie acoustic guitar sunrise vinyl player mood",
+      "rootMeaning": "เริ่มต้นบทใหม่ของชีวิต",
+      "newsSummary": "A: Are you excited about moving to a new city? B: Yes! It is time to turn the page and start a new chapter.",
+      "newsSummaryTh": "A: ตื่นเต้นไหมที่จะได้ย้ายไปเมืองใหม่? B: ตื่นเต้นสิ! ถึงเวลาต้องเปิดหน้าใหม่และเริ่มต้นบทใหม่ของชีวิตแล้ว ให้ฟีลเหมือนฉากจบหนังฟีลกู้ดตอนตัวเอกกำลังเริ่มชีวิตใหม่",
+      "rootTip": "สำนวนเกี่ยวกับเวลาและการเริ่มต้นใหม่มักพบในเพลงป็อปอินดี้ฟีลกู้ด ใช้พูดถึงการก้าวข้ามอดีตและเปิดรับสิ่งใหม่ๆ ในชีวิตค่ะ",
+      "family": [
+        {
+          "word": "turn the page",
+          "pos": "v. phrase",
+          "ipa": "/tɜːrn ðə peɪdʒ/",
+          "thaiRead": "เทิร์น เดอะ *เพจ*",
+          "meaning": "เริ่มต้นใหม่ ปล่อยให้อดีตผ่านไป",
+          "example": "It was hard, but I am ready to turn the page.",
+          "exampleTh": "มันยากนะ แต่ฉันพร้อมที่จะเปิดหน้าใหม่แล้ว",
+          "tip": "ออกเสียง /dʒ/ ท้ายคำว่า page ให้มีลมสั้นๆ ในลำคอ"
+        },
+        {
+          "word": "in a flash",
+          "pos": "adv. phrase",
+          "ipa": "/ɪn ə flæʃ/",
+          "thaiRead": "อิน เออะ *แฟลช*",
+          "meaning": "ชั่วพริบตาเดียว รวดเร็วมาก",
+          "example": "The summer passed by in a flash.",
+          "exampleTh": "ฤดูร้อนผ่านไปเร็วแค่ชั่วพริบตา",
+          "tip": "เชื่อมเสียง in a เป็น 'อินเนอะ' ให้ฟังดูเป็นธรรมชาติ"
+        },
+        {
+          "word": "golden days",
+          "pos": "n. phrase",
+          "ipa": "/ˈɡoʊl.dən deɪz/",
+          "thaiRead": "*โกล* เดิน *เดย์ซ*",
+          "meaning": "ช่วงเวลาดีๆ ในอดีต ยุคทองแห่งความสุข",
+          "example": "We spent our golden days sitting by the beach.",
+          "exampleTh": "พวกเราใช้ช่วงเวลาอันแสนสุขนั่งอยู่ริมชายหาด",
+          "tip": "ออกเสียง /z/ ท้ายคำว่า days ให้สั่นในลำคอเบาๆ"
+        },
+        {
+          "word": "wipe the slate clean",
+          "pos": "v. phrase",
+          "ipa": "/waɪp ðə sleɪt kliːn/",
+          "thaiRead": "ไวป์ เดอะ *สเลท* *คลีน*",
+          "meaning": "เริ่มต้นใหม่ทั้งหมด ลบล้างเรื่องเก่า",
+          "example": "Let us wipe the slate clean and try again.",
+          "exampleTh": "พวกเรามาเริ่มต้นใหม่ล้างกระดานกันเถอะ",
+          "tip": "คำว่า wipe ออกเสียง /p/ กักลมสั้นๆ ไม่ต้องออกเสียงเต็ม"
+        }
+      ],
+      "listenTasks": [
+        {
+          "sentence": "It is finally time to turn the page and move on.",
+          "blankWord": "turn the page",
+          "thai": "ในที่สุดก็ถึงเวลาเปิดหน้าใหม่และก้าวต่อไป",
+          "options": [
+            "break the ice",
+            "weather the storm",
+            "take the lead",
+            "turn the page"
+          ]
+        },
+        {
+          "sentence": "Ten years passed by in a flash.",
+          "blankWord": "in a flash",
+          "thai": "สิบปีผ่านไปอย่างรวดเร็วในชั่วพริบตา",
+          "options": [
+            "in a flash",
+            "up in smoke",
+            "on the line",
+            "out of bounds"
+          ]
+        },
+        {
+          "sentence": "We can wipe the slate clean next year.",
+          "blankWord": "wipe the slate clean",
+          "thai": "พวกเราสามารถเริ่มต้นใหม่ล้างกระดานได้ในปีหน้า",
+          "options": [
+            "wipe the slate clean",
+            "call it a day",
+            "hit the road",
+            "keep an eye out"
+          ]
+        }
+      ],
+      "speakTasks": [
+        {
+          "sentence": "I am ready to start a new chapter.",
+          "thai": "ฉันพร้อมแล้วที่จะเริ่มต้นบทใหม่ของชีวิต",
+          "pronounceTip": "เน้นเสียงคำว่า 'new' และคำว่า 'chap-ter' ให้ชัดเจน"
+        },
+        {
+          "sentence": "Time flies when we share good memories.",
+          "thai": "เวลาผ่านไปเร็วเหลือเกินเมื่อเราแบ่งปันความทรงจำดีๆ",
+          "pronounceTip": "ออกเสียง /z/ ท้ายคำว่า flies และ memories"
+        },
+        {
+          "sentence": "Let us make this fresh start count.",
+          "thai": "พวกเรามาทำให้การเริ่มต้นใหม่ครั้งนี้มีความหมายกันเถอะ",
+          "pronounceTip": "เน้นคำว่า 'start' และออกเสียง /t/ ท้ายคำว่า count"
+        }
+      ],
+      "imageUrl": "",
+      "imageCredit": ""
+    },
     {
       "id": "life-2026-12-30-1",
       "category": "life",

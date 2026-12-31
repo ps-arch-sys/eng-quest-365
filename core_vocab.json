@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-30",
-  "updatedAtIso": "2026-12-30T10:14:33+07:00",
-  "totalSets": 11,
-  "totalWords": 55,
+  "updatedAt": "2026-12-31",
+  "updatedAtIso": "2026-12-31T10:24:24+07:00",
+  "totalSets": 12,
+  "totalWords": 60,
   "sets": [
     {
       "id": "vc-2026-12-21-1",
@@ -826,6 +826,81 @@
           "exampleTh": "คุณช่วยแนะนำตัวเลือกที่ดีอีกอันได้ไหม",
           "blankSent": "Can you ____ another good option?",
           "tip": "ตัว g ออกเสียงคล้าย จ จาน และเน้นเสียงหนักที่พยางค์หลัง"
+        }
+      ]
+    },
+    {
+      "id": "vc-2026-12-31-1",
+      "level": "A2",
+      "icon": "✈️",
+      "addedDate": "2026-12-31",
+      "title": "Travel & Hotel",
+      "titleTh": "ศัพท์ท่องเที่ยว สนามบิน และโรงแรม",
+      "words": [
+        {
+          "word": "luggage",
+          "pos": "n.",
+          "ipa": "/ˈlʌɡɪdʒ/",
+          "thaiRead": "ลัค-*กิจ*",
+          "meaning": "กระเป๋าเดินทาง",
+          "chunk": "lost my luggage",
+          "chunkTh": "กระเป๋าเดินทางหาย",
+          "example": "I need to collect my luggage at the airport.",
+          "exampleTh": "ฉันต้องไปรับกระเป๋าเดินทางที่สนามบิน",
+          "blankSent": "I need to collect my ____ at the airport.",
+          "tip": "ออกเสียงพยางค์แรกให้สั้นและเน้นหนัก"
+        },
+        {
+          "word": "passport",
+          "pos": "n.",
+          "ipa": "/ˈpɑːspɔːrt/",
+          "thaiRead": "พาส-*ปอร์ต*",
+          "meaning": "หนังสือเดินทาง",
+          "chunk": "show your passport",
+          "chunkTh": "แสดงหนังสือเดินทาง",
+          "example": "Please show your passport to the hotel staff.",
+          "exampleTh": "กรุณาแสดงหนังสือเดินทางให้พนักงานโรงแรมดู",
+          "blankSent": "Please show your ____ to the hotel staff.",
+          "tip": "จำง่ายๆ ว่าพาสปอร์ตใช้เวลาเดินทางไปต่างประเทศ"
+        },
+        {
+          "word": "ticket",
+          "pos": "n.",
+          "ipa": "/ˈtɪkɪt/",
+          "thaiRead": "ทิค-*เก็ต*",
+          "meaning": "ตั๋ว บัตรโดยสาร",
+          "chunk": "buy a ticket",
+          "chunkTh": "ซื้อตั๋ว",
+          "example": "I bought a train ticket to Bangkok.",
+          "exampleTh": "ฉันซื้อตั๋วรถไฟไปกรุงเทพฯ",
+          "blankSent": "I bought a train ____ to Bangkok.",
+          "tip": "เสียงตัว t ท้ายคำให้ออกเบาๆ"
+        },
+        {
+          "word": "map",
+          "pos": "n.",
+          "ipa": "/mæp/",
+          "thaiRead": "แม็บ",
+          "meaning": "แผนที่",
+          "chunk": "look at the map",
+          "chunkTh": "ดูแผนที่",
+          "example": "Can you show me on this map?",
+          "exampleTh": "คุณช่วยชี้ให้ฉันดูบนแผนที่นี้หน่อยได้ไหม",
+          "blankSent": "Can you show me on this ____?",
+          "tip": "คำสั้นๆ จำง่าย สะกดง่ายด้วยตัว m-a-p"
+        },
+        {
+          "word": "room",
+          "pos": "n.",
+          "ipa": "/ruːm/",
+          "thaiRead": "รูม",
+          "meaning": "ห้องพัก",
+          "chunk": "book a room",
+          "chunkTh": "จองห้องพัก",
+          "example": "We booked a double room for two nights.",
+          "exampleTh": "พวกเราจองห้องพักเตียงคู่ไว้สองคืน",
+          "blankSent": "We booked a double ____ for two nights.",
+          "tip": "ลากเสียงสระ oo ให้ยาวเล็กน้อย"
         }
       ]
     }
