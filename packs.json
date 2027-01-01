@@ -1,8 +1,236 @@
 {
-  "updatedAt": "2026-12-31",
-  "updatedAtIso": "2026-12-31T10:24:24+07:00",
-  "totalCount": 23,
+  "updatedAt": "2027-01-01",
+  "updatedAtIso": "2027-01-01T10:30:48+07:00",
+  "totalCount": 25,
   "lessons": [
+    {
+      "id": "life-2027-01-01-1",
+      "category": "life",
+      "categoryLabel": "ชีวิตประจำวัน & งาน",
+      "isDaily": false,
+      "source": "Real-Life & Work",
+      "addedDate": "2027-01-01",
+      "level": "A2-B1",
+      "topic": "Book, Change, And Confirm Appointments",
+      "topicTh": "จอง เลื่อน และยืนยันนัดหมายกับลูกค้าอย่างสุภาพ",
+      "root": "SEE YOU THEN",
+      "icon": "📅",
+      "imageQuery": "calendar notebook office desk pen",
+      "rootMeaning": "แล้วพบกันตามเวลานั้นครับ/ค่ะ",
+      "newsSummary": "Receptionist: 'Are you free on Tuesday at 2 PM?' Customer: 'Could we push it back to 3 PM instead?' Receptionist: 'Sure, I've updated your schedule. See you then!'",
+      "newsSummaryTh": "พนักงานต้อนรับนัดลูกค้าตอนบ่ายสอง แต่วันจริงลูกค้าขอเลื่อนเป็นบ่ายสาม พนักงานจึงจัดการอัปเดตตารางให้และคอนเฟิร์มเวลากันใหม่",
+      "rootTip": "ในงานบริการหรือติดต่อลูกค้า การใช้คำว่า 'Could we...' หรือ 'Would it be possible...' จะช่วยให้การขอเลื่อนนัดดูสุภาพและเป็นมืออาชีพมากๆ ครับ",
+      "family": [
+        {
+          "word": "make an appointment",
+          "pos": "phrase",
+          "ipa": "/meɪk ən əˈpɔɪntmənt/",
+          "thaiRead": "*เมค* อัน *อะ*พอยท์-เม็นท์",
+          "meaning": "นัดหมาย, ทำการจองเวลา",
+          "example": "I would like to make an appointment with Dr. Smith.",
+          "exampleTh": "ฉันต้องการทำนัดหมายกับคุณหมอสมิธค่ะ",
+          "tip": "อย่าลืมเชื่อมเสียง make กับ an เป็น make-an นะครับ"
+        },
+        {
+          "word": "push it back",
+          "pos": "phrase",
+          "ipa": "/pʊʃ ɪt bæk/",
+          "thaiRead": "*พุช* อิท *แบ็ค*",
+          "meaning": "เลื่อนเวลาให้ช้าลง / เลื่อนออกไป",
+          "example": "Could we push our meeting back by thirty minutes?",
+          "exampleTh": "พวกเราขอเลื่อนเวลาประชุมออกไปอีก 30 นาทีได้ไหมครับ?",
+          "tip": "สำนวน push back ใช้บ่อยมากในที่ทำงานแทนคำว่า postpone ที่เป็นทางการเกินไป"
+        },
+        {
+          "word": "confirm the booking",
+          "pos": "phrase",
+          "ipa": "/kənˈfɜːm ðə ˈbʊkɪŋ/",
+          "thaiRead": "คัน*เฟิร์ม* เดอะ *บุ๊ค*-กิ้ง",
+          "meaning": "ยืนยันการจอง",
+          "example": "I am writing to confirm the booking for tomorrow.",
+          "exampleTh": "ฉันเขียนอีเมลฉบับนี้เพื่อยืนยันการจองสำหรับวันพรุ่งนี้ค่ะ",
+          "tip": "ออกเสียง confirm ให้หนักที่พยางค์หลังเฟิร์ม"
+        },
+        {
+          "word": "suit you",
+          "pos": "phrase",
+          "ipa": "/suːt juː/",
+          "thaiRead": "*ซูท* ยู",
+          "meaning": "สะดวกสำหรับคุณ / เหมาะกับคุณ",
+          "example": "What time would suit you best next Monday?",
+          "exampleTh": "วันจันทร์หน้าเวลาไหนที่คุณจะสะดวกที่สุดครับ?",
+          "tip": "เป็นประโยคถามเวลานัดหมายที่สุภาพและเป็นธรรมชาติมาก"
+        }
+      ],
+      "listenTasks": [
+        {
+          "sentence": "Would it be possible to push it back?",
+          "blankWord": "push it back",
+          "thai": "พวกเราจะขอเลื่อนเวลาออกไปหน่อยจะได้ไหมครับ?",
+          "options": [
+            "drop it down",
+            "push it back",
+            "call them back",
+            "make it fast"
+          ]
+        },
+        {
+          "sentence": "I would like to make an appointment for Friday.",
+          "blankWord": "make an appointment",
+          "thai": "ฉันต้องการทำนัดหมายสำหรับวันศุกร์นี้ค่ะ",
+          "options": [
+            "cancel the plan",
+            "make an appointment",
+            "book a flight",
+            "take a break"
+          ]
+        },
+        {
+          "sentence": "Let me confirm the booking details with you.",
+          "blankWord": "confirm the booking",
+          "thai": "ขออนุญาตยืนยันรายละเอียดการจองกับคุณนะครับ",
+          "options": [
+            "confirm the booking",
+            "change the schedule",
+            "check the price",
+            "send the email"
+          ]
+        }
+      ],
+      "speakTasks": [
+        {
+          "sentence": "Could we reschedule our meeting to Thursday afternoon?",
+          "thai": "พวกเราขอเลื่อนการประชุมไปเป็นบ่ายวันพฤหัสบดีได้ไหมครับ?",
+          "pronounceTip": "เน้นเสียงสูงที่คำว่า Thursday และออกเสียงเชื่อม reschedule กับ our"
+        },
+        {
+          "sentence": "What time would suit you best tomorrow?",
+          "thai": "พรุ่งนี้คุณสะดวกเป็นเวลาช่วงไหนดีครับ?",
+          "pronounceTip": "ออกเสียง what time แบบรวบเสียง และเน้นคำว่า suit you ให้ชัดเจน"
+        },
+        {
+          "sentence": "I am looking forward to seeing you then.",
+          "thai": "แล้วพบกันตามเวลานั้นนะครับ/ค่ะ",
+          "pronounceTip": "ออกเสียง look-ing for-ward แบบเชื่อมเสียง รวบเป็นคำเดียวอย่างเป็นธรรมชาติ"
+        }
+      ],
+      "imageUrl": "https://api.openverse.org/v1/images/f0045479-6002-4d9c-bf13-0f96c9363c01/thumb/",
+      "imageCredit": "Photo: Mike Rohde (BY-NC)"
+    },
+    {
+      "id": "media-2027-01-01-1",
+      "category": "media",
+      "categoryLabel": "หนัง & เพลง",
+      "isDaily": false,
+      "source": "Movies & Songs",
+      "addedDate": "2027-01-01",
+      "level": "A2-B1",
+      "topic": "Call The Shots In Style",
+      "topicTh": "สำนวนคุมเกมสไตล์ซีรีส์ออฟฟิศสุดเฉียบ",
+      "root": "CALL THE SHOTS",
+      "icon": "🎬",
+      "imageQuery": "office meeting drama",
+      "rootMeaning": "เป็นคนคุมเกม หรือมีอำนาจตัดสินใจเด็ดขาด",
+      "newsSummary": "In fast-paced legal and corporate dramas like Suits, leaders love to remind everyone who takes charge. As the senior partner puts it, 'Work hard, but remember who calls the shots here.'",
+      "newsSummaryTh": "ในซีรีส์แนวนักกฎหมายและธุรกิจชิงไหวชิงพริบอย่าง Suits ตัวละครเด่นมักใช้สำนวนนี้ย้ำให้ชัดว่าใครคือผู้กุมบังเหียนและมีสิทธิ์ชี้ขาดในโปรเจกต์สำคัญ",
+      "rootTip": "สำนวนนี้เดิมทีมาจากการเล็งเป้าในกีฬา ใช้พูดถึงคนที่มีอำนาจเคาะการตัดสินใจสูงสุดในทีมหรือที่ทำงาน",
+      "family": [
+        {
+          "word": "call the shots",
+          "pos": "phrase",
+          "ipa": "/kɔːl ðə ʃɒts/",
+          "thaiRead": "คอล เดอะ *ช็อตส์*",
+          "meaning": "กุมอำนาจตัดสินใจ, เป็นคนคุมเกม",
+          "example": "Our boss will call the shots on this budget.",
+          "exampleTh": "หัวหน้าของเราจะเป็นคนเคาะการตัดสินใจเรื่องงบประมาณนี้",
+          "tip": "อย่าลืมออกเสียง s ท้ายคำว่า shots ให้ชัดเจน"
+        },
+        {
+          "word": "bring to the table",
+          "pos": "phrase",
+          "ipa": "/brɪŋ tuː ðə ˈteɪ.bəl/",
+          "thaiRead": "บริง ทู เดอะ *เท*เบิล",
+          "meaning": "นำเสนอสิ่งที่เป็นประโยชน์, มีทักษะหรือข้อดีอะไรมาช่วยทีม",
+          "example": "Tell us what value you bring to the table.",
+          "exampleTh": "บอกเราหน่อยว่าคุณมีจุดเด่นหรือประโยชน์อะไรมาช่วยทีม",
+          "tip": "table ลงท้ายด้วยเสียงเบา /bəl/ ไม่ออกเป็น เบิ้ล แข็งๆ"
+        },
+        {
+          "word": "drop the ball",
+          "pos": "phrase",
+          "ipa": "/drɒp ðə bɔːl/",
+          "thaiRead": "ดร็อป เดอะ *บอล*",
+          "meaning": "ทำพลาด, ปล่อยให้งานตกหล่นหรือเสียเรื่อง",
+          "example": "We cannot afford to drop the ball right now.",
+          "exampleTh": "พวกเราจะปล่อยให้มีอะไรผิดพลาดตอนนี้ไม่ได้เด็ดขาด",
+          "tip": "มักใช้ในประโยคปฏิเสธเพื่อเตือนทีมให้รอบคอบ"
+        },
+        {
+          "word": "touch base",
+          "pos": "phrase",
+          "ipa": "/tʌtʃ beɪs/",
+          "thaiRead": "ทัช *เบส*",
+          "meaning": "ติดต่อหรือแวะมาอัปเดตสั้นๆ",
+          "example": "Let's touch base before the big presentation starts.",
+          "exampleTh": "เรามาคุยอัปเดตสั้นๆ กันก่อนเริ่มการนำเสนอใหญ่นะ",
+          "tip": "touch ลงท้ายด้วยเสียง ch เบาๆ และ base ลงท้ายด้วยเสียง s"
+        }
+      ],
+      "listenTasks": [
+        {
+          "sentence": "Who will call the shots on this new project?",
+          "blankWord": "call the shots",
+          "thai": "ใครจะเป็นคนคุมเกมและตัดสินใจในโปรเจกต์ใหม่นี้?",
+          "options": [
+            "miss the boat",
+            "break the ice",
+            "call the shots",
+            "hit the roof"
+          ]
+        },
+        {
+          "sentence": "What special skills can you bring to the table?",
+          "blankWord": "bring to the table",
+          "thai": "คุณมีทักษะพิเศษอะไรที่จะนำมาช่วยพัฒนาทีมได้บ้าง?",
+          "options": [
+            "turn upside down",
+            "put on hold",
+            "stand in line",
+            "bring to the table"
+          ]
+        },
+        {
+          "sentence": "We cannot afford to drop the ball this time.",
+          "blankWord": "drop the ball",
+          "thai": "พวกเราไม่สามารถยอมให้เกิดข้อผิดพลาดได้ในครั้งนี้",
+          "options": [
+            "cross the bridge",
+            "climb the hill",
+            "drop the ball",
+            "catch the wave"
+          ]
+        }
+      ],
+      "speakTasks": [
+        {
+          "sentence": "Let's touch base first thing tomorrow morning.",
+          "thai": "พรุ่งนี้เช้าเป็นสิ่งแรก เรามาคุยอัปเดตงานกันนะ",
+          "pronounceTip": "เชื่อมเสียง Let's touch เป็น เล็ตส์-ทัช แล้วเน้นเสียงหนักที่ mor-ning"
+        },
+        {
+          "sentence": "She really knows how to call the shots.",
+          "thai": "เธอรู้วิธีคุมเกมและเป็นผู้นำการตัดสินใจได้อย่างยอดเยี่ยม",
+          "pronounceTip": "ลากเสียงยาวที่ really แล้วลงท้าย shots ด้วยเสียง s นุ่มนวล"
+        },
+        {
+          "sentence": "Make sure we do not drop the ball.",
+          "thai": "ตรวจเช็กให้มั่นใจนะว่าพวกเราจะไม่ทำอะไรผิดพลาดตกหล่น",
+          "pronounceTip": "ออกเสียง Make sure ให้มั่นใจ และเน้นจังหวะที่คำว่า not drop"
+        }
+      ],
+      "imageUrl": "https://api.openverse.org/v1/images/e4850c1c-d05e-46a5-9ce5-8da52c4741fb/thumb/",
+      "imageCredit": "Photo: Ex-InTransit (BY-NC)"
+    },
     {
       "id": "life-2026-12-31-1",
       "category": "life",

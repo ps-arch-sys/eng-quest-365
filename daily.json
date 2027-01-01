@@ -1,355 +1,355 @@
 {
-  "updatedAt": "2026-12-31",
-  "updatedAtIso": "2026-12-31T10:24:24+07:00",
+  "updatedAt": "2027-01-01",
+  "updatedAtIso": "2027-01-01T10:30:48+07:00",
   "generator": "rss-gemini",
   "lessons": [
     {
-      "id": "daily-2026-12-31-1",
+      "id": "daily-2027-01-01-1",
       "category": "daily",
       "categoryLabel": "ข่าวรายวัน",
       "isDaily": true,
       "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "publishedDate": "2026-12-31",
-      "addedDate": "2026-12-31",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "publishedDate": "2027-01-01",
+      "addedDate": "2027-01-01",
       "level": "B1",
-      "topic": "Ukraine Russia Ceasefire",
-      "topicTh": "ข้อตกลงหยุดยิงรัสเซียยูเครน",
-      "root": "CEASEFIRE",
+      "topic": "Tragic Kashmir Avalanche",
+      "topicTh": "หิมะถล่มครั้งใหญ่ที่แคชเมียร์",
+      "root": "AVALANCHE",
       "icon": "📰",
-      "imageQuery": "peace flag white dove",
-      "rootMeaning": "การหยุดยิงชั่วคราว",
-      "newsSummary": "A new 48-hour ceasefire between Ukraine and Russia has started. This New Year truce will stay in place until January first.",
-      "newsSummaryTh": "การหยุดยิง 48 ชั่วโมงครั้งใหม่ระหว่างยูเครนและรัสเซียได้เริ่มขึ้นแล้ว การพักรบช่วงปีใหม่นี้จะมีผลจนถึงวันที่ 1 มกราคม",
-      "rootTip": "คำว่า ceasefire มาจาก cease (หยุด) และ fire (การยิง) รวมกันแปลว่า การหยุดยิง",
+      "imageQuery": "snow mountain winter village",
+      "rootMeaning": "หิมะถล่ม",
+      "newsSummary": "At least sixty people died after a massive avalanche buried a village in Kashmir. Rescuers face severe weather conditions making body recovery very difficult.",
+      "newsSummaryTh": "มีผู้เสียชีวิตอย่างน้อย 60 คนหลังหิมะถล่มฝังหมู่บ้านในแคชเมียร์ เจ้าหน้าที่กู้ภัยต้องเผชิญกับสภาพอากาศที่เลวร้ายทำให้การค้นหาร่างเป็นไปอย่างยากลำบาก",
+      "rootTip": "คำว่า avalanche ออกเสียงว่า แอฟ-วะ-ลานช์ หมายถึงมวลหิมะที่ถล่มลงมาจากภูเขา",
       "family": [
         {
-          "word": "ceasefire",
+          "word": "avalanche",
           "pos": "n.",
-          "ipa": "/ˈsiːs.faɪər/",
-          "thaiRead": "ซีส์-*ฟายร์*",
-          "meaning": "การหยุดยิง",
-          "example": "Both countries agreed to a short ceasefire during the holiday.",
-          "exampleTh": "ทั้งสองประเทศเห็นพ้องให้มีการหยุดยิงชั่วคราวในช่วงวันหยุด",
-          "tip": "เน้นเสียงหนักที่พยางค์แรกให้ชัดเจน"
+          "ipa": "/ˈævəˌlæntʃ/",
+          "thaiRead": "*แอฟ*-วะ-ลานช์",
+          "meaning": "หิมะถล่ม",
+          "example": "A huge avalanche blocked the main road in the mountains.",
+          "exampleTh": "หิมะถล่มครั้งใหญ่ปิดกั้นถนนสายหลักบนภูเขา",
+          "tip": "ระวังการออกเสียงพยางค์สุดท้ายช์ (-ntʃ) ให้ชัดเจน"
         },
         {
-          "word": "truce",
-          "pos": "n.",
-          "ipa": "/truːs/",
-          "thaiRead": "*ทรูส์*",
-          "meaning": "การสงบศึก / การพักรบ",
-          "example": "The temporary truce brings hope for peace in the region.",
-          "exampleTh": "การพักรบชั่วคราวนี้นำความหวังเรื่องสันติภาพมาสู่ภูมิภาค",
-          "tip": "ออกเสียงตัว s ท้ายคำเบาๆ"
+          "word": "bury",
+          "pos": "v.",
+          "ipa": "/ˈbɛri/",
+          "thaiRead": "*เบ-รี่*",
+          "meaning": "ฝัง, กลบ",
+          "example": "Heavy snow can bury cars and small houses quickly.",
+          "exampleTh": "หิมะหนาอาจฝังรถยนต์และบ้านหลังเล็กๆ ได้อย่างรวดเร็ว",
+          "tip": "สะกดด้วย u แต่เสียงสระออกเป็นเสียง เอะ/เอ"
         },
         {
-          "word": "strike",
+          "word": "weather",
           "pos": "n.",
-          "ipa": "/straɪk/",
-          "thaiRead": "*สไตรค์*",
-          "meaning": "การโจมตี / การจู่โจม",
-          "example": "The city suffered heavy strikes from missiles yesterday.",
-          "exampleTh": "เมืองนี้ได้รับความเสียหายหนักจากการโจมตีด้วยขีปนาวุธเมื่อวานนี้",
-          "tip": "ระวังการออกเสียง str ควบกล้ำให้ชัดเจน"
+          "ipa": "/ˈwɛðər/",
+          "thaiRead": "*เว-เดอร์*",
+          "meaning": "สภาพอากาศ",
+          "example": "Bad weather makes it hard to travel today.",
+          "exampleTh": "สภาพอากาศแย่ทำให้เดินทางยากลำบากในวันนี้",
+          "tip": "ลิ้นแตะฟันบนสำหรับเสียง th (ð)"
         },
         {
-          "word": "evening",
+          "word": "recovery",
           "pos": "n.",
-          "ipa": "/ˈiːv.nɪŋ/",
-          "thaiRead": "*อีฟ*-นิ่ง",
-          "meaning": "ช่วงเย็น",
-          "example": "They will meet again in the evening to talk more.",
-          "exampleTh": "พวกเขาจะกลับมาพบกันอีกครั้งในช่วงเย็นเพื่อพูดคุยเพิ่มเติม",
-          "tip": "เน้นเสียงที่พยางค์แรก 'อีฟ'"
+          "ipa": "/rɪˈkʌvəri/",
+          "thaiRead": "ริ-*คัฟ*-วะ-รี่",
+          "meaning": "การค้นหาคืนมา, การฟื้นตัว",
+          "example": "The recovery of lost items took a long time.",
+          "exampleTh": "การกู้คืนสิ่งของที่สูญหายใช้เวลานานมาก",
+          "tip": "มาจากคำกริยา recover ที่แปลว่าฟื้นตัวหรือหากลับคืนมา"
         }
       ],
       "listenTasks": [
         {
-          "sentence": "The short ceasefire will continue until the first of January.",
-          "blankWord": "ceasefire",
-          "thai": "การหยุดยิงชั่วคราวดังกล่าวจะดำเนินต่อไปจนถึงวันที่หนึ่งของเดือนมกราคม",
+          "sentence": "An unexpected avalanche hit the small mountain village.",
+          "blankWord": "avalanche",
+          "thai": "หิมะถล่มที่ไม่คาดคิดพัดถล่มหมู่บ้านบนภูเขาขนาดเล็ก",
           "options": [
-            "truce",
-            "ceasefire",
-            "strike",
-            "evening"
+            "atmosphere",
+            "avalanche",
+            "adventure",
+            "accident"
           ]
         },
         {
-          "sentence": "This new truce brings a little hope to the people.",
-          "blankWord": "truce",
-          "thai": "การพักรบครั้งใหม่นี้นำความหวังเล็กๆ มาให้ผู้คน",
+          "sentence": "Rescue teams tried to find people under the snow.",
+          "blankWord": "snow",
+          "thai": "ทีมกู้ภัยพยายามค้นหาผู้คนใต้กองหิมะ",
           "options": [
-            "truce",
-            "evening",
-            "ceasefire",
-            "strike"
+            "sand",
+            "snow",
+            "stone",
+            "storm"
           ]
         },
         {
-          "sentence": "They heard a loud strike near the border this morning.",
-          "blankWord": "strike",
-          "thai": "พวกเขาได้ยินเสียงการโจมตีดังสนั่นใกล้ชายแดนเมื่อเช้านี้",
+          "sentence": "Extreme weather makes rescue work very difficult today.",
+          "blankWord": "weather",
+          "thai": "สภาพอากาศสุดขั้วทำให้งานกู้ภัยยากลำบากมากในวันนี้",
           "options": [
-            "evening",
-            "ceasefire",
-            "strike",
-            "truce"
+            "weather",
+            "water",
+            "window",
+            "winter"
           ]
         }
       ],
       "speakTasks": [
         {
-          "sentence": "A new ceasefire starts today.",
-          "thai": "การหยุดยิงครั้งใหม่เริ่มต้นวันนี้",
-          "pronounceTip": "ออกเสียงคำว่า ceasefire ให้หนักแน่นที่พยางค์แรก"
+          "sentence": "Many people died in the heavy avalanche.",
+          "thai": "ผู้คนจำนวนมากเสียชีวิตในเหตุหิมะถล่มหนัก",
+          "pronounceTip": "เน้นเสียงหนักที่คำว่า heavy และ avalanche ให้ชัดเจน"
         },
         {
-          "sentence": "The truce lasts for two days.",
-          "thai": "การพักรบกินเวลาสองวัน",
-          "pronounceTip": "ออกเสียงตัว s ท้ายคำว่า truce ให้ชัดเจน"
+          "sentence": "The weather is too bad for rescue.",
+          "thai": "สภาพอากาศแย่เกินไปสำหรับการกู้ภัย",
+          "pronounceTip": "ออกเสียง th ใน weather โดยเอาลิ้นแตะระหว่างฟันบนและล่าง"
         },
         {
-          "sentence": "Both sides stopped fighting.",
-          "thai": "ทั้งสองฝ่ายหยุดการต่อสู้แล้ว",
-          "pronounceTip": "เชื่อมเสียงคำว่า sides กับ stopped เข้าด้วยกันเล็กน้อย"
+          "sentence": "Rescuers are working hard in the snow.",
+          "thai": "เจ้าหน้าที่กู้ภัยกำลังทำงานอย่างหนักท่ามกลางหิมะ",
+          "pronounceTip": "เชื่อมเสียง working กับ hard เข้าด้วยกันเบาๆ"
         }
       ],
-      "imageUrl": "https://api.openverse.org/v1/images/3d8187c9-7795-4687-b4d3-f6dd0448465b/thumb/",
-      "imageCredit": "Photo: Fellowship of Reconciliation (BY-NC)"
+      "imageUrl": "https://api.openverse.org/v1/images/886e6e12-4712-471e-bdf8-2c10ea58d55d/thumb/",
+      "imageCredit": "Photo: Sinclair’s (BY-NC-ND)"
     },
     {
-      "id": "daily-2026-12-31-2",
+      "id": "daily-2027-01-01-2",
       "category": "daily",
       "categoryLabel": "ข่าวรายวัน",
       "isDaily": true,
       "source": "BBC Tech",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-      "publishedDate": "2026-12-31",
-      "addedDate": "2026-12-31",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "publishedDate": "2027-01-01",
+      "addedDate": "2027-01-01",
       "level": "B1",
-      "topic": "Supermarket Cyber Attack Loss",
-      "topicTh": "ซูเปอร์มาร์เก็ตถูกแฮกเกอร์โจมตีเสียหายหนัก",
-      "root": "CYBER-ATTACK",
+      "topic": "Ban on Chinese cars",
+      "topicTh": "แบนรถยนต์จากประเทศจีน",
+      "root": "BAN",
       "icon": "📰",
-      "imageQuery": "supermarket building computer security",
-      "rootMeaning": "การโจมตีทางไซเบอร์",
-      "newsSummary": "Australian supermarket giant Woolworths lost millions of dollars. Hackers gained access to their computer systems and forced them to shut down the website.",
-      "newsSummaryTh": "ซูเปอร์มาร์เก็ตยักษ์ใหญ่ของออสเตรเลีย Woolworths สูญเสียเงินหลายล้านดอลลาร์ หลังจากแฮกเกอร์เจาะเข้าระบบคอมพิวเตอร์และบังคับให้ต้องปิดเว็บไซต์",
-      "rootTip": "คำว่า cyber-attack มาจาก cyber (เกี่ยวกับคอมพิวเตอร์) รวมกับ attack (การโจมตี)",
+      "imageQuery": "cars traffic road modern",
+      "rootMeaning": "การสั่งห้าม",
+      "newsSummary": "The US government signed a new rule to stop Chinese cars from entering the market. This big decision aims to protect national security and local jobs.",
+      "newsSummaryTh": "รัฐบาลสหรัฐฯ ลงนามในกฎใหม่เพื่อหยุดยั้งรถยนต์จีนไม่ให้เข้าสู่ตลาด การตัดสินใจครั้งใหญ่นี้มีเป้าหมายเพื่อปกป้องความมั่นคงแห่งชาติและงานในท้องถิ่น",
+      "rootTip": "คำว่า Ban เป็นคำกริยาและคำนามแปลว่าห้าม มักใช้บ่อยในข่าวประกาศนโยบายสำคัญๆ",
       "family": [
         {
-          "word": "attack",
+          "word": "ban",
           "pos": "v.",
-          "ipa": "/əˈtæk/",
-          "thaiRead": "อะ-*แท็ค*",
-          "meaning": "โจมตี",
-          "example": "Hackers always try to attack company computer systems.",
-          "exampleTh": "แฮกเกอร์มักจะพยายามโจมตีระบบคอมพิวเตอร์ของบริษัทเสมอ",
-          "tip": "ออกเสียงเน้นพยางค์หลังแท็คให้ชัดเจน"
+          "ipa": "/bæn/",
+          "thaiRead": "แบ็น",
+          "meaning": "สั่งห้าม",
+          "example": "The city will ban plastic bags starting next month.",
+          "exampleTh": "เมืองนี้จะสั่งห้ามใช้ถุงพลาสติกตั้งแต่เดือนหน้าเป็นต้นไป",
+          "tip": "ออกเสียงเสียง 'แบน' สั้นๆ และเน้นเสียงตัว b ให้ชัดเจน"
         },
         {
-          "word": "system",
+          "word": "market",
           "pos": "n.",
-          "ipa": "/ˈsɪstəm/",
-          "thaiRead": "*ซิส*-เท็ม",
-          "meaning": "ระบบ",
-          "example": "The company needs to protect its computer system now.",
-          "exampleTh": "บริษัทจำเป็นต้องปกป้องระบบคอมพิวเตอร์ของตนเองตอนนี้",
-          "tip": "พยางค์แรกออกเสียงซิส สั้นและเบา"
+          "ipa": "/ˈmɑːrkɪt/",
+          "thaiRead": "มาร์-*คิท*",
+          "meaning": "ตลาด",
+          "example": "Foreign companies want to enter the American car market.",
+          "exampleTh": "บริษัทต่างชาติอยากจะเข้ามาสู่ตลาดรถยนต์ของอเมริกา",
+          "tip": "พยางค์แรกเน้นเสียงหนัก มาร์ (Mar-) ให้เสียงก้องในลำคอ"
         },
         {
-          "word": "website",
+          "word": "security",
           "pos": "n.",
-          "ipa": "/ˈwɛbˌsaɪt/",
-          "thaiRead": "*เว็บ*-ไซต์",
-          "meaning": "เว็บไซต์",
-          "example": "They had to shut down the website temporarily.",
-          "exampleTh": "พวกเขาต้องปิดเว็บไซต์เป็นการชั่วคราว",
-          "tip": "คำผสมง่ายๆ ระหว่าง web และ site"
+          "ipa": "/sɪˈkjʊrəti/",
+          "thaiRead": "ซิ-*คิว*-ริ-ทิ",
+          "meaning": "ความปลอดภัย, ความมั่นคง",
+          "example": "Airport security checks every bag before passengers board planes.",
+          "exampleTh": "เจ้าหน้าที่รักษาความปลอดภัยสนามบินตรวจทุกกระเป๋าก่อนผู้โดยสารขึ้นเครื่องบิน",
+          "tip": "เน้นเสียงหนักที่พยางค์กลาง คิว (-cu-) ให้เสียงยาวขึ้นเล็กน้อย"
         },
         {
-          "word": "cost",
-          "pos": "v.",
-          "ipa": "/kɒst/",
-          "thaiRead": "คอสทิน",
-          "meaning": "มีราคา, สูญเสียเงิน",
-          "example": "The big mistake will cost the company a lot of money.",
-          "exampleTh": "ความผิดพลาดครั้งใหญ่จะทำให้บริษัทเสียเงินจำนวนมาก",
-          "tip": "ใช้พูดถึงมูลค่าความเสียหายหรือราคาของสิ่งของ"
+          "word": "measure",
+          "pos": "n.",
+          "ipa": "/ˈmɛʒər/",
+          "thaiRead": "*เม็ช*-เจอร์",
+          "meaning": "มาตรการ",
+          "example": "The government took a strong measure to protect local jobs.",
+          "exampleTh": "รัฐบาลใช้มาตรการที่เข้มงวดเพื่อปกป้องตำแหน่งงานในท้องถิ่น",
+          "tip": "ระวังออกเสียง s เป็นเสียง 'ช' (-zh-) ในคำนี้"
         }
       ],
       "listenTasks": [
         {
-          "sentence": "Hackers launched a serious cyber attack on the supermarket.",
-          "blankWord": "attack",
-          "thai": "แฮกเกอร์เปิดฉากโจมตีทางไซเบอร์ครั้งใหญ่ใส่ซูเปอร์มาร์เก็ต",
+          "sentence": "The government decided to ban foreign cars this year.",
+          "blankWord": "ban",
+          "thai": "รัฐบาลตัดสินใจแบนรถยนต์ต่างชาติในปีนี้",
           "options": [
-            "system",
-            "website",
-            "cost",
-            "attack"
+            "bring",
+            "build",
+            "ban",
+            "buy"
           ]
         },
         {
-          "sentence": "The company had to shut down its website quickly.",
-          "blankWord": "website",
-          "thai": "บริษัทต้องปิดเว็บไซต์ของตนเองอย่างรวดเร็ว",
+          "sentence": "Every company wants to grow in this big market.",
+          "blankWord": "market",
+          "thai": "ทุกบริษัทต้องการเติบโตในตลาดใหญ่แห่งนี้",
           "options": [
-            "cost",
-            "system",
-            "website",
-            "attack"
+            "money",
+            "market",
+            "model",
+            "method"
           ]
         },
         {
-          "sentence": "The computer system was hacked earlier this month.",
-          "blankWord": "system",
-          "thai": "ระบบคอมพิวเตอร์ถูกแฮกเมื่อต้นเดือนนี้",
+          "sentence": "National security is very important for every country.",
+          "blankWord": "security",
+          "thai": "ความมั่นคงแห่งชาติเป็นสิ่งสำคัญมากสำหรับทุกประเทศ",
           "options": [
-            "website",
-            "system",
-            "cost",
-            "attack"
+            "security",
+            "service",
+            "society",
+            "system"
           ]
         }
       ],
       "speakTasks": [
         {
-          "sentence": "Hackers attacked the supermarket website.",
-          "thai": "แฮกเกอร์โจมตีเว็บไซต์ซูเปอร์มาร์เก็ต",
-          "pronounceTip": "เน้นเสียงที่คำว่า attacked ให้หนักแน่น"
+          "sentence": "The US signed a new law today.",
+          "thai": "สหรัฐฯ ลงนามในกฎหมายฉบับใหม่วันนี้",
+          "pronounceTip": "เชื่อมเสียง 'signed a' เป็น 'ไซน-ดะ' เพื่อความลื่นไหล"
         },
         {
-          "sentence": "The cyber attack cost a lot of money.",
-          "thai": "การโจมตีทางไซเบอร์ทำให้เสียเงินจำนวนมาก",
-          "pronounceTip": "ออกเสียงคำว่า cost ให้มีเสียงตัวท (t) เบาๆ ตอนท้าย"
+          "sentence": "This measure protects local jobs.",
+          "thai": "มาตรการนี้ปกป้องงานในท้องถิ่น",
+          "pronounceTip": "ออกเสียงตัว s ท้ายคำว่า protects และ jobs ให้ชัดเจน"
         },
         {
-          "sentence": "They had to fix the computer system.",
-          "thai": "พวกเขาต้องซ่อมแซมระบบคอมพิวเตอร์",
-          "pronounceTip": "เชื่อมเสียงคำว่า had to เป็นแฮดทู"
+          "sentence": "Chinese cars face a new rule.",
+          "thai": "รถยนต์จีนต้องเผชิญกับกฎใหม่",
+          "pronounceTip": "เน้นเสียงหนักที่คำว่า Chinese และ rule"
         }
       ],
-      "imageUrl": "",
-      "imageCredit": ""
+      "imageUrl": "https://api.openverse.org/v1/images/8ed9e952-2f4e-4966-be89-3de9e49d8151/thumb/",
+      "imageCredit": "Photo: World Bank Photo Collection (BY-NC-ND)"
     },
     {
-      "id": "daily-2026-12-31-3",
+      "id": "daily-2027-01-01-3",
       "category": "daily",
       "categoryLabel": "ข่าวรายวัน",
       "isDaily": true,
       "source": "NPR News",
-      "sourceUrl": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
-      "publishedDate": "2026-12-31",
-      "addedDate": "2026-12-31",
+      "sourceUrl": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
+      "publishedDate": "2027-01-01",
+      "addedDate": "2027-01-01",
       "level": "B1",
-      "topic": "Report on Ranch Abuse",
-      "topicTh": "รายงานข่าวการล่วงละเมิดที่ฟาร์ม",
-      "root": "INVESTIGATION",
+      "topic": "Trump's D.C. Golf Course",
+      "topicTh": "แผนสนามกอล์ฟของทรัมป์ในวอชิงตัน",
+      "root": "APPROVAL",
       "icon": "📰",
-      "imageQuery": "ranch house desert landscape",
-      "rootMeaning": "การสืบสวนสอบสวน",
-      "newsSummary": "A new report shows that poor legal checks allowed a criminal to abuse people at his ranch in New Mexico. Officials are now working to understand why this happened.",
-      "newsSummaryTh": "รายงานใหม่เผยว่าการตรวจสอบทางกฎหมายที่หละหลวมทำให้คนร้ายล่วงละเมิดผู้คนในฟาร์มที่นิวเม็กซิโกได้ เจ้าหน้าที่กำลังหาคำตอบว่าเหตุใดจึงเกิดเรื่องนี้ขึ้น",
-      "rootTip": "คำว่า Investigation หมายถึงการสืบสวน ซึ่งมักใช้บ่อยในข่าวรายงานพิเศษและคดีสำคัญ",
+      "imageQuery": "golf course green grass",
+      "rootMeaning": "การอนุมัติ",
+      "newsSummary": "A planning commission approved Donald Trump's new golf course plans in Washington. However, the controversial project is still blocked by a federal judge.",
+      "newsSummaryTh": "คณะกรรมการวางแผนอนุมัติแผนสนามกอล์ฟแห่งใหม่ของโดนัลด์ ทรัมป์ในวอชิงตัน แต่โครงการที่ถกเถียงกันนี้ยังคงถูกระงับโดยผู้พิพากษา",
+      "rootTip": "คำว่า approval มาจากกริยา approve (อนุมัติ) เปลี่ยนรูปเป็นคำนามด้วยการเติม -al",
       "family": [
         {
-          "word": "report",
+          "word": "approval",
           "pos": "n.",
-          "ipa": "/rɪˈpɔːrt/",
-          "thaiRead": "ริ-*พอร์ต*",
-          "meaning": "รายงาน",
-          "example": "The new report shows important facts about the case.",
-          "exampleTh": "รายงานชิ้นใหม่แสดงข้อเท็จจริงที่สำคัญเกี่ยวกับคดีนี้",
-          "tip": "ออกเสียงพยางค์หลังให้ชัดเจน"
+          "ipa": "/əˈpruː.vəl/",
+          "thaiRead": "อะ-*พรู๊ฟ*-เวิล",
+          "meaning": "การอนุมัติ, ความเห็นชอบ",
+          "example": "The committee gave final approval for the new sports project.",
+          "exampleTh": "คณะกรรมการอนุมัติขั้นสุดท้ายสำหรับโครงการกีฬาใหม่นี้",
+          "tip": "ลงเสียงหนักที่พยางค์กลาง -pruvl"
         },
         {
-          "word": "abuse",
+          "word": "project",
           "pos": "n.",
-          "ipa": "/əˈbjuːz/",
-          "thaiRead": "เออะ-*บิวส์*",
-          "meaning": "การล่วงละเมิด",
-          "example": "We must stop abuse in our community.",
-          "exampleTh": "เราต้องหยุดการล่วงละเมิดในชุมชนของเรา",
-          "tip": "ลงท้ายด้วยเสียง /z/ ให้สนิท"
+          "ipa": "/ˈprɒdʒ.ekt/",
+          "thaiRead": "*ปร็อค*-เจ็คท์",
+          "meaning": "โครงการ",
+          "example": "They started a big construction project near the city center.",
+          "exampleTh": "พวกเขาเริ่มโครงการก่อสร้างขนาดใหญ่ใกล้ใจกลางเมือง",
+          "tip": "ระวังออกเสียงต่างกันระหว่างคำนาม (ปร็อคเจ็คท์) กับคำกริยา (โพรเจ็คท์)"
         },
         {
-          "word": "investigation",
+          "word": "judge",
           "pos": "n.",
-          "ipa": "/ɪnˌvestɪˈɡeɪʃən/",
-          "thaiRead": "อิน-*เวส*-ทิ-*เก-ชัน*",
-          "meaning": "การสืบสวน",
-          "example": "The investigation is still ongoing today.",
-          "exampleTh": "การสืบสวนยังคงดำเนินต่อไปในวันนี้",
-          "tip": "คำยาว เน้นเสียงหนักที่พยางค์ เก"
+          "ipa": "/dʒʌdʒ/",
+          "thaiRead": "จั๊ดจ์",
+          "meaning": "ผู้พิพากษา",
+          "example": "The judge will decide the case in court tomorrow.",
+          "exampleTh": "ผู้พิพากษาจะตัดสินคดีในศาลวันพรุ่งนี้",
+          "tip": "ออกเสียงเสียงท้าย -dg ชัดเจนเหมือนเสียง จ"
         },
         {
-          "word": "failure",
+          "word": "plan",
           "pos": "n.",
-          "ipa": "/ˈfeɪljər/",
-          "thaiRead": "*เฟล*-เยอร์",
-          "meaning": "ความล้มเหลว",
-          "example": "This institutional failure caused big problems.",
-          "exampleTh": "ความล้มเหลวของหน่วยงานนี้ทำให้เกิดปัญหาใหญ่",
-          "tip": "ระวังการออกเสียงควบกล้ำ pl/fl"
+          "ipa": "/plæn/",
+          "thaiRead": "แพลน",
+          "meaning": "แผนการ",
+          "example": "We need a better plan to finish this work on time.",
+          "exampleTh": "เราต้องการแผนที่ดีกว่านี้เพื่อทำงานนี้ให้เสร็จทันเวลา",
+          "tip": "เป็นคำสั้นๆ ที่ใช้บ่อยทั้งในชีวิตประจำวันและข่าว"
         }
       ],
       "listenTasks": [
         {
-          "sentence": "The new report explains the problem very clearly.",
-          "blankWord": "report",
-          "thai": "รายงานฉบับใหม่อธิบายปัญหาไว้อย่างชัดเจนมาก",
+          "sentence": "The committee gave final approval for the new sports project.",
+          "blankWord": "approval",
+          "thai": "คณะกรรมการอนุมัติขั้นสุดท้ายสำหรับโครงการกีฬาใหม่นี้",
           "options": [
-            "report",
-            "reason",
-            "result",
-            "record"
+            "project",
+            "approval",
+            "plan",
+            "judge"
           ]
         },
         {
-          "sentence": "An investigation started after the shocking news.",
-          "blankWord": "investigation",
-          "thai": "การสืบสวนเริ่มต้นขึ้นหลังจากข่าวที่น่าตกใจ",
+          "sentence": "They started a big construction project near the city center.",
+          "blankWord": "project",
+          "thai": "พวกเขาเริ่มโครงการก่อสร้างขนาดใหญ่ใกล้ใจกลางเมือง",
           "options": [
-            "investigation",
-            "introduction",
-            "information",
-            "interview"
+            "judge",
+            "approval",
+            "project",
+            "plan"
           ]
         },
         {
-          "sentence": "People want to stop all kinds of abuse.",
-          "blankWord": "abuse",
-          "thai": "ผู้คนต้องการหยุดการล่วงละเมิดทุกรูปแบบ",
+          "sentence": "The judge will decide the case in court tomorrow.",
+          "blankWord": "judge",
+          "thai": "ผู้พิพากษาจะตัดสินคดีในศาลวันพรุ่งนี้",
           "options": [
-            "advice",
-            "action",
-            "abuse",
-            "access"
+            "plan",
+            "approval",
+            "judge",
+            "project"
           ]
         }
       ],
       "speakTasks": [
         {
-          "sentence": "The report explains institutional failure.",
-          "thai": "รายงานอธิบายถึงความล้มเหลวของสถาบัน",
-          "pronounceTip": "เชื่อมเสียงคำว่า report และ explains เข้าด้วยกันเล็กน้อย"
+          "sentence": "The planning panel approved the golf course plans.",
+          "thai": "คณะกรรมการวางแผนอนุมัติแผนสนามกอล์ฟแล้ว",
+          "pronounceTip": "เน้นเสียงที่คำว่า approved และ golf ให้ชัดเจน"
         },
         {
-          "sentence": "A new investigation is happening now.",
-          "thai": "การสืบสวนครั้งใหม่กำลังเกิดขึ้นตอนนี้",
-          "pronounceTip": "เน้นเสียงหนักที่คำว่า investigation พยางค์ เก"
+          "sentence": "A federal judge is blocking the project now.",
+          "thai": "ผู้พิพากษารัฐบาลกลางกำลังบล็อกโครงการนี้อยู่",
+          "pronounceTip": "เชื่อมเสียงระหว่าง blocking และ the ให้ลื่นไหล"
         },
         {
-          "sentence": "We need to protect people from abuse.",
-          "thai": "เราต้องปกป้องผู้คนจากการล่วงละเมิด",
-          "pronounceTip": "ออกเสียงคำว่า abuse ให้ลงท้ายด้วยเสียง z ชัดเจน"
+          "sentence": "The vote happened on New Year's Eve.",
+          "thai": "การลงคะแนนเกิดขึ้นในวันส่งท้ายปีเก่า",
+          "pronounceTip": "ออกเสียงคำว่า New Year's Eve ให้ชัดทุกพยางค์"
         }
       ],
-      "imageUrl": "https://api.openverse.org/v1/images/42042e63-2b27-4619-9726-331da6ce84e4/thumb/",
-      "imageCredit": "Photo: Grand Canyon NPS (BY)"
+      "imageUrl": "https://api.openverse.org/v1/images/72403c30-0daa-49b4-b9f8-d9d51ce37486/thumb/",
+      "imageCredit": "Photo: danperry.com (BY)"
     }
   ]
 }

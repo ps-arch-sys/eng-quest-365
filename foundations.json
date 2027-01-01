@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-31",
-  "updatedAtIso": "2026-12-31T10:24:24+07:00",
-  "totalCount": 12,
+  "updatedAt": "2027-01-01",
+  "updatedAtIso": "2027-01-01T10:30:48+07:00",
+  "totalCount": 13,
   "lessons": [
     {
       "id": "fd-2026-12-21-1",
@@ -852,6 +852,77 @@
           "structureHint": "Let me make sure + [ประโยค]",
           "firstLetterHint": "L___ m_ m___ s____?",
           "tip": "พูดคำว่า make sure ช้าๆ ชัดๆ เพื่อให้คู่สนทนารู้สึกว่าเราใส่ใจ"
+        }
+      ]
+    },
+    {
+      "id": "fd-2027-01-01-1",
+      "step": 17,
+      "level": "B1",
+      "icon": "💭",
+      "addedDate": "2027-01-01",
+      "title": "IF CLAUSES FOR REAL PLANS",
+      "titleTh": "วางเงื่อนไขในชีวิตจริง (ถ้า... เดี๋ยวจะ...)",
+      "formula": "If + Present Simple, I will + Verb 1 (ถ้าเกิด... เดี๋ยวฉันจะ...)",
+      "wrongEx": "If it will rain tomorrow, I stay home.",
+      "rightEx": "If it rains tomorrow, I'll stay home.",
+      "ruleTip": "หลัง If ใช้ Present ง่ายๆ (เติม s/es ถ้าประธานเอกพจน์) ส่วนผลลัพธ์ใช้ will ห้ามใส่ will หลัง If เด็ดขาด",
+      "blindTasks": [
+        {
+          "sentence": "If I finish early, I will call you.",
+          "thai": "ถ้าฉันเสร็จเร็ว เดี๋ยวฉันโทรหา",
+          "options": [
+            "ถ้าฉันเสร็จเร็ว เดี๋ยวฉันโทรหา",
+            "ถ้าฉันเสร็จช้า ฉันจะโทรหา",
+            "ถ้าฉันโทรหา แสดงว่าเสร็จแล้ว",
+            "เมื่อฉันเสร็จ ฉันโทรหาแล้ว"
+          ],
+          "note": "คนไทยมักฟังไม่ทันเสียงเชื่อม 'I will' ที่ย่อเป็น 'I'll' (ไอล) แบบเร็วๆ"
+        },
+        {
+          "sentence": "If it rains, we will stay inside.",
+          "thai": "ถ้าฝนตก พวกเราจะอยู่ข้างใน",
+          "options": [
+            "ถ้าแดดออก เราจะออกไปข้างนอก",
+            "ฝนตกแล้วเราถึงเข้าไปข้างใน",
+            "ถ้าฝนตก พวกเราจะอยู่ข้างใน",
+            "ถ้าฝนไม่ตก เราจะอยู่ข้างใน"
+          ],
+          "note": "ระวังการออกเสียงเชื่อม 'rains, we' จะออกเสียงกลืนกันเป็น 'เรน-ซวี'"
+        },
+        {
+          "sentence": "If you need help, just let me know.",
+          "thai": "ถ้าคุณต้องการความช่วยเหลือ บอกฉันได้เลย",
+          "options": [
+            "คุณช่วยบอกฉันหน่อยถ้าต้องการ",
+            "ถ้าไม่มีใครช่วย ให้บอกฉัน",
+            "ถ้าคุณช่วยฉัน ฉันจะบอกคุณเอง",
+            "ถ้าคุณต้องการความช่วยเหลือ บอกฉันได้เลย"
+          ],
+          "note": "คำว่า 'let me know' ฝรั่งมักพูดรวบเสียงเป็น 'เลท-มิ-โนว์' หรือ 'เลมิโนว'"
+        }
+      ],
+      "recallTasks": [
+        {
+          "thai": "ถ้าคุณว่าง เดี๋ยวเราไปกินข้าวกัน",
+          "sentence": "If you are free, we will eat.",
+          "structureHint": "If [คุณว่าง], [เราจะกินข้าว]",
+          "firstLetterHint": "I__ y__ a__ f___, w__ w___ e__.",
+          "tip": "ออกเสียง 'free, we' ให้ลื่นไหลโดยไม่ต้องหยุดหายใจตรงคอมมา"
+        },
+        {
+          "thai": "ถ้าฉันมีเงิน ฉันจะซื้อรถใหม่",
+          "sentence": "If I have money, I will buy a new car.",
+          "structureHint": "If [ฉันมีเงิน], [ฉันจะซื้อรถ]",
+          "firstLetterHint": "I__ I h___ m____, I'll b__ a n___ c___.",
+          "tip": "เชื่อมเสียง 'buy a' เป็น 'บาย-ยะ' เพื่อความรวดเร็วและเป็นธรรมชาติ"
+        },
+        {
+          "thai": "ถ้าเธอมาสาย ฉันจะกลับบ้านก่อนนะ",
+          "sentence": "If you are late, I will go home.",
+          "structureHint": "If [เธอมาสาย], [ฉันจะกลับบ้าน]",
+          "firstLetterHint": "I__ y__ a__ l___, I'll g__ h____.",
+          "tip": "เน้นเสียงหนักที่คำว่า late และ home เพื่อสื่อความหมายให้ชัดเจน"
         }
       ]
     }

@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-31",
-  "updatedAtIso": "2026-12-31T10:24:24+07:00",
-  "totalSets": 12,
-  "totalWords": 60,
+  "updatedAt": "2027-01-01",
+  "updatedAtIso": "2027-01-01T10:30:48+07:00",
+  "totalSets": 13,
+  "totalWords": 65,
   "sets": [
     {
       "id": "vc-2026-12-21-1",
@@ -901,6 +901,81 @@
           "exampleTh": "พวกเราจองห้องพักเตียงคู่ไว้สองคืน",
           "blankSent": "We booked a double ____ for two nights.",
           "tip": "ลากเสียงสระ oo ให้ยาวเล็กน้อย"
+        }
+      ]
+    },
+    {
+      "id": "vc-2027-01-01-1",
+      "level": "A2",
+      "icon": "💬",
+      "addedDate": "2027-01-01",
+      "title": "Conversation Starters",
+      "titleTh": "คำที่ใช้เริ่มและต่อบทสนทนาให้ไม่เดดแอร์",
+      "words": [
+        {
+          "word": "anyway",
+          "pos": "adv.",
+          "ipa": "/ˈen.i.weɪ/",
+          "thaiRead": "*เอ็น*-หนิ-เหวย์",
+          "meaning": "เอาเป็นว่า",
+          "chunk": "so anyway",
+          "chunkTh": "เอาเป็นว่า",
+          "example": "So anyway, what are you doing now?",
+          "exampleTh": "เอาเป็นว่า ตอนนี้เธอทำอะไรอยู่เหรอ",
+          "blankSent": "So ____, what are you doing now?",
+          "tip": "ใช้เปลี่ยนเรื่องคุยอย่างเป็นธรรมชาติเมื่อบรรยากาศเริ่มเงียบ"
+        },
+        {
+          "word": "happen",
+          "pos": "v.",
+          "ipa": "/ˈhæp.ən/",
+          "thaiRead": "*แฮ้ป*-เพิ่น",
+          "meaning": "เกิดขึ้น",
+          "chunk": "what will happen",
+          "chunkTh": "อะไรจะเกิดขึ้น",
+          "example": "Did anything fun happen at school?",
+          "exampleTh": "มีเรื่องสนุกอะไรเกิดขึ้นที่โรงเรียนบ้างไหม",
+          "blankSent": "Did anything fun ____ at school?",
+          "tip": "เป็นคำถามปลายเปิดชั้นดีที่ช่วยชวนคุยแก้เดดแอร์ได้ง่าย"
+        },
+        {
+          "word": "really",
+          "pos": "adv.",
+          "ipa": "/ˈrɪə.li/",
+          "thaiRead": "*เรียล*-ลี่",
+          "meaning": "จริงหรือ",
+          "chunk": "oh really",
+          "chunkTh": "อ้าว จริงเหรอ",
+          "example": "Did you really buy that new phone?",
+          "exampleTh": "เธอซื้อโทรศัพท์เครื่องใหม่นั่นจริงหรือ",
+          "blankSent": "Did you ____ buy that new phone?",
+          "tip": "ลากเสียงสูงท้ายคำเพื่อแสดงความสนใจในสิ่งที่อีกฝ่ายเล่า"
+        },
+        {
+          "word": "wonder",
+          "pos": "v.",
+          "ipa": "/ˈwʌn.dər/",
+          "thaiRead": "*วัน*-เดอะร์",
+          "meaning": "สงสัยอยากรู้",
+          "chunk": "I just wonder",
+          "chunkTh": "ฉันแค่สงสัยอยากรู้",
+          "example": "I wonder if you like Thai food.",
+          "exampleTh": "ฉันสงสัยอยากรู้ว่าเธอชอบอาหารไทยไหม",
+          "blankSent": "I ____ if you like Thai food.",
+          "tip": "ขึ้นต้นด้วย I wonder ช่วยเปิดประเด็นคุยได้อย่างนุ่มนวลและสุภาพ"
+        },
+        {
+          "word": "guess",
+          "pos": "v.",
+          "ipa": "/ɡes/",
+          "thaiRead": "*เก็ส*",
+          "meaning": "เดา",
+          "chunk": "can you guess",
+          "chunkTh": "เธอลองเดาดูสิ",
+          "example": "Can you guess who called me?",
+          "exampleTh": "เธอลองเดาได้ไหมว่าใครโทรหาฉัน",
+          "blankSent": "Can you ____ who called me?",
+          "tip": "ออกเสียงสั้นและปล่อยลมเสียง ส ท้ายคำให้ชัดเจน"
         }
       ]
     }
