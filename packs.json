@@ -1,8 +1,236 @@
 {
-  "updatedAt": "2027-01-01",
-  "updatedAtIso": "2027-01-01T10:30:48+07:00",
-  "totalCount": 25,
+  "updatedAt": "2027-01-02",
+  "updatedAtIso": "2027-01-02T10:04:28+07:00",
+  "totalCount": 27,
   "lessons": [
+    {
+      "id": "life-2027-01-02-1",
+      "category": "life",
+      "categoryLabel": "ชีวิตประจำวัน & งาน",
+      "isDaily": false,
+      "source": "Real-Life & Work",
+      "addedDate": "2027-01-02",
+      "level": "A2-B1",
+      "topic": "Oops, My Bad! Let's Fix It",
+      "topicTh": "ขอโทษเรื่องผิดพลาดเล็กน้อยและช่วยแก้ปัญหาทันที",
+      "root": "MY BAD LET'S FIX IT",
+      "icon": "💬",
+      "imageQuery": "office desk laptop phone apology",
+      "rootMeaning": "ขอโทษนะ เดี๊ยวจัดการแก้ให้ทันทีครับ",
+      "newsSummary": "Colleague: You sent the wrong file. - You: Oh, my bad! Let me fix this right away.",
+      "newsSummaryTh": "เพื่อนร่วมงาน: คุณส่งไฟล์ผิดมานะ - คุณ: อ๋อ โทษทีครับ! เดี๋ยวผมรีบแก้ให้เดี๋ยวนี้เลย",
+      "rootTip": "เวลาทำงานพลาดเล็กน้อย ไม่ต้องตกใจ พูดขอโทษสั้นๆ แล้วเสนอวิธีแก้ทันที ฝรั่งจะมองว่ามีความรับผิดชอบสูงมาก",
+      "family": [
+        {
+          "word": "my bad",
+          "pos": "phrase",
+          "ipa": "/maɪ bæd/",
+          "thaiRead": "มาย *แบด*",
+          "meaning": "ขอโทษที ความผิดฉันเอง (ใช้ในเรื่องเล็กน้อย)",
+          "example": "Oh, my bad! I sent you the old version.",
+          "exampleTh": "อ๋อ โทษทีครับ! ผมดันส่งเวอร์ชันเก่าไปให้คุณ",
+          "tip": "เป็นคำพูดติดปากที่ไม่เป็นทางการ ใช้กับเพื่อนหรือเพื่อนร่วมงานที่สนิทกัน"
+        },
+        {
+          "word": "right away",
+          "pos": "phrase",
+          "ipa": "/raɪt əˈweɪ/",
+          "thaiRead": "ไรทึ *อะ* **เวท**",
+          "meaning": "ทันที เดี๋ยวนี้",
+          "example": "I will send the correct file right away.",
+          "exampleTh": "เดี๋ยวฉันจะส่งไฟล์ที่ถูกต้องไปให้ทันทีเลย",
+          "tip": "ออกเสียงเชื่อมเสียง t กับ a เป็น '라이-타-웨이'"
+        },
+        {
+          "word": "run a bit behind",
+          "pos": "phrase",
+          "ipa": "/rʌn ə bɪt bɪˈhaɪnd/",
+          "thaiRead": "รัน อะ บิท บิ-**ไฮนดึ**",
+          "meaning": "ล่าช้ากว่ากำหนดนิดหน่อย",
+          "example": "Sorry, I am running a bit behind schedule today.",
+          "exampleTh": "ขอโทษด้วยนะ วันนี้ฉันมาเลทกว่ากำหนดนิดหน่อย",
+          "tip": "ใช้พูดเวลาจะไปสายเล็กน้อย ฟังดูเป็นธรรมชาติกว่าคำว่า I am late ตรงๆ"
+        },
+        {
+          "word": "make it up to you",
+          "pos": "phrase",
+          "ipa": "/meɪk ɪt ʌp tuː juː/",
+          "thaiRead": "เมค อิท อัป ทู ยู",
+          "meaning": "จะชดเชยความผิดนี้ให้",
+          "example": "I'm so sorry for the delay. Let me make it up to you with coffee.",
+          "exampleTh": "ขอโทษจริงๆ ที่ทำให้ล่าช้า เดี๋ยวฉันเลี้ยงกาแฟชดเชยให้นะ",
+          "tip": "ประโยคนี้ช่วยลดความตึงเครียดและทำให้บรรยากาศดีขึ้นมาก"
+        }
+      ],
+      "listenTasks": [
+        {
+          "sentence": "Oh my bad, let me fix this right away for you.",
+          "blankWord": "my bad",
+          "thai": "อ๋อ โทษทีครับ เดี๋ยวผมแก้ให้คุณเดี๋ยวนี้เลย",
+          "options": [
+            "well done",
+            "good job",
+            "no way",
+            "my bad"
+          ]
+        },
+        {
+          "sentence": "Sorry I am running a bit behind today.",
+          "blankWord": "running a bit behind",
+          "thai": "ขอโทษด้วย วันนี้ฉันมาล่าช้ากว่ากำหนดนิดหน่อย",
+          "options": [
+            "running in the park",
+            "driving a big car",
+            "walking very fast",
+            "running a bit behind"
+          ]
+        },
+        {
+          "sentence": "I will send the correct document right away.",
+          "blankWord": "right away",
+          "thai": "ฉันจะส่งเอกสารที่ถูกต้องไปให้เดี๋ยวนี้เลย",
+          "options": [
+            "tomorrow morning",
+            "last night",
+            "right away",
+            "next week"
+          ]
+        }
+      ],
+      "speakTasks": [
+        {
+          "sentence": "Oh, my bad! Let me fix this right away.",
+          "thai": "อ๋อ โทษทีครับ! เดี๋ยวผมช่วยแก้ให้เดี๋ยวนี้เลย",
+          "pronounceTip": "เน้นเสียงหนักที่คำว่า 'bad' และเชื่อมเสียง 'fix this' เข้าด้วยกัน"
+        },
+        {
+          "sentence": "Sorry, I am running a bit behind schedule.",
+          "thai": "ขอโทษด้วยนะ พอดีตารางเวลาฉันเลทไปนิดนึง",
+          "pronounceTip": "ออกเสียงเชื่อม 'running a' และออกเสียง 'behind' ให้ชัดเจน"
+        },
+        {
+          "sentence": "I will make it up to you tomorrow.",
+          "thai": "เดี๋ยวพรุ่งนี้ฉันจะหาทางชดเชยให้คุณนะ",
+          "pronounceTip": "ออกเสียงเชื่อมเสียง t ใน 'make it' เป็น 'เม-คิท'"
+        }
+      ],
+      "imageUrl": "https://api.openverse.org/v1/images/710cc4a2-3e18-4893-aae0-22de83c4e50c/thumb/",
+      "imageCredit": "Photo: Rob 'n' Rae (BY-NC-SA)"
+    },
+    {
+      "id": "media-2027-01-02-1",
+      "category": "media",
+      "categoryLabel": "หนัง & เพลง",
+      "isDaily": false,
+      "source": "Movies & Songs",
+      "addedDate": "2027-01-02",
+      "level": "A2-B1",
+      "topic": "Playful Banter in Sitcoms",
+      "topicTh": "แซวเล่นขำๆ สไตล์เพื่อนซี้ในซีรีส์ฝรั่ง",
+      "root": "YOU DON'T SAY",
+      "icon": "🎬",
+      "imageQuery": "friends laughing coffee shop",
+      "rootMeaning": "ไม่อยากจะเชื่อเลย / จริงดิ (ประชดแบบหยอกเล่น)",
+      "newsSummary": "\"Did you know that drinking water is good for you?\" — \"You don't say! What a shocking discovery!\" Friends in comedy series love teasing each other like this.",
+      "newsSummaryTh": "\"รู้ปะว่าดื่มน้ำมันดีต่อสุขภาพนะ\" — \"จริงดิ! โห แปลกใหม่เหลือเกินนะ!\" เพื่อนๆ ในซีรีส์คอมเมดี้ชอบแซวหยอกเอินกันขำๆ เวลาอีกฝ่ายพูดเรื่องที่ใครๆ ก็รู้อยู่แล้ว",
+      "rootTip": "เวลาใช้คำประชดหยอกเล่น (banter) ต้องยิ้มและทำน้ำเสียงเป็นมิตรเสมอ เพื่อให้คนฟังรู้ว่าเราแค่แซวขำๆ ไม่ได้ตั้งใจหาเรื่อง",
+      "family": [
+        {
+          "word": "you don't say",
+          "pos": "phrase",
+          "ipa": "/juː doʊnt seɪ/",
+          "thaiRead": "ยู โดนต์ *เซย์*",
+          "meaning": "จริงดิ / ไม่อยากจะเชื่อเลย (แซวคนที่พูดเรื่องที่รู้อยู่แล้ว)",
+          "example": "You don't say! I never would have guessed.",
+          "exampleTh": "จริงเหรอเนี่ย! แหม ฉันคงเดาไม่ถูกเลยนะ",
+          "tip": "ลากเสียงคำว่า say ยาวขึ้นนิดนึง พร้อมทำตากลมโตเพื่อเพิ่มอารมณ์กวนๆ"
+        },
+        {
+          "word": "tell me about it",
+          "pos": "phrase",
+          "ipa": "/tɛl miː əˈbaʊt ɪt/",
+          "thaiRead": "เท็ล มี เออะ*เบาท์* ทิต",
+          "meaning": "ไม่ต้องพูดถึงเลย / เข้าใจสุดๆ เจอมาเหมือนกัน",
+          "example": "Traffic is terrible today. — Tell me about it!",
+          "exampleTh": "วันนี้รถติดสุดๆ เลย — ไม่ต้องพูดถึงเลย โดนมาเหมือนกัน!",
+          "tip": "ไม่ได้แปลว่าให้เล่าเรื่องนะ แต่แปลว่า 'ฉันเห็นด้วยแบบสุดซึ้งเพราะเจอมากับตัว'"
+        },
+        {
+          "word": "just teasing",
+          "pos": "phrase",
+          "ipa": "/dʒʌst ˈtiːzɪŋ/",
+          "thaiRead": "จัสต์ *ที*ซิง",
+          "meaning": "แค่ล้อเล่นน่า / แหย่เล่นเฉยๆ",
+          "example": "Don't be mad, I was just teasing you.",
+          "exampleTh": "อย่าโกรธเลยนะ ฉันแค่แหย่เธอเล่นเฉยๆ",
+          "tip": "คำว่า teasing ออกเสียงตัว z ก้องในลำคอ อย่าออกเป็น s ธรรมดา"
+        },
+        {
+          "word": "no kidding",
+          "pos": "phrase",
+          "ipa": "/noʊ ˈkɪdɪŋ/",
+          "thaiRead": "โน *คิด*ดิง",
+          "meaning": "ไม่ได้ล้อเล่น / จริงด้วยสิ (เห็นพ้องต้องกัน)",
+          "example": "No kidding, that was the funniest movie ever.",
+          "exampleTh": "ไม่ได้โม้นะ หนังเรื่องนั้นตลกที่สุดเท่าที่เคยดูเลย",
+          "tip": "ใช้ได้สองแบบ ทั้งแปลว่า 'จริงด้วย' หรือ 'ไม่ล้อเล่นนะ'"
+        }
+      ],
+      "listenTasks": [
+        {
+          "sentence": "You don't say! Everybody already knew that secret.",
+          "blankWord": "You don't say",
+          "thai": "จริงเหรอเนี่ย! ใครๆ เขาก็รู้ความลับนั้นกันหมดแล้ว",
+          "options": [
+            "I think so",
+            "No way out",
+            "You don't say",
+            "Tell me more"
+          ]
+        },
+        {
+          "sentence": "The movie was so boring, tell me about it!",
+          "blankWord": "tell me about it",
+          "thai": "หนังน่าเบื่อมากเลย — ไม่ต้องพูดถึงเลย ฉันก็ว่าอย่างนั้น!",
+          "options": [
+            "tell me about it",
+            "ask me again",
+            "speak up please",
+            "listen to this"
+          ]
+        },
+        {
+          "sentence": "Relax, my friend was just teasing you about that.",
+          "blankWord": "just teasing",
+          "thai": "ใจเย็นน่า เพื่อนฉันแค่แหย่เธอเล่นเรื่องนั้นเฉยๆ",
+          "options": [
+            "just teasing",
+            "feeling angry",
+            "standing still",
+            "working hard"
+          ]
+        }
+      ],
+      "speakTasks": [
+        {
+          "sentence": "You don't say! That is so obvious.",
+          "thai": "จริงเหรอเนี่ย! แหม ชัดเจนขนาดนั้นใครก็รู้",
+          "pronounceTip": "เน้นเสียงสูงที่คำว่า obvious (*อ๊อบ*-เวียส) เพื่อให้ได้อารมณ์แซวเพื่อน"
+        },
+        {
+          "sentence": "Tell me about it, Monday mornings are tough.",
+          "thai": "เข้าใจเลย เช้าวันจันทร์นี่มันเหนื่อยจริงๆ",
+          "pronounceTip": "เชื่อมเสียง about เข้ากับ it เป็น 'เออะ-เบา-ถิด' พูดให้ลื่นไหล"
+        },
+        {
+          "sentence": "Hey, do not worry, I am just teasing!",
+          "thai": "เฮ้ ไม่ต้องห่วงนะ ฉันแค่ล้อเล่นขำๆ!",
+          "pronounceTip": "ลงท้ายประโยคด้วยน้ำเสียงสดใสและเป็นมิตรเพื่อไม่ให้เข้าใจผิด"
+        }
+      ],
+      "imageUrl": "https://api.openverse.org/v1/images/c1dc2630-f063-4fe1-b3fc-7c4bc304dedf/thumb/",
+      "imageCredit": "Photo: Jocey K (BY-SA)"
+    },
     {
       "id": "life-2027-01-01-1",
       "category": "life",

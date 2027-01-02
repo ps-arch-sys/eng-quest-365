@@ -1,163 +1,163 @@
 {
-  "updatedAt": "2027-01-01",
-  "updatedAtIso": "2027-01-01T10:30:48+07:00",
+  "updatedAt": "2027-01-02",
+  "updatedAtIso": "2027-01-02T10:04:28+07:00",
   "generator": "rss-gemini",
   "lessons": [
     {
-      "id": "daily-2027-01-01-1",
+      "id": "daily-2027-01-02-1",
       "category": "daily",
       "categoryLabel": "ข่าวรายวัน",
       "isDaily": true,
       "source": "BBC World",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "publishedDate": "2027-01-01",
-      "addedDate": "2027-01-01",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "publishedDate": "2027-01-02",
+      "addedDate": "2027-01-02",
       "level": "B1",
-      "topic": "Tragic Kashmir Avalanche",
-      "topicTh": "หิมะถล่มครั้งใหญ่ที่แคชเมียร์",
+      "topic": "Avalanche Survivors in Kashmir",
+      "topicTh": "ชาวบ้านแคชเมียร์ขุดหาผู้รอดชีวิตจากหิมะถล่ม",
       "root": "AVALANCHE",
       "icon": "📰",
-      "imageQuery": "snow mountain winter village",
+      "imageQuery": "snow mountain village",
       "rootMeaning": "หิมะถล่ม",
-      "newsSummary": "At least sixty people died after a massive avalanche buried a village in Kashmir. Rescuers face severe weather conditions making body recovery very difficult.",
-      "newsSummaryTh": "มีผู้เสียชีวิตอย่างน้อย 60 คนหลังหิมะถล่มฝังหมู่บ้านในแคชเมียร์ เจ้าหน้าที่กู้ภัยต้องเผชิญกับสภาพอากาศที่เลวร้ายทำให้การค้นหาร่างเป็นไปอย่างยากลำบาก",
-      "rootTip": "คำว่า avalanche ออกเสียงว่า แอฟ-วะ-ลานช์ หมายถึงมวลหิมะที่ถล่มลงมาจากภูเขา",
+      "newsSummary": "Villagers in Kashmir searched for avalanche survivors alone for days. Mobile networks were down and roads were blocked.",
+      "newsSummaryTh": "ชาวบ้านในแคชเมียร์ต้องช่วยกันค้นหาผู้รอดชีวิตจากหิมะถล่มด้วยตัวเองนานหลายวัน เนื่องจากสัญญาณโทรศัพท์ใช้งานไม่ได้และถนนถูกปิด",
+      "rootTip": "คำว่า avalanche ออกเสียงว่า *แอ-วะ-ลานช์* หมายถึงหิมะหรือดินจำนวนมากลงมาถล่มทับเส้นทาง",
       "family": [
         {
           "word": "avalanche",
           "pos": "n.",
-          "ipa": "/ˈævəˌlæntʃ/",
-          "thaiRead": "*แอฟ*-วะ-ลานช์",
+          "ipa": "/ˈævəlɑːntʃ/",
+          "thaiRead": "*แอ*-วะ-ลานช์",
           "meaning": "หิมะถล่ม",
-          "example": "A huge avalanche blocked the main road in the mountains.",
-          "exampleTh": "หิมะถล่มครั้งใหญ่ปิดกั้นถนนสายหลักบนภูเขา",
-          "tip": "ระวังการออกเสียงพยางค์สุดท้ายช์ (-ntʃ) ให้ชัดเจน"
+          "example": "The big avalanche blocked the mountain road completely yesterday.",
+          "exampleTh": "หิมะถล่มครั้งใหญ่ปิดกั้นถนนบนภูเขาอย่างสิ้นเชิงเมื่อวานนี้",
+          "tip": "สังเกตพยางค์แรกเน้นเสียงหนักที่ *แอ*"
         },
         {
-          "word": "bury",
+          "word": "survivor",
+          "pos": "n.",
+          "ipa": "/sərˈvaɪvər/",
+          "thaiRead": "เซอร์-*ไว*-เวอร",
+          "meaning": "ผู้รอดชีวิต",
+          "example": "Rescue teams are looking for any survivor under the snow.",
+          "exampleTh": "ทีมกู้ภัยกำลังมองหาผู้รอดชีวิตใต้กองหิมะ",
+          "tip": "มาจากคำกริยา survive ที่แปลว่ารอดชีวิต"
+        },
+        {
+          "word": "network",
+          "pos": "n.",
+          "ipa": "/ˈnetwɜːrk/",
+          "thaiRead": "*เน็ต*-เวิร์ค",
+          "meaning": "เครือข่าย (เช่น สัญญาณมือถือ)",
+          "example": "The mobile network was down after the heavy storm.",
+          "exampleTh": "เครือข่ายมือถือใช้งานไม่ได้หลังจากพายุฝนครั้งใหญ่",
+          "tip": "net แปลว่าตาข่าย work แปลว่างาน รวมกันเป็นเครือข่าย"
+        },
+        {
+          "word": "search",
           "pos": "v.",
-          "ipa": "/ˈbɛri/",
-          "thaiRead": "*เบ-รี่*",
-          "meaning": "ฝัง, กลบ",
-          "example": "Heavy snow can bury cars and small houses quickly.",
-          "exampleTh": "หิมะหนาอาจฝังรถยนต์และบ้านหลังเล็กๆ ได้อย่างรวดเร็ว",
-          "tip": "สะกดด้วย u แต่เสียงสระออกเป็นเสียง เอะ/เอ"
-        },
-        {
-          "word": "weather",
-          "pos": "n.",
-          "ipa": "/ˈwɛðər/",
-          "thaiRead": "*เว-เดอร์*",
-          "meaning": "สภาพอากาศ",
-          "example": "Bad weather makes it hard to travel today.",
-          "exampleTh": "สภาพอากาศแย่ทำให้เดินทางยากลำบากในวันนี้",
-          "tip": "ลิ้นแตะฟันบนสำหรับเสียง th (ð)"
-        },
-        {
-          "word": "recovery",
-          "pos": "n.",
-          "ipa": "/rɪˈkʌvəri/",
-          "thaiRead": "ริ-*คัฟ*-วะ-รี่",
-          "meaning": "การค้นหาคืนมา, การฟื้นตัว",
-          "example": "The recovery of lost items took a long time.",
-          "exampleTh": "การกู้คืนสิ่งของที่สูญหายใช้เวลานานมาก",
-          "tip": "มาจากคำกริยา recover ที่แปลว่าฟื้นตัวหรือหากลับคืนมา"
+          "ipa": "/sɜːrtʃ/",
+          "thaiRead": "เสิร์ช",
+          "meaning": "ค้นหา",
+          "example": "Local people had to search for missing people alone.",
+          "exampleTh": "คนท้องถิ่นต้องช่วยกันค้นหาผู้สูญหายด้วยตัวเอง",
+          "tip": "คำศัพท์พื้นฐานที่ใช้บ่อยในการหาข้อมูลหรือค้นหาคน"
         }
       ],
       "listenTasks": [
         {
-          "sentence": "An unexpected avalanche hit the small mountain village.",
-          "blankWord": "avalanche",
-          "thai": "หิมะถล่มที่ไม่คาดคิดพัดถล่มหมู่บ้านบนภูเขาขนาดเล็ก",
+          "sentence": "Villagers had to search for survivors in the heavy snow.",
+          "blankWord": "survivors",
+          "thai": "ชาวบ้านต้องค้นหาผู้รอดชีวิตในกองหิมะหนา",
           "options": [
-            "atmosphere",
+            "network",
+            "villagers",
+            "survivors",
+            "avalanche"
+          ]
+        },
+        {
+          "sentence": "The mobile network was completely down after the storm.",
+          "blankWord": "network",
+          "thai": "เครือข่ายมือถือใช้งานไม่ได้เลยหลังจากพายุเข้า",
+          "options": [
+            "search",
+            "survivor",
             "avalanche",
-            "adventure",
-            "accident"
+            "network"
           ]
         },
         {
-          "sentence": "Rescue teams tried to find people under the snow.",
-          "blankWord": "snow",
-          "thai": "ทีมกู้ภัยพยายามค้นหาผู้คนใต้กองหิมะ",
+          "sentence": "Local people worked hard to dig after the avalanche.",
+          "blankWord": "avalanche",
+          "thai": "คนท้องถิ่นทำงานอย่างหนักเพื่อขุดหลังเกิดหิมะถล่ม",
           "options": [
-            "sand",
-            "snow",
-            "stone",
-            "storm"
-          ]
-        },
-        {
-          "sentence": "Extreme weather makes rescue work very difficult today.",
-          "blankWord": "weather",
-          "thai": "สภาพอากาศสุดขั้วทำให้งานกู้ภัยยากลำบากมากในวันนี้",
-          "options": [
-            "weather",
-            "water",
-            "window",
-            "winter"
+            "survivor",
+            "network",
+            "search",
+            "avalanche"
           ]
         }
       ],
       "speakTasks": [
         {
-          "sentence": "Many people died in the heavy avalanche.",
-          "thai": "ผู้คนจำนวนมากเสียชีวิตในเหตุหิมะถล่มหนัก",
-          "pronounceTip": "เน้นเสียงหนักที่คำว่า heavy และ avalanche ให้ชัดเจน"
+          "sentence": "Local people searched for survivors for many days.",
+          "thai": "คนท้องถิ่นค้นหาผู้รอดชีวิตเป็นเวลาหลายวัน",
+          "pronounceTip": "ออกเสียงเชื่อมคำว่า searched สำหรับ (ser-ched for) ให้ราบรื่น"
         },
         {
-          "sentence": "The weather is too bad for rescue.",
-          "thai": "สภาพอากาศแย่เกินไปสำหรับการกู้ภัย",
-          "pronounceTip": "ออกเสียง th ใน weather โดยเอาลิ้นแตะระหว่างฟันบนและล่าง"
+          "sentence": "The roads were blocked by the heavy snow.",
+          "thai": "ถนนถูกปิดกั้นด้วยกองหิมะหนา",
+          "pronounceTip": "เน้นเสียงหนักที่คำว่า roads และ blocked ท้ายประโยค"
         },
         {
-          "sentence": "Rescuers are working hard in the snow.",
-          "thai": "เจ้าหน้าที่กู้ภัยกำลังทำงานอย่างหนักท่ามกลางหิมะ",
-          "pronounceTip": "เชื่อมเสียง working กับ hard เข้าด้วยกันเบาๆ"
+          "sentence": "Mobile networks were down during the crisis.",
+          "thai": "เครือข่ายมือถือใช้งานไม่ได้ในช่วงวิกฤต",
+          "pronounceTip": "ออกเสียงตัว d ใน down ให้ชัดเจน"
         }
       ],
-      "imageUrl": "https://api.openverse.org/v1/images/886e6e12-4712-471e-bdf8-2c10ea58d55d/thumb/",
-      "imageCredit": "Photo: Sinclair’s (BY-NC-ND)"
+      "imageUrl": "https://api.openverse.org/v1/images/be76f01f-760d-4bf7-9ec6-b30ecf70df3d/thumb/",
+      "imageCredit": "Photo: Valerii Tkachenko (BY)"
     },
     {
-      "id": "daily-2027-01-01-2",
+      "id": "daily-2027-01-02-2",
       "category": "daily",
       "categoryLabel": "ข่าวรายวัน",
       "isDaily": true,
       "source": "BBC Tech",
       "sourceUrl": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "publishedDate": "2027-01-01",
-      "addedDate": "2027-01-01",
+      "publishedDate": "2027-01-02",
+      "addedDate": "2027-01-02",
       "level": "B1",
-      "topic": "Ban on Chinese cars",
-      "topicTh": "แบนรถยนต์จากประเทศจีน",
+      "topic": "US bans Chinese cars",
+      "topicTh": "สหรัฐฯ สั่งแบนรถยนต์จากจีน",
       "root": "BAN",
       "icon": "📰",
-      "imageQuery": "cars traffic road modern",
+      "imageQuery": "modern electric car",
       "rootMeaning": "การสั่งห้าม",
-      "newsSummary": "The US government signed a new rule to stop Chinese cars from entering the market. This big decision aims to protect national security and local jobs.",
-      "newsSummaryTh": "รัฐบาลสหรัฐฯ ลงนามในกฎใหม่เพื่อหยุดยั้งรถยนต์จีนไม่ให้เข้าสู่ตลาด การตัดสินใจครั้งใหญ่นี้มีเป้าหมายเพื่อปกป้องความมั่นคงแห่งชาติและงานในท้องถิ่น",
-      "rootTip": "คำว่า Ban เป็นคำกริยาและคำนามแปลว่าห้าม มักใช้บ่อยในข่าวประกาศนโยบายสำคัญๆ",
+      "newsSummary": "The US government signed a new rule to ban Chinese cars. This big decision is about national security and protecting local jobs.",
+      "newsSummaryTh": "รัฐบาลสหรัฐฯ ได้ลงนามกฎหมายใหม่เพื่อสั่งแบนรถยนต์จากจีน การตัดสินใจครั้งใหญ่นี้เกี่ยวข้องกับความมั่นคงแห่งชาติและการปกป้องงานในประเทศ",
+      "rootTip": "คำว่า Ban เป็นคำสั้นๆ ที่พบบ่อยในข่าว แปลว่า 'สั่งห้าม' หรือ 'แบน' มักใช้กับมาตรการทางกฎหมาย",
       "family": [
         {
           "word": "ban",
           "pos": "v.",
           "ipa": "/bæn/",
-          "thaiRead": "แบ็น",
+          "thaiRead": "*แบน*",
           "meaning": "สั่งห้าม",
-          "example": "The city will ban plastic bags starting next month.",
-          "exampleTh": "เมืองนี้จะสั่งห้ามใช้ถุงพลาสติกตั้งแต่เดือนหน้าเป็นต้นไป",
-          "tip": "ออกเสียงเสียง 'แบน' สั้นๆ และเน้นเสียงตัว b ให้ชัดเจน"
+          "example": "The government decided to ban old cars from the city center.",
+          "exampleTh": "รัฐบาลตัดสินใจสั่งห้ามรถยนต์เก่าเข้าสู่ใจกลางเมือง",
+          "tip": "ออกเสียงสระ แอ แบบสั้นและชัดเจน"
         },
         {
           "word": "market",
           "pos": "n.",
           "ipa": "/ˈmɑːrkɪt/",
-          "thaiRead": "มาร์-*คิท*",
+          "thaiRead": "*มาร์*-คิท",
           "meaning": "ตลาด",
-          "example": "Foreign companies want to enter the American car market.",
-          "exampleTh": "บริษัทต่างชาติอยากจะเข้ามาสู่ตลาดรถยนต์ของอเมริกา",
-          "tip": "พยางค์แรกเน้นเสียงหนัก มาร์ (Mar-) ให้เสียงก้องในลำคอ"
+          "example": "Foreign companies want to enter the big US market.",
+          "exampleTh": "บริษัทต่างชาติፈልต้องการเข้าสู่ตลาดสหรัฐฯ ขนาดใหญ่",
+          "tip": "เน้นเสียงหนักที่พยางค์แรก มาร์"
         },
         {
           "word": "security",
@@ -165,191 +165,191 @@
           "ipa": "/sɪˈkjʊrəti/",
           "thaiRead": "ซิ-*คิว*-ริ-ทิ",
           "meaning": "ความปลอดภัย, ความมั่นคง",
-          "example": "Airport security checks every bag before passengers board planes.",
-          "exampleTh": "เจ้าหน้าที่รักษาความปลอดภัยสนามบินตรวจทุกกระเป๋าก่อนผู้โดยสารขึ้นเครื่องบิน",
-          "tip": "เน้นเสียงหนักที่พยางค์กลาง คิว (-cu-) ให้เสียงยาวขึ้นเล็กน้อย"
+          "example": "National security is very important for every country.",
+          "exampleTh": "ความมั่นคงแห่งชาติเป็นสิ่งสำคัญมากสำหรับทุกประเทศ",
+          "tip": "ระวังการออกเสียงพยางค์กลาง คิว ให้ชัดเจน"
         },
         {
-          "word": "measure",
+          "word": "concern",
           "pos": "n.",
-          "ipa": "/ˈmɛʒər/",
-          "thaiRead": "*เม็ช*-เจอร์",
-          "meaning": "มาตรการ",
-          "example": "The government took a strong measure to protect local jobs.",
-          "exampleTh": "รัฐบาลใช้มาตรการที่เข้มงวดเพื่อปกป้องตำแหน่งงานในท้องถิ่น",
-          "tip": "ระวังออกเสียง s เป็นเสียง 'ช' (-zh-) ในคำนี้"
+          "ipa": "/kənˈsɜːrn/",
+          "thaiRead": "คน-*เซิร์น*",
+          "meaning": "ความกังวล",
+          "example": "There is a big concern about safety issues.",
+          "exampleTh": "มีความกังวลอย่างมากเกี่ยวกับประเด็นความปลอดภัย",
+          "tip": "เน้นเสียงหนักที่พยางค์หลัง เซิร์น"
         }
       ],
       "listenTasks": [
         {
-          "sentence": "The government decided to ban foreign cars this year.",
+          "sentence": "The US government decided to ban Chinese cars today.",
           "blankWord": "ban",
-          "thai": "รัฐบาลตัดสินใจแบนรถยนต์ต่างชาติในปีนี้",
+          "thai": "รัฐบาลสหรัฐฯ ตัดสินใจสั่งห้ามรถยนต์จีนในวันนี้",
           "options": [
-            "bring",
             "build",
-            "ban",
-            "buy"
+            "buy",
+            "bring",
+            "ban"
           ]
         },
         {
-          "sentence": "Every company wants to grow in this big market.",
+          "sentence": "Many companies want to enter the large market.",
           "blankWord": "market",
-          "thai": "ทุกบริษัทต้องการเติบโตในตลาดใหญ่แห่งนี้",
+          "thai": "บริษัทหลายแห่งต้องการเข้าสู่ตลาดขนาดใหญ่",
           "options": [
-            "money",
-            "market",
-            "model",
-            "method"
+            "school",
+            "hotel",
+            "office",
+            "market"
           ]
         },
         {
-          "sentence": "National security is very important for every country.",
+          "sentence": "National security is the main reason for this rule.",
           "blankWord": "security",
-          "thai": "ความมั่นคงแห่งชาติเป็นสิ่งสำคัญมากสำหรับทุกประเทศ",
+          "thai": "ความมั่นคงแห่งชาติคือเหตุผลหลักสำหรับกฎนี้",
           "options": [
             "security",
-            "service",
-            "society",
-            "system"
+            "beauty",
+            "ability",
+            "activity"
           ]
         }
       ],
       "speakTasks": [
         {
-          "sentence": "The US signed a new law today.",
-          "thai": "สหรัฐฯ ลงนามในกฎหมายฉบับใหม่วันนี้",
-          "pronounceTip": "เชื่อมเสียง 'signed a' เป็น 'ไซน-ดะ' เพื่อความลื่นไหล"
+          "sentence": "The US banned Chinese cars for security reasons.",
+          "thai": "สหรัฐฯ แบนรถยนต์จีนด้วยเหตุผลด้านความปลอดภัย",
+          "pronounceTip": "เชื่อมเสียงคำว่า banned กับ Chinese ให้ลื่นไหล"
         },
         {
-          "sentence": "This measure protects local jobs.",
-          "thai": "มาตรการนี้ปกป้องงานในท้องถิ่น",
-          "pronounceTip": "ออกเสียงตัว s ท้ายคำว่า protects และ jobs ให้ชัดเจน"
+          "sentence": "This new law protects local jobs.",
+          "thai": "กฎหมายใหม่นี้ปกป้องงานในท้องถิ่น",
+          "pronounceTip": "ออกเสียงตัว s ท้ายคำว่า jobs ให้ชัดเจน"
         },
         {
-          "sentence": "Chinese cars face a new rule.",
-          "thai": "รถยนต์จีนต้องเผชิญกับกฎใหม่",
-          "pronounceTip": "เน้นเสียงหนักที่คำว่า Chinese และ rule"
+          "sentence": "The car market is changing very fast.",
+          "thai": "ตลาดรถยนต์กำลังเปลี่ยนแปลงอย่างรวดเร็วมาก",
+          "pronounceTip": "เน้นเสียงหนักที่คำว่า market และ changing"
         }
       ],
-      "imageUrl": "https://api.openverse.org/v1/images/8ed9e952-2f4e-4966-be89-3de9e49d8151/thumb/",
-      "imageCredit": "Photo: World Bank Photo Collection (BY-NC-ND)"
+      "imageUrl": "https://api.openverse.org/v1/images/a092ce2b-ef3c-409c-a54e-f5553fd42938/thumb/",
+      "imageCredit": "Photo: Schlüsselbein2007 (BY)"
     },
     {
-      "id": "daily-2027-01-01-3",
+      "id": "daily-2027-01-02-3",
       "category": "daily",
       "categoryLabel": "ข่าวรายวัน",
       "isDaily": true,
       "source": "NPR News",
-      "sourceUrl": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
-      "publishedDate": "2027-01-01",
-      "addedDate": "2027-01-01",
+      "sourceUrl": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
+      "publishedDate": "2027-01-02",
+      "addedDate": "2027-01-02",
       "level": "B1",
-      "topic": "Trump's D.C. Golf Course",
-      "topicTh": "แผนสนามกอล์ฟของทรัมป์ในวอชิงตัน",
-      "root": "APPROVAL",
+      "topic": "Rose Bowl Game Postponed",
+      "topicTh": "เลื่อนการแข่งขันโรสโบวลล์",
+      "root": "POSTPONE",
       "icon": "📰",
-      "imageQuery": "golf course green grass",
-      "rootMeaning": "การอนุมัติ",
-      "newsSummary": "A planning commission approved Donald Trump's new golf course plans in Washington. However, the controversial project is still blocked by a federal judge.",
-      "newsSummaryTh": "คณะกรรมการวางแผนอนุมัติแผนสนามกอล์ฟแห่งใหม่ของโดนัลด์ ทรัมป์ในวอชิงตัน แต่โครงการที่ถกเถียงกันนี้ยังคงถูกระงับโดยผู้พิพากษา",
-      "rootTip": "คำว่า approval มาจากกริยา approve (อนุมัติ) เปลี่ยนรูปเป็นคำนามด้วยการเติม -al",
+      "imageQuery": "american football stadium rain",
+      "rootMeaning": "เลื่อนเวลาออกไป",
+      "newsSummary": "Severe weather hit Southern California just before the big event. Organizers decided to postpone the Rose Bowl game until Saturday.",
+      "newsSummaryTh": "สภาพอากาศที่รุนแรงพัดถล่มทางใต้ของรัฐแคลิฟอร์เนือก่อนงานใหญ่ ผู้จัดจึงตัดสินใจเลื่อนการแข่งขันโรสโบวลล์ออกไปเป็นวันเสาร์",
+      "rootTip": "คำว่า postpone มักใช้กับการเลื่อนนัดหมาย งาน หรือการแข่งขัน ให้จำคู่กับคำว่า delay",
       "family": [
         {
-          "word": "approval",
-          "pos": "n.",
-          "ipa": "/əˈpruː.vəl/",
-          "thaiRead": "อะ-*พรู๊ฟ*-เวิล",
-          "meaning": "การอนุมัติ, ความเห็นชอบ",
-          "example": "The committee gave final approval for the new sports project.",
-          "exampleTh": "คณะกรรมการอนุมัติขั้นสุดท้ายสำหรับโครงการกีฬาใหม่นี้",
-          "tip": "ลงเสียงหนักที่พยางค์กลาง -pruvl"
+          "word": "postpone",
+          "pos": "v.",
+          "ipa": "/poʊstˈpoʊn/",
+          "thaiRead": "โพสท์-*โพน*",
+          "meaning": "เลื่อนออกไป",
+          "example": "We have to postpone our outdoor meeting because of heavy rain.",
+          "exampleTh": "พวกเราต้องเลื่อนการประชุมกลางแจ้งออกไปเพราะฝนตกหนัก",
+          "tip": "เน้นเสียงหนักที่พยางค์หลัง *โพน* ให้ชัดเจน"
         },
         {
-          "word": "project",
+          "word": "weather",
           "pos": "n.",
-          "ipa": "/ˈprɒdʒ.ekt/",
-          "thaiRead": "*ปร็อค*-เจ็คท์",
-          "meaning": "โครงการ",
-          "example": "They started a big construction project near the city center.",
-          "exampleTh": "พวกเขาเริ่มโครงการก่อสร้างขนาดใหญ่ใกล้ใจกลางเมือง",
-          "tip": "ระวังออกเสียงต่างกันระหว่างคำนาม (ปร็อคเจ็คท์) กับคำกริยา (โพรเจ็คท์)"
+          "ipa": "/ˈwɛðər/",
+          "thaiRead": "เว้ด-*เดอะ*",
+          "meaning": "สภาพอากาศ",
+          "example": "Bad weather can affect our travel plans for the weekend.",
+          "exampleTh": "สภาพอากาศที่แย่อาจส่งผลกระทบต่อแผนการเดินทางสำหรับวันหยุดสุดสัปดาห์นี้",
+          "tip": "ออกเสียง th เป็นเสียง /ð/ โดยเอาลิ้นแตะฟันบนเบาๆ"
         },
         {
-          "word": "judge",
+          "word": "organizer",
           "pos": "n.",
-          "ipa": "/dʒʌdʒ/",
-          "thaiRead": "จั๊ดจ์",
-          "meaning": "ผู้พิพากษา",
-          "example": "The judge will decide the case in court tomorrow.",
-          "exampleTh": "ผู้พิพากษาจะตัดสินคดีในศาลวันพรุ่งนี้",
-          "tip": "ออกเสียงเสียงท้าย -dg ชัดเจนเหมือนเสียง จ"
+          "ipa": "/ˈɔːrɡənaɪzər/",
+          "thaiRead": "ออร์-*เกอ*ไนเซอ",
+          "meaning": "ผู้จัดงาน",
+          "example": "The event organizer announced the new schedule on social media.",
+          "exampleTh": "ผู้จัดงานประกาศตารางเวลาใหม่บนโซเชียลมีเดีย",
+          "tip": "รากศัพท์มาจาก organize ที่แปลว่าจัดระเบียบหรือจัดงาน"
         },
         {
-          "word": "plan",
-          "pos": "n.",
-          "ipa": "/plæn/",
-          "thaiRead": "แพลน",
-          "meaning": "แผนการ",
-          "example": "We need a better plan to finish this work on time.",
-          "exampleTh": "เราต้องการแผนที่ดีกว่านี้เพื่อทำงานนี้ให้เสร็จทันเวลา",
-          "tip": "เป็นคำสั้นๆ ที่ใช้บ่อยทั้งในชีวิตประจำวันและข่าว"
+          "word": "severe",
+          "pos": "adj.",
+          "ipa": "/sɪˈvɪr/",
+          "thaiRead": "ซิ-*วีร์*",
+          "meaning": "รุนแรง",
+          "example": "The city experienced severe storms and strong winds last night.",
+          "exampleTh": "เมืองนี้เผชิญกับพายุที่รุนแรงและลมกระโชกแรงเมื่อคืนที่ผ่านมา",
+          "tip": "ใช้ขยายสถานการณ์แย่ๆ เช่น severe weather หรือ severe pain"
         }
       ],
       "listenTasks": [
         {
-          "sentence": "The committee gave final approval for the new sports project.",
-          "blankWord": "approval",
-          "thai": "คณะกรรมการอนุมัติขั้นสุดท้ายสำหรับโครงการกีฬาใหม่นี้",
+          "sentence": "Organizers decided to postpone the big game until Saturday.",
+          "blankWord": "postpone",
+          "thai": "ผู้จัดงานตัดสินใจเลื่อนการแข่งขันใหญ่ออกไปจนถึงวันเสาร์",
           "options": [
-            "project",
-            "approval",
-            "plan",
-            "judge"
+            "cancel",
+            "prepare",
+            "postpone",
+            "finish"
           ]
         },
         {
-          "sentence": "They started a big construction project near the city center.",
-          "blankWord": "project",
-          "thai": "พวกเขาเริ่มโครงการก่อสร้างขนาดใหญ่ใกล้ใจกลางเมือง",
+          "sentence": "Severe weather is coming to the area very soon.",
+          "blankWord": "weather",
+          "thai": "สภาพอากาศที่รุนแรงกำลังจะมาถึงพื้นที่นี้เร็วๆ นี้",
           "options": [
-            "judge",
-            "approval",
-            "project",
-            "plan"
+            "season",
+            "weather",
+            "traffic",
+            "holiday"
           ]
         },
         {
-          "sentence": "The judge will decide the case in court tomorrow.",
-          "blankWord": "judge",
-          "thai": "ผู้พิพากษาจะตัดสินคดีในศาลวันพรุ่งนี้",
+          "sentence": "The event organizer announced the schedule change this morning.",
+          "blankWord": "organizer",
+          "thai": "ผู้จัดงานประกาศการเปลี่ยนแปลงตารางเวลาเมื่อเช้านี้",
           "options": [
-            "plan",
-            "approval",
-            "judge",
-            "project"
+            "player",
+            "speaker",
+            "organizer",
+            "visitor"
           ]
         }
       ],
       "speakTasks": [
         {
-          "sentence": "The planning panel approved the golf course plans.",
-          "thai": "คณะกรรมการวางแผนอนุมัติแผนสนามกอล์ฟแล้ว",
-          "pronounceTip": "เน้นเสียงที่คำว่า approved และ golf ให้ชัดเจน"
+          "sentence": "They had to postpone the game due to bad weather.",
+          "thai": "พวกเขาต้องเลื่อนการแข่งขันเพราะสภาพอากาศไม่ดี",
+          "pronounceTip": "ออกเสียงเชื่อมคำว่า due to เป็น /ดู๊-ทู/"
         },
         {
-          "sentence": "A federal judge is blocking the project now.",
-          "thai": "ผู้พิพากษารัฐบาลกลางกำลังบล็อกโครงการนี้อยู่",
-          "pronounceTip": "เชื่อมเสียงระหว่าง blocking และ the ให้ลื่นไหล"
+          "sentence": "Severe storms hit Southern California yesterday.",
+          "thai": "พายุรุนแรงพัดถล่มภาคใต้ของแคลิฟอร์เนียเมื่อวานนี้",
+          "pronounceTip": "เน้นเสียงหนักที่คำว่า Severe และ storms"
         },
         {
-          "sentence": "The vote happened on New Year's Eve.",
-          "thai": "การลงคะแนนเกิดขึ้นในวันส่งท้ายปีเก่า",
-          "pronounceTip": "ออกเสียงคำว่า New Year's Eve ให้ชัดทุกพยางค์"
+          "sentence": "The match will happen on Saturday instead.",
+          "thai": "การแข่งขันจะจัดขึ้นในวันเสาร์แทน",
+          "pronounceTip": "ออกเสียงคำว่า instead ให้มีเสียง t ที่ท้ายคำ"
         }
       ],
-      "imageUrl": "https://api.openverse.org/v1/images/72403c30-0daa-49b4-b9f8-d9d51ce37486/thumb/",
-      "imageCredit": "Photo: danperry.com (BY)"
+      "imageUrl": "https://api.openverse.org/v1/images/0f41c08d-85c8-4682-95f8-4c9c49a83b4a/thumb/",
+      "imageCredit": "Photo: US Army Reserve (BY)"
     }
   ]
 }

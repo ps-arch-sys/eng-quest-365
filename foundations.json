@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-01",
-  "updatedAtIso": "2027-01-01T10:30:48+07:00",
-  "totalCount": 13,
+  "updatedAt": "2027-01-02",
+  "updatedAtIso": "2027-01-02T10:04:28+07:00",
+  "totalCount": 14,
   "lessons": [
     {
       "id": "fd-2026-12-21-1",
@@ -923,6 +923,77 @@
           "structureHint": "If [เธอมาสาย], [ฉันจะกลับบ้าน]",
           "firstLetterHint": "I__ y__ a__ l___, I'll g__ h____.",
           "tip": "เน้นเสียงหนักที่คำว่า late และ home เพื่อสื่อความหมายให้ชัดเจน"
+        }
+      ]
+    },
+    {
+      "id": "fd-2027-01-02-1",
+      "step": 18,
+      "level": "B1",
+      "icon": "⏳",
+      "addedDate": "2027-01-02",
+      "title": "HAVE YOU EVER... (EXPERIENCE)",
+      "titleTh": "ถามและเล่าประสบการณ์ที่เคยทำมาแล้ว",
+      "formula": "Have you ever + V.3? (เคย...ไหม?) / I have never + V.3 (ไม่เคยเลย)",
+      "wrongEx": "Did you ever go to Japan before?",
+      "rightEx": "Have you ever been to Japan?",
+      "ruleTip": "เวลาถามถึง 'ประสบการณ์ในชีวิต' ว่าเคยทำสิ่งนั้นมาก่อนไหม ฝรั่งจะขึ้นต้นด้วย Have you ever เสมอ ไม่ใช้ Did หรือ Do ครับ",
+      "blindTasks": [
+        {
+          "sentence": "Have you ever tried durian before?",
+          "thai": "คุณเคยลองกินทุเรียนมาก่อนไหม",
+          "options": [
+            "คุณชอบกินทุเรียนมากไหม",
+            "คุณเพิ่งซื้อทุเรียนมาใช่ไหม",
+            "คุณอยากลองกินทุเรียนดูไหม",
+            "คุณเคยลองกินทุเรียนมาก่อนไหม"
+          ],
+          "note": "คำว่า 'Have you ever' ฝรั่งมักเชื่อมเสียง v เข้ากับ ever จนกลายเป็น 'แฮฟ-เวอะ-เอฟ-เว่อร์' แบบรวดเร็ว"
+        },
+        {
+          "sentence": "I have never seen that movie.",
+          "thai": "ฉันไม่เคยดูหนังเรื่องนั้นเลย",
+          "options": [
+            "ฉันเพิ่งดูหนังเรื่องนั้นจบ",
+            "ฉันไม่เคยดูหนังเรื่องนั้นเลย",
+            "ฉันไม่อยากดูหนังเรื่องนั้น",
+            "ฉันไม่ค่อยเข้าใจหนังเรื่องนั้น"
+          ],
+          "note": "เสียง 'seen that' ตัว n ท้ายคำจะแตะลิ้นเชื่อมเข้าหาเสียง th ของ that อย่างรวดเร็วจนแทบไม่ได้ยินเสียง n แยกต่างหาก"
+        },
+        {
+          "sentence": "Have you ever been abroad alone?",
+          "thai": "คุณเคยไปต่างประเทศคนเดียวไหม",
+          "options": [
+            "คุณอยากลองไปต่างประเทศคนเดียวไหม",
+            "คุณเคยไปต่างประเทศคนเดียวไหม",
+            "คุณชอบไปต่างประเทศคนเดียวใช่ไหม",
+            "คุณกำลังจะไปต่างประเทศคนเดียวเหรอ"
+          ],
+          "note": "คำว่า 'been abroad' มักเชื่อมเสียง n เข้ากับสระ a กลายเป็น 'บีน-เนอะ-บรอด' จนคนฟังนึกว่าเป็นศัพท์คำใหม่"
+        }
+      ],
+      "recallTasks": [
+        {
+          "thai": "คุณเคยไปเที่ยวลอนดอนไหม",
+          "sentence": "Have you ever been to London?",
+          "structureHint": "[Have you ever] + [been to London?]",
+          "firstLetterHint": "H___ y___ e___ b___ t___ L___?",
+          "tip": "คำว่า been to ให้ออกเสียงสั้นกระชับเป็น 'บิน-เทอะ' ไม่ต้องลากเสียงยาว"
+        },
+        {
+          "thai": "ฉันไม่เคยขี่ม้ามาก่อนเลย",
+          "sentence": "I have never ridden a horse.",
+          "structureHint": "[I have never] + [ridden a horse.]",
+          "firstLetterHint": "I h___ n___ r___ a h___.",
+          "tip": "เชื่อมเสียงคำว่า 'ridden a' ให้ไหลติดกันเป็น 'ริด-เดิน-เนอะ'"
+        },
+        {
+          "thai": "คุณเคยทำกระเป๋าเงินหายไหม",
+          "sentence": "Have you ever lost your wallet?",
+          "structureHint": "[Have you ever] + [lost your wallet?]",
+          "firstLetterHint": "H___ y___ e___ l___ y___ w___?",
+          "tip": "ลงน้ำหนักเสียงหนักที่ lost และ wal- ส่วน Have you ever ให้พูดเร็วและเบา"
         }
       ]
     }

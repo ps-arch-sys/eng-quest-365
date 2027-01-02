@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-01",
-  "updatedAtIso": "2027-01-01T10:30:48+07:00",
-  "totalSets": 13,
-  "totalWords": 65,
+  "updatedAt": "2027-01-02",
+  "updatedAtIso": "2027-01-02T10:04:28+07:00",
+  "totalSets": 14,
+  "totalWords": 70,
   "sets": [
     {
       "id": "vc-2026-12-21-1",
@@ -976,6 +976,81 @@
           "exampleTh": "เธอลองเดาได้ไหมว่าใครโทรหาฉัน",
           "blankSent": "Can you ____ who called me?",
           "tip": "ออกเสียงสั้นและปล่อยลมเสียง ส ท้ายคำให้ชัดเจน"
+        }
+      ]
+    },
+    {
+      "id": "vc-2027-01-02-1",
+      "level": "A2",
+      "icon": "🎬",
+      "addedDate": "2027-01-02",
+      "title": "Movies, Music & Free Time",
+      "titleTh": "ศัพท์คุยเรื่องหนัง ซีรีส์ เพลง และงานอดิเรก",
+      "words": [
+        {
+          "word": "listen",
+          "pos": "v.",
+          "ipa": "/ˈlɪsən/",
+          "thaiRead": "*ลิส*-เซิน",
+          "meaning": "ฟัง",
+          "chunk": "listen to music",
+          "chunkTh": "ฟังเพลง",
+          "example": "I like to listen to music every evening.",
+          "exampleTh": "ฉันชอบฟังเพลงทุก ๆ เย็น",
+          "blankSent": "I like to ____ to music every evening.",
+          "tip": "เสียง t ไม่ออกเสียง (Silent t) ออกเสียงแค่ ลิส-เซิน"
+        },
+        {
+          "word": "watch",
+          "pos": "v.",
+          "ipa": "/wɒtʃ/",
+          "thaiRead": "วอทช์",
+          "meaning": "ดู",
+          "chunk": "watch a movie",
+          "chunkTh": "ดูหนัง",
+          "example": "Let us watch a funny movie tonight.",
+          "exampleTh": "คืนนี้เรามาดูหนังตลกกันเถอะ",
+          "blankSent": "Let us ____ a funny movie tonight.",
+          "tip": "ระวังออกเสียงช้างท้าย วอทช์ ให้ชัดเจน"
+        },
+        {
+          "word": "hobby",
+          "pos": "n.",
+          "ipa": "/ˈhɒbi/",
+          "thaiRead": "*ฮ็อบ*-บี้",
+          "meaning": "งานอดิเรก",
+          "chunk": "my favorite hobby",
+          "chunkTh": "งานอดิเรกโปรดของฉัน",
+          "example": "Reading books is my favorite hobby.",
+          "exampleTh": "การอ่านหนังสือืองานอดิเรกโปรดของฉัน",
+          "blankSent": "Reading books is my favorite ____.",
+          "tip": "จำง่ายๆ ว่าคือสิ่งที่ทำยามว่างแก้เบื่อ"
+        },
+        {
+          "word": "dance",
+          "pos": "v.",
+          "ipa": "/dɑːns/",
+          "thaiRead": "ดานส์",
+          "meaning": "เต้น",
+          "chunk": "dance to the song",
+          "chunkTh": "เต้นตามเพลง",
+          "example": "We love to dance at the party.",
+          "exampleTh": "พวกเราชอบเต้นรำในงานปาร์ตี้",
+          "blankSent": "We love to ____ at the party.",
+          "tip": "ออกเสียงสระอาลากเสียงยาวเล็กน้อย"
+        },
+        {
+          "word": "actor",
+          "pos": "n.",
+          "ipa": "/ˈæktə/",
+          "thaiRead": "*แอค*-เทอร์",
+          "meaning": "นักแสดงชาย",
+          "chunk": "famous actor",
+          "chunkTh": "นักแสดงชื่อดัง",
+          "example": "He is a very famous movie actor.",
+          "exampleTh": "เขาเป็นนักแสดงภาพยนตร์ที่โด่งดังมาก",
+          "blankSent": "He is a very famous movie ____.",
+          "tip": "ลงเสียงหนักที่พยางค์แรก แอค"
         }
       ]
     }
